@@ -1,0 +1,265 @@
+{
+  "id": "258269e3-8df8-41b4-a872-0e5224ee91e3",
+  "title": "Mr. Pell Straightens Things",
+  "description": "A spy stuck at a basement desk for years is suddenly sent out on one foggy night, to a seaside pier, because his enemies have no idea what he looks like.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s-desk",
+      "text": "Arthur Pell had worked in Basement Two for eleven years, and in all that time not one paperclip had been crooked."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s-desk",
+      "text": "He filed. He stamped. He lined his pencils up like soldiers. Upstairs, real spies flew to Prague and Cairo. Downstairs, Arthur Pell straightened things."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s-desk",
+      "text": "Everyone in the Service knew why. It had happened in Vienna, in a hotel corridor, on the most important night of his life."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s-vienna",
+      "text": "He had been walking to meet a frightened scientist when he passed a painting hanging slightly crooked. Arthur could never pass a crooked painting. He straightened it."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s-vanish",
+      "text": "The crooked painting had been the signal. Crooked meant safe. Straight meant danger. The scientist saw it, panicked, and vanished forever."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s-vanish",
+      "text": "So: Basement Two. For life."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s-chief",
+      "text": "Then, one rainy Tuesday, the lift doors opened and out stepped Mrs. Hallam, the Chief herself, wearing a coat the colour of wet slate."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s-chief",
+      "text": "\"Mr. Pell,\" she said, \"the Colonel's people have stolen our photographs. Every agent's face. They'd spot any of us in a second.\""
+    },
+    {
+      "id": "p9",
+      "sceneId": "s-chief",
+      "text": "She dropped a file on his desk. Inside was his own picture: a young man with thick hair and a magnificent moustache."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-file",
+      "text": "Arthur touched his bald head. The moustache had gone in the second year. Nobody had bothered to update the file. Nobody had bothered about him at all."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-file",
+      "text": "\"You,\" said Mrs. Hallam, \"are the only man they won't recognise.\""
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-file",
+      "text": "The job was simple. Tonight, at nine, go to Brackwater Pier. Find Madame Zara, the fortune-telling machine. Put in one coin. Take the card she gives you."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-file",
+      "text": "\"A man who wants to escape the Colonel has hidden a message there,\" said Mrs. Hallam. \"Bring it home. Touch nothing else.\""
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-orders",
+      "text": "She looked at the pencils. \"Nothing, Mr. Pell.\""
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-pier",
+      "text": "Brackwater in winter was fog and shuttered ice-cream huts. The streetlamps made dull yellow puddles. The sea sighed under the boards."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-pier",
+      "text": "Madame Zara sat in a glass box at the end of the pier, a wooden lady in a purple turban, one painted hand raised over a crystal ball."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-bench",
+      "text": "On the bench beside her sat a man in a grey coat, reading a newspaper in the dark. Nobody reads a newspaper in the dark."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-bench",
+      "text": "Arthur's heart thumped. He made himself yawn, like a bored tourist, and dropped in his coin."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-card",
+      "text": "Madame Zara whirred. Her head turned. Her jaw clacked. A card slid out of the slot: A LONG JOURNEY AWAITS YOU."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-card",
+      "text": "That was all. No secret code. No tiny writing. Just a fortune."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-card",
+      "text": "The grey-coated man turned a page he wasn't reading."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-card",
+      "text": "Arthur should have walked away. Those were his orders. But Madame Zara's left glass eye was crooked, gazing slightly at the ceiling, and it was unbearable."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-eye",
+      "text": "His fingers slipped through the gap in the glass before he could stop them. He nudged the eye straight."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-eye",
+      "text": "Click."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-film",
+      "text": "The crystal ball swung open like a tiny door. Inside lay a roll of film no bigger than a fingernail."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-film",
+      "text": "Arthur palmed it, pocketed the silly fortune card, and strolled away, humming. Behind him the newspaper rustled."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-watch",
+      "text": "From the shadow of a hut, he watched the grey-coated man hurry to the machine, feed it a coin, snatch the card and read it. Then he smiled."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-watch",
+      "text": "Of course he smiled. He had swapped the real card himself, hours ago. He thought the message was safely in his own pocket."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-watch",
+      "text": "The man walked off into the fog, perfectly pleased, never once glancing at a bald stranger with no moustache."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-lamp",
+      "text": "At midnight, Arthur laid the film on Mrs. Hallam's desk. She held it up to the lamp for a long time."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-lamp",
+      "text": "\"Our friend hid it twice,\" she said slowly. \"A card for the Colonel to steal. And a lock no sensible spy would ever touch.\""
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-lamp",
+      "text": "\"I'm afraid I touched it,\" said Arthur."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-soft",
+      "text": "\"Yes,\" said Mrs. Hallam. Something in her face softened. \"There's a hotel in Vienna, Mr. Pell. I believe a certain scientist has turned up again. He's asked for the man who straightens pictures.\""
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-soft",
+      "text": "Arthur looked at her desk. Her stapler sat at a terrible angle."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-hat",
+      "text": "He did not fix it. He picked up his hat instead. The fortune card was still in his pocket: A LONG JOURNEY AWAITS YOU."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-hat",
+      "text": "For once, Madame Zara had been telling the truth."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-desk",
+      "alt": "Arthur lines up his pencils at his tidy basement desk.",
+      "image": "images/d78d59fcd00acffe6e02.webp"
+    },
+    {
+      "id": "s-vienna",
+      "alt": "Young Arthur, with thick dark hair and a moustache, straightens a crooked painting in a hotel corridor.",
+      "image": "images/cab2eb56e653d7a0d77e.webp"
+    },
+    {
+      "id": "s-vanish",
+      "alt": "A frightened scientist flees down the corridor past the straight painting.",
+      "image": "images/bb463c4d627dc5ccc0c9.webp"
+    },
+    {
+      "id": "s-chief",
+      "alt": "Mrs. Hallam steps out of the lift into the basement.",
+      "image": "images/376a9667d8ada62aa72f.webp"
+    },
+    {
+      "id": "s-file",
+      "alt": "Arthur touches his bald head, looking at an old photo of himself with a moustache.",
+      "image": "images/d37c526cc742182d3ccc.webp"
+    },
+    {
+      "id": "s-orders",
+      "alt": "Mrs. Hallam stares pointedly at Arthur's pencils.",
+      "image": "images/16e902e8e33f21649ef2.webp"
+    },
+    {
+      "id": "s-pier",
+      "alt": "Arthur walks along a foggy pier toward a lit fortune machine.",
+      "image": "images/11037ba562af2ef63967.webp"
+    },
+    {
+      "id": "s-bench",
+      "alt": "A man in a grey coat reads a newspaper in the dark beside the machine.",
+      "image": "images/fcb77a7cbea0ca2e5346.webp"
+    },
+    {
+      "id": "s-card",
+      "alt": "A fortune card slides out of Madame Zara, whose left glass eye gazes crookedly upward, as Arthur waits.",
+      "image": "images/54e221f0b3c6628a7ce3.webp"
+    },
+    {
+      "id": "s-eye",
+      "alt": "Arthur slips his fingers through the glass to straighten the machine's crooked eye.",
+      "image": "images/7fd7d682a7ccb0978f07.webp"
+    },
+    {
+      "id": "s-film",
+      "alt": "The crystal ball swings open revealing a tiny roll of film.",
+      "image": "images/c87103de58d90d09f049.webp"
+    },
+    {
+      "id": "s-watch",
+      "alt": "From behind a hut Arthur watches the grey-coated man smile at a card.",
+      "image": "images/2be2b8edc067b24ed3d9.webp"
+    },
+    {
+      "id": "s-lamp",
+      "alt": "Mrs. Hallam holds the tiny film up to her desk lamp as Arthur watches.",
+      "image": "images/bdb9494e0f2753de8ded.webp"
+    },
+    {
+      "id": "s-soft",
+      "alt": "Mrs. Hallam's face softens as she speaks to Arthur.",
+      "image": "images/c753133163f27295a7e0.webp"
+    },
+    {
+      "id": "s-hat",
+      "alt": "Arthur leaves the crooked stapler alone and picks up his hat.",
+      "image": "images/8e64d3330f67a25588cb.webp"
+    }
+  ]
+}

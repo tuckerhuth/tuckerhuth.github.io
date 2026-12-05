@@ -1,0 +1,265 @@
+{
+  "id": "9910f654-4f99-42a0-b32d-59d20921e597",
+  "title": "Clip-Clop, Little Horse",
+  "description": "A little horse trots around the farm at bedtime, looking for one special thing before she can sleep.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "Here is Little Horse. Neigh!"
+    },
+    {
+      "id": "p2",
+      "sceneId": "s1",
+      "text": "The sun is going down. Time for bed."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s2",
+      "text": "But where is her blanket?"
+    },
+    {
+      "id": "p4",
+      "sceneId": "s2",
+      "text": "Her soft, yellow, snuggly blanket."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s3",
+      "text": "Clip-clop, clip-clop. Off she goes."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s3",
+      "text": "Is it by the barn? Look, look."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s4",
+      "text": "No. Only a hen. Cluck, cluck!"
+    },
+    {
+      "id": "p8",
+      "sceneId": "s4",
+      "text": "The hen fluffs her feathers. Not a blanket."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s3",
+      "text": "Clip-clop, clip-clop. Where is my blanket?"
+    },
+    {
+      "id": "p10",
+      "sceneId": "s3",
+      "text": "Is it by the pond? Look, look."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s5",
+      "text": "No. Only a duck. Quack, quack!"
+    },
+    {
+      "id": "p12",
+      "sceneId": "s5",
+      "text": "The duck goes splish, splash. Wet, wet, wet."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s3",
+      "text": "Clip-clop, clip-clop. Where is my blanket?"
+    },
+    {
+      "id": "p14",
+      "sceneId": "s3",
+      "text": "Is it in the tall grass? Look, look."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s6",
+      "text": "No. Only a sheep. Baa, baa!"
+    },
+    {
+      "id": "p16",
+      "sceneId": "s6",
+      "text": "The sheep is woolly and round. Very cozy. Not a blanket."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s7",
+      "text": "Little Horse sighs. Hmmmm."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s7",
+      "text": "Her ears droop. Her tail droops."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s8",
+      "text": "She gives a great big yawn. Yaaawn."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s9",
+      "text": "Then she hears a giggle. Hee hee!"
+    },
+    {
+      "id": "p21",
+      "sceneId": "s9",
+      "text": "Who is giggling? Look, look."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s10",
+      "text": "It is Mama Horse. Neigh!"
+    },
+    {
+      "id": "p23",
+      "sceneId": "s16",
+      "text": "Mama has the blanket. Swish, swish!"
+    },
+    {
+      "id": "p24",
+      "sceneId": "s11",
+      "text": "It was on the fence, flapping in the breeze."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s11",
+      "text": "Drying in the warm, golden sun."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s12",
+      "text": "Mama tucks it on. Soft. Snug. Toasty."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s13",
+      "text": "Clip-clop, clip-clop. Into the barn."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s13",
+      "text": "Goodnight, hen. Cluck."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s13",
+      "text": "Goodnight, duck. Quack."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s13",
+      "text": "Goodnight, sheep. Baa."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s14",
+      "text": "Little Horse lies down in the hay."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s14",
+      "text": "The moon peeks in. The stars twinkle."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s14",
+      "text": "One small neigh, very quiet. Neigh."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s15",
+      "text": "Clip... clop... Little Horse is asleep."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s15",
+      "text": "Goodnight, Little Horse."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "Little Horse stands in a green meadow at sunset, neighing happily.",
+      "image": "images/0cb8fe24d9dbd7ff7422.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "Little Horse looks around, puzzled, for her missing blanket.",
+      "image": "images/4e401ba209d88e1b1894.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "Little Horse trots off across the grass.",
+      "image": "images/f018aefa943508b78be7.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "Little Horse finds only a hen beside the barn.",
+      "image": "images/40a836870db80e6c89ba.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "A duck splashes in a pond while Little Horse watches.",
+      "image": "images/367889b806f01d8a07ad.webp"
+    },
+    {
+      "id": "s6",
+      "alt": "Little Horse finds a round woolly sheep in the tall grass.",
+      "image": "images/09e6f7e4425a4d0ca31d.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "A sleepy Little Horse droops and yawns in the dusk.",
+      "image": "images/26aa6707dbcce2c449f9.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "Little Horse yawns a great big yawn.",
+      "image": "images/28db5aa5195239cfb13b.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "Little Horse lifts her ears at the sound of a giggle.",
+      "image": "images/ca18e900546a970011f6.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "Mama Horse steps out from behind the fence with a neigh, one side of her body hidden.",
+      "image": "images/73d072bd830618a02740.webp"
+    },
+    {
+      "id": "s16",
+      "alt": "Mama Horse swishes the yellow blanket from her mouth.",
+      "image": "images/8351a0a565db439e7671.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "The yellow blanket flaps on the fence in the golden sun.",
+      "image": "images/cc44a51fc9385aad9c7a.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "Mama Horse tucks the blanket onto Little Horse.",
+      "image": "images/7273ea652957b4af6d86.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "Little Horse and Mama walk into the barn as the animals say goodnight.",
+      "image": "images/0c1cc68ef547a40f0c56.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "Little Horse lies in the hay with moon and stars in the window.",
+      "image": "images/0fa2ebcb56450707a421.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "Little Horse is fast asleep under her blanket.",
+      "image": "images/dc0c0c4f2fc55a5cf69e.webp"
+    }
+  ]
+}

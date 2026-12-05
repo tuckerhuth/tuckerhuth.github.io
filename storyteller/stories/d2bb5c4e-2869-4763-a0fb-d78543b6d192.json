@@ -1,0 +1,405 @@
+{
+  "id": "d2bb5c4e-2869-4763-a0fb-d78543b6d192",
+  "title": "The Good Bubble Bun",
+  "description": "When Mom has to go to work at a bouncy castle, a little girl and her robot friend Clonk bake something to bring her for lunch.",
+  "minutes": 9,
+  "passages": [
+    {
+      "id": "p01",
+      "sceneId": "s-leave",
+      "text": "Jingle, jangle went Mom's keys. Zip went Mom's coat. Clomp, clomp went Mom's big work boots across the kitchen floor."
+    },
+    {
+      "id": "p02",
+      "sceneId": "s-sulk",
+      "text": "The little girl folded her arms. She stuck out her lip. \"You are a bad mom,\" she said. \"A nadi mom! You have to go to work.\""
+    },
+    {
+      "id": "p03",
+      "sceneId": "s-kiss",
+      "text": "Mom bent down and kissed her nose. \"I am a nadi mom today,\" she said. \"But somebody has to look after the bouncy castle.\""
+    },
+    {
+      "id": "p04",
+      "sceneId": "s-castle-up",
+      "text": "That was Mom's job. Every morning she switched on the big pump, and the bouncy castle grew up, up, up, puffing out its towers like a proud frog."
+    },
+    {
+      "id": "p05",
+      "sceneId": "s-bounce-kids",
+      "text": "Then the children came. They bounced and boinged and bumped. Mom kept her eye on every single one."
+    },
+    {
+      "id": "p06",
+      "sceneId": "s-bounce-kids",
+      "text": "\"Clonk will stay with you,\" said Mom. \"And at lunchtime you can both come and see me.\""
+    },
+    {
+      "id": "p07",
+      "sceneId": "s-clonk",
+      "text": "Clonk rolled in on his two wheels. He was round like a teapot and silver-blue all over. His big lamp eyes blinked. Blink. Blink."
+    },
+    {
+      "id": "p08",
+      "sceneId": "s-quiet",
+      "text": "\"Bye-bye, nadi mom,\" said the girl, very quietly. The door went click. The kitchen went quiet. Too quiet."
+    },
+    {
+      "id": "p09",
+      "sceneId": "s-bing",
+      "text": "Clonk pressed the button on his tummy. Bing! \"What shall we do?\" he asked."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-bing",
+      "text": "The girl thought hard. Her lip came back in. \"Let's bake Mom a lunch,\" she said. \"Something so good she will come home early.\""
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-sock",
+      "text": "Clonk's long bendy arm went everywhere at once. It found the flour. It found the bowl. It found a spoon, a whisk and, by mistake, a sock."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-sock",
+      "text": "\"No sock,\" said the girl. Clonk put the sock back."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-sneeze",
+      "text": "They poured. They stirred. Flour flew up and landed on Clonk's bolts like snow. He sneezed through the round empty hole where his nose should be. Fwoo!"
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-sneeze",
+      "text": "A cloud of flour blew across the kitchen. The girl laughed so hard she sat down on the floor."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-dough",
+      "text": "Then she patted the dough into a ball. It was soft and squidgy and very, very stretchy. Into the oven it went."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-oven",
+      "text": "They waited. They watched through the little window. The dough began to swell."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-oven",
+      "text": "It grew rounder. It grew shinier. It grew so round and so shiny that it looked exactly like a great golden bubble."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-bun",
+      "text": "Ding! Clonk's grabber lifted it out. It wobbled on the plate. Wibble, wobble."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-bun",
+      "text": "The girl clapped her floury hands. \"I baked a good bubble!\" she said. \"A really good bubble!\""
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-bun",
+      "text": "\"A splendid bubble,\" said Clonk, and his lamp eyes glowed pink."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-ride",
+      "text": "They wrapped the bubble bun in a tea towel. The girl held it on her lap, and Clonk rolled them both down the road to the park."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-ride",
+      "text": "But when they got to the bouncy castle, something was wrong. Something was very wrong."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-sag",
+      "text": "Ssssssssss, went the bouncy castle."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-sag",
+      "text": "One tower was flopping over like a sleepy ear. Then the other tower flopped too. The walls sagged. The floor went saggy and baggy and droopy."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-sag",
+      "text": "The children stood around in their socks, looking glum. And there in the middle was Mom, sinking slowly into the squish."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-sag",
+      "text": "\"There's a hole!\" Mom called. \"A tiny hole, and the pump is broken. The air is all leaking out!\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-sit",
+      "text": "Mom found the hole. Ssssss. She sat right on top of it. The hissing stopped."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-sit",
+      "text": "\"Hooray!\" said everyone."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-sit",
+      "text": "\"But I can't sit here forever,\" said Mom. \"Who will look after the children? Who will eat my lunch?\""
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-stand",
+      "text": "So Mom stood up. Ssssssss!"
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-pinch",
+      "text": "Clonk tried next. He stretched out his bendy arm and pinched the hole shut with his little grabber. Pinch!"
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-hat",
+      "text": "It worked! Then his arm got tired and wiggled. The grabber slipped. Ssssssss!"
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-hat",
+      "text": "The castle sagged even more. A tower slumped right onto Mom's head, like a very floppy hat."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-hat",
+      "text": "The girl looked at the hole. She looked at the bubble bun in her lap. Soft. Squidgy. Very, very stretchy."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-plug",
+      "text": "She tore off a piece of her good bubble. She squished it. She squashed it. And she pushed it right into the hole."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-plug",
+      "text": "The hissing stopped. It stayed stopped. The bubble bun stuck there, snug as a cork."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s-plug",
+      "text": "\"Clever girl!\" said Mom from under the floppy tower. \"But the castle is still flat. And the pump is still broken.\""
+    },
+    {
+      "id": "p38",
+      "sceneId": "s-look",
+      "text": "Everybody looked at the pump. Then everybody looked at Clonk."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s-look",
+      "text": "Clonk looked at the pump's long tube. He looked at the round empty hole in his face. Blink. Blink."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s-blow",
+      "text": "He pushed the tube right into his nose hole. It fitted perfectly. Then he took the biggest robot breath ever."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s-blow",
+      "text": "FWOOOOOOOOO!"
+    },
+    {
+      "id": "p42",
+      "sceneId": "s-blow",
+      "text": "Up came the walls. Up came the floor. Up popped one tower, then the other, lifting Mom right up on top, waving her arms."
+    },
+    {
+      "id": "p43",
+      "sceneId": "s-blow",
+      "text": "FWOOOOOO! Clonk blew and blew until his bolts rattled and his wheels lifted off the grass."
+    },
+    {
+      "id": "p44",
+      "sceneId": "s-popcorn",
+      "text": "The bouncy castle was bigger than ever. It was bouncier than ever. It was so bouncy that the children shot up like popcorn."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s-popcorn",
+      "text": "Boing! went a boy in green socks. Boing! went a girl with plaits. Boing, boing, BOING went Mom, all the way down from the tower."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s-together",
+      "text": "She landed right next to her girl. They bounced together, holding hands, higher and higher, until their tummies fizzed."
+    },
+    {
+      "id": "p47",
+      "sceneId": "s-together",
+      "text": "Clonk rolled on too. Every time he landed, his tummy button went bing! Boing, bing! Boing, bing!"
+    },
+    {
+      "id": "p48",
+      "sceneId": "s-heap",
+      "text": "At last they all flopped down in a heap, puffed out and giggling."
+    },
+    {
+      "id": "p49",
+      "sceneId": "s-heap",
+      "text": "Mom ate what was left of the bubble bun. \"This,\" she said, chewing, \"is the best bubble I have ever eaten.\""
+    },
+    {
+      "id": "p50",
+      "sceneId": "s-heap",
+      "text": "The girl leaned on Mom's shoulder. \"You're not a nadi mom now,\" she said."
+    },
+    {
+      "id": "p51",
+      "sceneId": "s-heap",
+      "text": "\"Then what kind of mom am I?\" asked Mom."
+    },
+    {
+      "id": "p52",
+      "sceneId": "s-heap",
+      "text": "The girl thought hard. \"A bouncy mom,\" she said."
+    },
+    {
+      "id": "p53",
+      "sceneId": "s-plugend",
+      "text": "And somewhere deep in the castle wall, a little piece of good bubble held tight, and kept all the bounce inside."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-leave",
+      "alt": "Mom stomps across the kitchen in her boots, zipping her coat and jingling her keys.",
+      "image": "images/08dc85b8bfccb2ecd70e.webp"
+    },
+    {
+      "id": "s-sulk",
+      "alt": "The girl folds her arms and sticks out her lip.",
+      "image": "images/ca9830b2d8ae799cbb34.webp"
+    },
+    {
+      "id": "s-kiss",
+      "alt": "Mom bends down and kisses the girl's nose.",
+      "image": "images/7d25fc70b8342f11d149.webp"
+    },
+    {
+      "id": "s-castle-up",
+      "alt": "The bouncy castle puffs up its towers as Mom switches on the pump.",
+      "image": "images/deef4898d6a2cee3768f.webp"
+    },
+    {
+      "id": "s-bounce-kids",
+      "alt": "Children bounce on the castle while Mom watches closely.",
+      "image": "images/03090d629568b0e6b5db.webp"
+    },
+    {
+      "id": "s-clonk",
+      "alt": "Clonk rolls into the kitchen blinking his lamp eyes.",
+      "image": "images/e6ff5c9f7d3b9bc4625e.webp"
+    },
+    {
+      "id": "s-quiet",
+      "alt": "The girl and Clonk stand alone in the quiet kitchen by the shut door.",
+      "image": "images/8955a6301342b50f0fdf.webp"
+    },
+    {
+      "id": "s-bing",
+      "alt": "Clonk presses his tummy button and the girl thinks of baking.",
+      "image": "images/e609751acc1ac00980ed.webp"
+    },
+    {
+      "id": "s-sock",
+      "alt": "Clonk's bendy arm grabs flour, a bowl, a spoon, a whisk and a sock.",
+      "image": "images/83b6322253c385263d44.webp"
+    },
+    {
+      "id": "s-sneeze",
+      "alt": "Clonk sneezes a cloud of flour and the girl laughs on the floor.",
+      "image": "images/fb596dc1618d4376ae0e.webp"
+    },
+    {
+      "id": "s-dough",
+      "alt": "The girl pats a stretchy dough ball.",
+      "image": "images/77beabba469e06cbad4b.webp"
+    },
+    {
+      "id": "s-oven",
+      "alt": "The girl and Clonk watch the dough swell in the oven.",
+      "image": "images/71d911487d2e95b0af7b.webp"
+    },
+    {
+      "id": "s-bun",
+      "alt": "Clonk lifts out the golden bubble bun and the girl claps.",
+      "image": "images/89d45956aea9cb4392ad.webp"
+    },
+    {
+      "id": "s-ride",
+      "alt": "Clonk rolls the girl down the road holding the wrapped bun.",
+      "image": "images/2d4c66764863f84f880e.webp"
+    },
+    {
+      "id": "s-sag",
+      "alt": "The bouncy castle hisses and sags with Mom sinking in the middle.",
+      "image": "images/cd8b25b173aa30d577a7.webp"
+    },
+    {
+      "id": "s-sit",
+      "alt": "Mom sits on the hole and everyone cheers.",
+      "image": "images/509f44d91b2ad7e5f25e.webp"
+    },
+    {
+      "id": "s-stand",
+      "alt": "Mom stands up and the hole hisses again.",
+      "image": "images/4655eed1373e9aa7a48f.webp"
+    },
+    {
+      "id": "s-pinch",
+      "alt": "Clonk pinches the hole shut with his grabber.",
+      "image": "images/33b65388cfd82501c9a7.webp"
+    },
+    {
+      "id": "s-hat",
+      "alt": "A floppy tower slumps onto Mom's head like a hat.",
+      "image": "images/fd4aa6f6b0b3139aea7c.webp"
+    },
+    {
+      "id": "s-plug",
+      "alt": "The girl pushes a piece of bubble bun into the hole.",
+      "image": "images/f9fc1acd937211b8093a.webp"
+    },
+    {
+      "id": "s-look",
+      "alt": "Everyone looks at Clonk.",
+      "image": "images/f6cfd8f745a479f96b2c.webp"
+    },
+    {
+      "id": "s-blow",
+      "alt": "Clonk blows into the tube and the castle rises with Mom on a tower.",
+      "image": "images/11edbe069a511435e284.webp"
+    },
+    {
+      "id": "s-popcorn",
+      "alt": "Children shoot up like popcorn and Mom bounces down.",
+      "image": "images/587b78f778bfa3259e75.webp"
+    },
+    {
+      "id": "s-together",
+      "alt": "Mom and the girl bounce holding hands with Clonk.",
+      "image": "images/03bfdce194cd2eedc953.webp"
+    },
+    {
+      "id": "s-heap",
+      "alt": "Everyone flops in a heap while Mom eats the bun.",
+      "image": "images/9f88bb41a2d9975863d8.webp"
+    },
+    {
+      "id": "s-plugend",
+      "alt": "The little piece of bubble bun plugs the hole in the castle wall.",
+      "image": "images/4ba14b431122a3658364.webp"
+    }
+  ]
+}

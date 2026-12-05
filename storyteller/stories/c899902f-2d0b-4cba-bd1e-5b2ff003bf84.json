@@ -1,0 +1,395 @@
+{
+  "id": "c899902f-2d0b-4cba-bd1e-5b2ff003bf84",
+  "title": "The Swirly Whirl Bakery",
+  "description": "A small poop and a puddle of pee climb out of the toilet and sneak into a bakery, where things get very swirly indeed.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "PLOP! A small brown poop landed in the toilet bowl. He bobbed, he wobbled, and he looked around with great interest."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s2",
+      "text": "SPLISH! A moment later, a puddle of pee came tinkling down beside him. She was yellow, quick, and very chatty."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s2",
+      "text": "\"Hello,\" said the poop. \"I'm Poop.\" \"Hello,\" said the pee. \"I'm Pee. Nice day for it.\" They shook hands, which was tricky, because neither of them had any."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s3",
+      "text": "Then they both looked up. High above them hung the silver handle. Everybody in a toilet knows what the handle does."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s3",
+      "text": "\"Flush,\" whispered Pee. \"Gone,\" whispered Poop. \"Before we've even seen anything.\" He sniffed. Then he sniffed again, much harder."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s4",
+      "text": "Through the little bathroom window floated the most glorious smell: warm sugar, hot butter, and cinnamon, curling in like a beckoning finger."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s4",
+      "text": "\"What IS that?\" said Pee. \"That,\" said Poop dreamily, \"is the bakery across the street. I have always wanted to see a bakery.\" \"You're ten minutes old.\" \"I've wanted it the whole ten minutes.\""
+    },
+    {
+      "id": "p8",
+      "sceneId": "s5",
+      "text": "So, while nobody was looking, Poop climbed up the side of the bowl, one squidgy squelch at a time. Pee ran up behind him, which pee is very good at."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s6",
+      "text": "They tumbled onto the windowsill just as a hand reached for the handle. WHOOSH went the toilet, and the two friends were already gone."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s7d",
+      "text": "Down the drainpipe they slid, round and round and round. Poop went bonk. Pee went whee. They landed in a flowerbed, and a worm fainted."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s8",
+      "text": "Across the street stood the bakery. Its sign said MRS CRUMB'S BUNS in gold curly letters, and its window was piled with loaves as fat as sleeping cats."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s8",
+      "text": "The door went DING. In marched Poop and Pee, as proud as anything. \"Two cinnamon buns, please,\" said Poop politely."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s7",
+      "text": "Mrs Crumb looked down. Her eyebrows shot up. Her mouth fell open. Then she screamed so loudly that a baguette fell off the shelf."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s9",
+      "text": "\"A POOP! In my BAKERY! And is that... a PEE?\" \"It's rude to point,\" said Pee. But Mrs Crumb was already grabbing a mop."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s9",
+      "text": "Poop and Pee fled. They skidded under the counter, past a sack of flour, and straight into the kitchen behind, where it was warm and smelled like heaven."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s9",
+      "text": "\"We need a disguise,\" panted Poop. He looked at a tray of chocolate buns cooling on the table. He looked at himself. Same colour. Same shape, nearly."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s10",
+      "text": "He climbed onto the tray, rolled in cocoa powder, wriggled into a sprinkle bowl, and sat very still in the middle row."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s10",
+      "text": "Pee slipped into a jug of lemon icing. She was exactly the right yellow. Nobody would ever know."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s10",
+      "text": "Mrs Crumb burst in with her mop, glaring left and right. But she did not stop. She was far too busy, and far too worried."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s10",
+      "text": "\"Oh, crumbs,\" she moaned. \"The Mayor's Grand Bun Contest is TODAY, at twelve o'clock. And my swirl buns won't swirl!\""
+    },
+    {
+      "id": "p21",
+      "sceneId": "s11",
+      "text": "She held up a bun. It was meant to be a beautiful spiral. Instead it was a flat, sad pancake, like a snail that had been sat on."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s11",
+      "text": "She tried again. She rolled the dough into a long sausage and coiled it round. In the oven it went. Out it came. Flat."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s11",
+      "text": "Third time. Flatter. \"It's hopeless,\" sniffed Mrs Crumb. \"Old Mr Gristle from the bakery on Pudding Lane will win again, and he'll do his smug little dance.\""
+    },
+    {
+      "id": "p24",
+      "sceneId": "s12",
+      "text": "Then the kitchen door went DING, and in came Mr Gristle himself, twirling his moustache. \"Just popping by to wish you luck,\" he said, which was a fib."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s12",
+      "text": "He spotted the tray of chocolate buns. \"Ooh, don't mind if I do,\" he said, and reached for the one in the middle row."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s13",
+      "text": "Poop froze. Mr Gristle's fingers came closer. Closer. Then the cocoa tickled Poop's nose, and he sneezed. \"AH-CHOO!\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s14",
+      "text": "Mr Gristle shrieked, leapt backwards, and sat down in a bowl of dough. \"The bun SNEEZED!\" He fled out the door with dough stuck to his trousers."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s14",
+      "text": "Mrs Crumb stared at Poop. Poop stared at Mrs Crumb. \"Sorry,\" he said. \"It was the cocoa. Also, I think your swirls are too loose.\""
+    },
+    {
+      "id": "p29",
+      "sceneId": "s14",
+      "text": "\"What would YOU know about swirls?\" said Mrs Crumb. Poop drew himself up tall. \"Madam,\" he said, \"swirling is the one thing I am truly excellent at.\""
+    },
+    {
+      "id": "p30",
+      "sceneId": "s15",
+      "text": "And he showed her. Tight at the bottom. Coil, coil, coil. Then up into a perfect point on top, with a cheeky little curl."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s15",
+      "text": "Mrs Crumb's eyes grew wide. Slowly, carefully, she copied him with the dough. Coil, coil, coil, and a curl on top."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s16",
+      "text": "Into the oven it went. They held their breath. Out it came, tall and golden and gloriously swirly. It did not flop one bit."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s16",
+      "text": "\"It's magnificent!\" cried Mrs Crumb. \"But it needs something. Some icing. Zigzag drizzle, very fine. My hands are too wobbly for it.\""
+    },
+    {
+      "id": "p34",
+      "sceneId": "s17",
+      "text": "A small voice spoke up from the lemon jug. \"I can do that,\" said Pee, climbing out. \"I have excellent aim. I've had a lot of practice.\""
+    },
+    {
+      "id": "p35",
+      "sceneId": "s17",
+      "text": "Mrs Crumb opened her mouth to scream again. Then she closed it, because the clock said a quarter to twelve, and a baker in trouble cannot be fussy."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s17",
+      "text": "\"Just the lemon icing,\" she said firmly. \"NOT you.\" \"Obviously,\" said Pee, looking offended. She filled the piping bag and took aim."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s18",
+      "text": "Zig, zag, zig, zag. Thin as thread, perfectly even, not one drip out of place. Mrs Crumb clapped her floury hands."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s19",
+      "text": "They made twelve buns, then twenty-four, then forty. Poop showed the swirl. Mrs Crumb rolled it. Pee drizzled the zigzag. The kitchen hummed like a song."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s19",
+      "text": "At twelve o'clock, Mrs Crumb carried the tray to the town square. Poop and Pee peeked out from her apron pocket, which was a little crowded."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s20",
+      "text": "Mr Gristle was there with his famous jam doughnuts, still with a patch of dough on his bottom. He was doing his smug little dance already."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s21",
+      "text": "The Mayor tasted his doughnut. \"Nice.\" Then she tasted Mrs Crumb's bun. She stopped chewing. Her eyes closed. A tiny happy squeak came out of her."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s21",
+      "text": "\"The WINNER,\" she announced, \"is this extraordinary swirly bun! What on earth is it called?\" Mrs Crumb glanced down at her pocket."
+    },
+    {
+      "id": "p43",
+      "sceneId": "s22",
+      "text": "\"It's called,\" she said slowly, \"the Swirly Whirl.\" In her pocket, Poop puffed up with pride, and Pee did a small, careful happy wiggle."
+    },
+    {
+      "id": "p44",
+      "sceneId": "s23",
+      "text": "Mr Gristle stamped his foot so hard his moustache came uncurled. Nobody even noticed."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s23",
+      "text": "That evening, Mrs Crumb carried her two helpers home. \"Thank you,\" she said. \"Truly. But you can't live in a bakery. Health and safety.\" \"We know,\" sighed Poop."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s24",
+      "text": "She popped them back into the toilet, very gently, and then she washed her hands for a very long time, with lots of soap."
+    },
+    {
+      "id": "p47",
+      "sceneId": "s24",
+      "text": "Poop looked up at the silver handle. This time he did not feel sad. \"Ready?\" he said. \"Ready,\" said Pee. \"I've heard it's the best slide in town.\""
+    },
+    {
+      "id": "p48",
+      "sceneId": "s25",
+      "text": "WHOOSH! Round and round and round they went, shrieking with joy, all the way down. \"WHEEEEE!\""
+    },
+    {
+      "id": "p49",
+      "sceneId": "s26",
+      "text": "And if you ever pass Mrs Crumb's bakery, look in the window. You'll see a sign: TRY OUR FAMOUS SWIRLY WHIRLS. They are coiled tight, with a cheeky curl on top, and a perfect yellow zigzag."
+    },
+    {
+      "id": "p50",
+      "sceneId": "s26",
+      "text": "Everybody loves them. And only Mrs Crumb knows who taught her how."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "A little brown poop bobs in the toilet water looking around.",
+      "image": "images/b42c582b9dd845a7628f.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "A yellow pee splashes down beside the poop and they greet each other.",
+      "image": "images/b3d3586a8b9fdc7ff169.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "Poop and Pee stare up at the silver flush handle looming above.",
+      "image": "images/a595f93434d348b3c503.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "A curly ribbon of bakery smell floats through the window to the sniffing poop.",
+      "image": "images/c38b46c3d771c48d6a9a.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "Poop climbs up the side of the bowl with Pee running behind.",
+      "image": "images/7c8118630ee38e1df8df.webp"
+    },
+    {
+      "id": "s6",
+      "alt": "Poop and Pee tumble onto the windowsill as a hand flushes the toilet.",
+      "image": "images/3b9770ba46fba51dff20.webp"
+    },
+    {
+      "id": "s7d",
+      "alt": "Poop and Pee land in a flowerbed by a drainpipe and a worm faints.",
+      "image": "images/cd4e043735716a7db136.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "The bakery across the street with its gold sign and window full of loaves.",
+      "image": "images/5db5c4a83f19c8932e6e.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "Mrs Crumb screams at Poop and Pee on her shop floor while a baguette falls.",
+      "image": "images/566f9e8542809a19fa1f.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "Mrs Crumb chases with a mop as Poop and Pee skid under the counter.",
+      "image": "images/007f5481a774fed3946b.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "Poop, covered in cocoa and sprinkles, hides among chocolate buns while Pee hides in the icing jug.",
+      "image": "images/166563381b6b4a2f2636.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "Mrs Crumb holds up a flat sad bun in despair.",
+      "image": "images/8e2202c29b88a6ab300b.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "Mr Gristle twirls his moustache as he enters the kitchen.",
+      "image": "images/4682f5229a158b4fb4f4.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "Poop sneezes in Mr Gristle's face as he reaches for him.",
+      "image": "images/8e263e9bd62778f04d42.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "Mr Gristle sits in a bowl of dough shrieking.",
+      "image": "images/85c15ad2d6b6b66e472d.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "Poop shows Mrs Crumb his perfect swirl shape.",
+      "image": "images/8f1ad0d8d187c5b651b9.webp"
+    },
+    {
+      "id": "s16",
+      "alt": "A tall golden swirly bun comes out of the oven.",
+      "image": "images/53274b9510818489d270.webp"
+    },
+    {
+      "id": "s17",
+      "alt": "Pee climbs out of the lemon jug offering to help.",
+      "image": "images/1979e656fdd56249a813.webp"
+    },
+    {
+      "id": "s18",
+      "alt": "Pee pipes a perfect zigzag of icing onto the bun as Mrs Crumb claps.",
+      "image": "images/778e37379b824a387ec9.webp"
+    },
+    {
+      "id": "s19",
+      "alt": "The three busily make tray after tray of swirly buns.",
+      "image": "images/4f9618802b2c03aa81f1.webp"
+    },
+    {
+      "id": "s20",
+      "alt": "In the town square, Mr Gristle dances smugly as Mrs Crumb arrives with Poop and Pee in her pocket.",
+      "image": "images/57c36d64aa2d37c90df5.webp"
+    },
+    {
+      "id": "s21",
+      "alt": "The Mayor tastes the swirly bun with eyes closed in bliss.",
+      "image": "images/2ab9df88cf12a3213d03.webp"
+    },
+    {
+      "id": "s22",
+      "alt": "Poop and Pee puff with pride in Mrs Crumb's pocket as the bun is named.",
+      "image": "images/df8fffab77dbdb430220.webp"
+    },
+    {
+      "id": "s23",
+      "alt": "Mr Gristle stamps his foot and his moustache uncurls.",
+      "image": "images/2b0cd2b55dd6aa70e94d.webp"
+    },
+    {
+      "id": "s24",
+      "alt": "Mrs Crumb gently places Poop and Pee back in the toilet.",
+      "image": "images/64f45bce48c0f380f867.webp"
+    },
+    {
+      "id": "s25",
+      "alt": "Poop and Pee whirl down the flush shrieking with joy.",
+      "image": "images/a55fc0d189b58d7375fc.webp"
+    },
+    {
+      "id": "s26",
+      "alt": "The bakery window displays Swirly Whirls with a sign.",
+      "image": "images/8119cbc262c25c177cb9.webp"
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "id": "8e4c4735-8391-4b7c-80c5-55f1dc70ed7b",
+  "title": "Enrico and the Gobblebooks",
+  "description": "Enrico the swordsman sails with the quiet library pirates into a crumbly lair to rescue their stolen books from a hungry, wriggling enemy.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s-wake",
+      "text": "Crunch. Crunch. Munch. That was the sound that woke Enrico in his hammock aboard the Quiet Quill, the ship of the library pirates."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s-wake",
+      "text": "He leapt up, tugged on his black boots and his red coat with the gold buttons, settled his feathered tricorn hat, and drew his silver rapier. \"Who goes there?\" he roared."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s-shush",
+      "text": "\"Shhh!\" said six library pirates at once, popping up from behind the bookshelves in their nightcaps. The loudest shush came from their captain, Prudence Hush."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s-shush",
+      "text": "Prudence Hush had spectacles on a chain, a cutlass she used mostly for slicing open parcels, and a stare that could quiet a thunderstorm. Enrico lowered his voice. \"Who goes there?\" he whispered."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s-shush",
+      "text": "Nobody answered. But in the lantern light they saw holes. Round, ragged holes, chewed straight through the spines of the books. And the bottom shelf was empty."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s-holes",
+      "text": "Prudence held up a single scrap of paper. It was nibbled all around the edges, like a biscuit. \"Bookworms,\" she breathed. \"The Gobblebooks. The oldest enemy of every librarian on the seven seas.\""
+    },
+    {
+      "id": "p7",
+      "sceneId": "s-trail",
+      "text": "A trail of paper crumbs led down the gangplank, across the beach, and into the dark mouth of a cave on a rocky island nearby."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s-trail",
+      "text": "\"They have taken our whole adventure shelf,\" said Prudence. Her voice wobbled. \"Even Snow on Grimtooth Peak. We were reading it aloud every night. We never got to the last chapter.\""
+    },
+    {
+      "id": "p9",
+      "sceneId": "s-trail",
+      "text": "Enrico remembered that book. Each evening the pirates had gathered to hear about two climbers struggling to the top of a snowy mountain, where something mysterious waited in the ice. He had pretended not to listen."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-twirl",
+      "text": "He twirled his long curling moustache. \"Then we shall get it back,\" he said, a little too loudly. Six library pirates glared. \"Quietly,\" he added."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-tunnel",
+      "text": "The cave was called the Gnawery. Its walls were not rock at all but lumpy grey papier-mâché, chewed and spat and shaped into tunnels by a thousand busy mouths."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-tunnel",
+      "text": "Torn words were stuck everywhere. Enrico read them as he crept past: \"once upon,\" \"dragon,\" \"and then,\" \"suddenly.\" It was like walking through a story that had been put in a blender."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-tunnel",
+      "text": "Prudence led the way, holding her lantern high. The library pirates tiptoed in a perfect line. Enrico tiptoed too, though his boots squeaked and his sword kept clanking against the walls."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-tunnel",
+      "text": "\"Shhh,\" hissed Prudence, for the fourth time. Enrico sighed. Being quiet, he thought, was much harder than sword fighting. At least in a sword fight you were allowed to shout."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-queen",
+      "text": "Deep inside, the tunnel opened into a vast hall. And there were the Gobblebooks."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-queen",
+      "text": "They were enormous, as long as rowing boats, plump and pale and squishy, with tiny round eyes and mouths that never stopped moving. They lay heaped on mountains of books, chomping page after page."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-queen-top",
+      "text": "Right at the top of the biggest pile sat the fattest Gobblebook of all, wearing a crown made of a bent bookmark. In her stubby arms she clutched Snow on Grimtooth Peak."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-queen-top",
+      "text": "\"The Queen of the Gobblebooks,\" whispered Prudence. \"We must sneak up, grab the books, and slip away before they notice. Not one sound.\""
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-queen-top",
+      "text": "The library pirates began to creep forward, silent as dust. Enrico followed. He did not squeak. He did not clank. He was very proud of himself."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-sneeze",
+      "text": "Then a puff of paper dust drifted up his nose. His moustache twitched. His eyes watered. \"Ah... ah... AH-CHOO!\""
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-attack",
+      "text": "A thousand tiny eyes swung toward them. The chomping stopped. The Gobblebooks reared up, and every one of them began to slither forward, mouths opening wide."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-attack",
+      "text": "\"Fresh books!\" gurgled the Queen. \"They have brought us fresh books!\" For the library pirates, of course, never went anywhere without a book tucked under each arm."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-sword",
+      "text": "Enrico leapt in front of his friends and swept his rapier through the air. Swish! Swash! The first Gobblebook simply opened its mouth and swallowed the tip of the sword, then spat it out, sticky."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-sword",
+      "text": "\"Too metal,\" it complained. The worms kept coming. The library pirates backed against the papier-mâché wall, clutching their books, and Prudence Hush, for once, had nothing to say."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-boast",
+      "text": "Enrico did not know what else to do. So he did what he always did when a fight was going badly. He jumped onto a rock, flung out his arm, and began to boast."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-boast",
+      "text": "\"Stand back, worms! Do you not know who I am? I am Enrico! I have climbed to the top of Grimtooth Peak itself, where the snow is so deep that eagles wear scarves!\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-boast",
+      "text": "This was not true. Enrico had never been near a mountain in his life. But he was very good at sounding as though he had."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-boast",
+      "text": "The Gobblebooks stopped. The Queen tilted her head. \"Grimtooth Peak?\" she said. \"We ate that. We ate the whole thing except the last chapter. We were saving it for pudding. What is at the top?\""
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-boast",
+      "text": "Enrico blinked. He had no idea what was at the top. But a hall full of hungry worms was watching him, so he took a deep breath and kept going."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-tale",
+      "text": "\"At the top,\" he boomed, \"frozen in the ice, I found... a dragon! A tiny dragon, no bigger than a teapot, who had been waiting a hundred years for someone to come and say hello!\""
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-tale",
+      "text": "The Gobblebooks gasped. One of them dropped the cookbook it was chewing. \"And then?\" it squeaked."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-tale",
+      "text": "\"And then,\" cried Enrico, pacing up and down his rock, \"the ice began to crack, and the mountain began to rumble, and the snow came thundering down toward us like a great white wave!\""
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-understand",
+      "text": "Prudence Hush stared. She looked at the worms, perfectly still, mouths hanging open. Not one of them was chewing. She looked at Enrico, shouting at the top of his lungs. Then she understood."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-understand",
+      "text": "A story read from a book could be eaten. But a story told out loud was made of air. There was nothing to chew. All a Gobblebook could do was listen, and want more."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-gather",
+      "text": "While Enrico roared on about avalanches and teapot dragons, the library pirates slipped quietly among the piles, gathering every book they could carry. Even the Queen did not notice her crown slide over one eye."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-bow",
+      "text": "\"And so the little dragon flew us down the mountain on its back,\" Enrico finished, \"and that... is the end!\" He bowed so low his feather brushed the floor."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s-more",
+      "text": "There was a long silence. Then, from somewhere behind the worms, came a voice that had never once been raised in all its years at sea. \"MORE!\" bellowed Prudence Hush."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s-more",
+      "text": "Everyone turned. Prudence went pink to the tips of her ears. But the Gobblebooks were nodding. \"More!\" they gurgled. \"More, more, more!\""
+    },
+    {
+      "id": "p39",
+      "sceneId": "s-deal",
+      "text": "So a deal was struck. The Gobblebooks gave back every unchewed book and promised to eat only old newspapers and the boring bits of instruction leaflets."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s-deal",
+      "text": "In return, the Quiet Quill would drop anchor at the Gnawery every Friday night, and somebody would stand on the rock and tell a story at the very top of their voice."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s-picnic",
+      "text": "Back on the ship, Prudence opened the real last chapter of Snow on Grimtooth Peak. At the top of the mountain, in the ice, the climbers found nothing but a frozen picnic basket."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s-picnic",
+      "text": "The library pirates looked at one another. \"I like Enrico's ending better,\" whispered the smallest one. Nobody shushed her."
+    },
+    {
+      "id": "p43",
+      "sceneId": "s-friday",
+      "text": "And on Friday nights, out in the dark of the Gnawery, the walls shook with Enrico's booming voice, and the library pirates sat among the worms, and nobody, not even Prudence Hush, said shhh."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-wake",
+      "alt": "Enrico leaps from his hammock with his rapier drawn, shouting.",
+      "image": "images/44c1d0e64ddf774c0b13.webp"
+    },
+    {
+      "id": "s-shush",
+      "alt": "Captain Prudence Hush and her crew pop up from the shelves in nightcaps, shushing Enrico.",
+      "image": "images/04e5d1becb66ec455437.webp"
+    },
+    {
+      "id": "s-holes",
+      "alt": "Prudence holds up a nibbled scrap of paper beside books chewed full of holes.",
+      "image": "images/62b65c5f0987fe49b3dc.webp"
+    },
+    {
+      "id": "s-trail",
+      "alt": "A trail of paper crumbs leads from the ship across a beach into a dark cave.",
+      "image": "images/34f4dfd99daac9ced8eb.webp"
+    },
+    {
+      "id": "s-twirl",
+      "alt": "Enrico twirls his moustache and declares they'll get the book back while the pirates glare.",
+      "image": "images/45649ecab6a8dd49293c.webp"
+    },
+    {
+      "id": "s-tunnel",
+      "alt": "The pirates tiptoe in a line through a papier-mâché tunnel stuck with torn words, Enrico clanking behind.",
+      "image": "images/ae23007f7ed0f8530b3d.webp"
+    },
+    {
+      "id": "s-queen",
+      "alt": "Prudence, Enrico and the pirates peek from the tunnel into a vast hall full of pale worms chomping on heaps of books.",
+      "image": "images/05716d01a7833257b745.webp"
+    },
+    {
+      "id": "s-queen-top",
+      "alt": "The fattest Gobblebook, crowned with a bent bookmark, sits atop the biggest book pile clutching Snow on Grimtooth Peak.",
+      "image": "images/2f05a7956a718bf4a6e5.webp"
+    },
+    {
+      "id": "s-sneeze",
+      "alt": "Enrico sneezes enormously while the pirates creep among the worms.",
+      "image": "images/58cde59f051384685a42.webp"
+    },
+    {
+      "id": "s-attack",
+      "alt": "The worms rear up and slither toward the pirates with mouths wide.",
+      "image": "images/a507a4163fd2a24df590.webp"
+    },
+    {
+      "id": "s-sword",
+      "alt": "A worm swallows the tip of Enrico's rapier.",
+      "image": "images/40707d1bec62143213d1.webp"
+    },
+    {
+      "id": "s-boast",
+      "alt": "Enrico stands on a rock boasting with arm flung out as the worms stop.",
+      "image": "images/129116a2f29638d3c478.webp"
+    },
+    {
+      "id": "s-tale",
+      "alt": "Spellbound worms listen open-mouthed as Enrico tells about a teapot-sized dragon.",
+      "image": "images/3a209035c0fbe6245c9e.webp"
+    },
+    {
+      "id": "s-understand",
+      "alt": "Prudence stares and realises the worms cannot eat a story told aloud.",
+      "image": "images/7facb8b67c607156c55d.webp"
+    },
+    {
+      "id": "s-gather",
+      "alt": "Pirates sneak books away while the Queen's crown slips over one eye.",
+      "image": "images/3306fbd79d87b288254a.webp"
+    },
+    {
+      "id": "s-bow",
+      "alt": "Enrico bows low on his rock, feather brushing the floor.",
+      "image": "images/cb1db48922c9cf646ef6.webp"
+    },
+    {
+      "id": "s-more",
+      "alt": "Prudence bellows MORE while everyone turns to stare.",
+      "image": "images/a969f4d3239d1065d1c2.webp"
+    },
+    {
+      "id": "s-deal",
+      "alt": "The worms hand back books and nibble old newspapers.",
+      "image": "images/067ec1610aeeb6c28760.webp"
+    },
+    {
+      "id": "s-picnic",
+      "alt": "Prudence reads the last chapter as the crew look at a picture of a frozen picnic basket.",
+      "image": "images/528bda4090f9fd925b56.webp"
+    },
+    {
+      "id": "s-friday",
+      "alt": "Enrico tells a story on the rock as pirates sit among the worms.",
+      "image": "images/86f14b846e866cd6873a.webp"
+    }
+  ]
+}

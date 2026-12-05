@@ -1,0 +1,470 @@
+{
+  "id": "aaea581b-f83d-4551-9fb9-31162d9f7a6f",
+  "title": "Grandpa's Tuesday Cog",
+  "description": "When Milo goes down to his grandfather's basement for a jar of pickles, he finds a door that was never meant for him and a world that runs on more than he ever guessed.",
+  "minutes": 14,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s-sunday",
+      "text": "Every Sunday, Milo was sent to Grandpa Augustus's house, and every Sunday was exactly the same as the one before."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s-sunday",
+      "text": "Grandpa sat in his green armchair in his brown cardigan, doing the crossword in pencil, humming the same four notes of a song nobody had ever heard the end of."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s-sunday",
+      "text": "\"Seven letters,\" Grandpa would say. \"Means 'extremely dull.'\" And Milo, flicking a rubber band against the window, would think: you, Grandpa. It's you."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s-sunday",
+      "text": "This Sunday, Grandpa looked up from his puzzle. \"Be a good lad and fetch the pickles from the basement. Top shelf, behind the beetroot.\""
+    },
+    {
+      "id": "p5",
+      "sceneId": "s-sunday",
+      "text": "Milo had never once been allowed down there. He went quickly, before Grandpa could change his mind."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s-jars",
+      "text": "The basement smelled of damp cardboard and old soap. There were shelves of jars: beetroot, onions, plums, and something purple labelled only DO NOT."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s-jars",
+      "text": "Milo found the pickles. He also found, because he could never leave anything alone, that one jar of beetroot would not lift. It was glued to the shelf."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s-basement",
+      "text": "So he twisted it instead. Something clunked. The whole shelf swung inward like a door, and a cold blue light spilled out across his shoes."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s-lab",
+      "text": "Behind the shelf was a room as long as a train carriage. The walls were covered in blueprints, pinned three deep, drawn in Grandpa's small, tidy handwriting."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-lab",
+      "text": "There were glass tubes fizzing with lightning. There was a chalkboard crammed with sums that went all the way round the corner. There was a brass telescope pointing straight at the floor."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-lab",
+      "text": "And in the middle stood a tall copper cabinet, like a telephone box made by somebody who had never seen a telephone. A sign on the door read: THE DOWNWARDS LIFT. KEEPER ONLY."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-lab",
+      "text": "\"Keeper of what?\" Milo whispered. Then, because he was Milo, he opened the door and pressed the only button."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-plunge",
+      "text": "The floor dropped out of his stomach. The cabinet plunged, rattling and whistling, down and down and down, until Milo was quite sure he had left his ears somewhere near the top."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-plunge",
+      "text": "Then it stopped, with a gentle ding, as if nothing extraordinary had happened at all."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-cavern",
+      "text": "Milo stepped out into the biggest room in the world."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-cavern",
+      "text": "It was a cavern made of machinery. Gears as wide as football pitches turned slowly overhead. Pistons sighed. Chains clanked across the ceiling like enormous bracelets."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-cavern",
+      "text": "In the very centre hung a clock face so huge that its hands could have been bridges. But it did not show hours. It showed days: Monday, Tuesday, Wednesday, all the way round."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-ponder",
+      "text": "\"Ah,\" said a voice near his knee. \"You are not Augustus.\""
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-ponder",
+      "text": "It was a tortoise. A clockwork tortoise, with a shell of riveted brass and a key turning slowly in its back."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-ponder",
+      "text": "\"My name is Ponderous,\" said the tortoise. \"I am the assistant. And you are standing on the Wednesday lever.\""
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-ponder",
+      "text": "Milo jumped off it. \"What is this place?\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-ponder",
+      "text": "\"The Gearhouse,\" said Ponderous, as if that were obvious. \"It keeps the world turning. Days into nights. Mondays into Tuesdays. Without it, everything would simply... stop.\""
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-ponder",
+      "text": "\"And my grandpa—\""
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-ponder",
+      "text": "\"Is the Keeper. Every night, while the world sleeps, he oils, winds and mends it. Nobody alive is more powerful. He could cancel Christmas with a spanner.\""
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-ponder",
+      "text": "Milo thought of the cardigan. The crossword. The four notes of the song. \"He does the crossword in pencil,\" he said weakly."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-ponder",
+      "text": "\"Very sensible,\" said Ponderous. \"Mistakes can be rubbed out. Please do not touch that.\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-cog",
+      "text": "Milo had already touched it. It was a small, shiny cog sitting on a ledge, and his fingers simply could not help themselves."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-fall",
+      "text": "He gave it the tiniest spin. It wobbled. It rolled. It dropped off the ledge, bounced down a flight of iron steps, ping, ping, ping, and vanished into the machinery."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-fall",
+      "text": "Ponderous closed his eyes slowly. \"That,\" he said, \"was Tuesday.\""
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-clock",
+      "text": "Far above, the giant clock gave a horrible grinding shudder. Its hand, creeping toward Tuesday, juddered, slipped, and jumped straight on to Wednesday."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-clock",
+      "text": "Then it lurched back to Monday. Then forward to Saturday. All across the cavern, gears began to grumble."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-clock",
+      "text": "\"Up on the surface,\" said Ponderous, \"people are having breakfast twice and forgetting lunch entirely. Get it back. Quickly.\""
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-chase",
+      "text": "Milo ran. He clattered down the iron steps, following the faint ping of the cog. He squeezed between two pistons that hissed at him like offended cats."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-chase",
+      "text": "He crawled under a conveyor belt carrying spare Thursdays, all neatly folded. He leapt a chain as it whipped past, missing his nose by a whisker."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-chase",
+      "text": "Behind him, Ponderous was following at full speed, which was very slowly. \"Left!\" he called. \"No, your other left!\""
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-pipe",
+      "text": "At last Milo saw it. The Tuesday cog had rolled into a narrow pipe in the wall and wedged itself, glinting, just beyond his reach."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s-pipe",
+      "text": "He pushed his arm in to the shoulder. His fingertips brushed the cog. It wobbled, slid further in, and stuck again."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s-pipe",
+      "text": "He tried a stick. He tried his shoelace, tied in a loop. He tried shouting at it, which did not help, but felt as if it might."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s-pipe",
+      "text": "Overhead, the clock lurched to Friday, then Sunday, then something that said only BLORP, which Milo was fairly sure was not a day at all."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s-pipe",
+      "text": "\"There is a speaking tube,\" said Ponderous, arriving at last. \"It goes to the armchair. He keeps the end in his cardigan pocket.\""
+    },
+    {
+      "id": "p41",
+      "sceneId": "s-pipe",
+      "text": "Milo stared at the brass funnel on the wall. Calling Grandpa meant admitting everything. The twisted jar, the button, the cog."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s-call",
+      "text": "The clock shrieked. Milo grabbed the funnel. \"Grandpa? It's me. I'm in the Gearhouse. I've lost Tuesday.\""
+    },
+    {
+      "id": "p43",
+      "sceneId": "s-call",
+      "text": "There was a long pause. Then a calm voice said, \"Don't touch anything else.\""
+    },
+    {
+      "id": "p44",
+      "sceneId": "s-call",
+      "text": "Grandpa arrived ninety seconds later, which Milo would later work out was impossible. He was still wearing his slippers and holding his crossword pencil behind one ear."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s-arrive",
+      "text": "But he did not walk like a man in slippers. He strode across the cavern, laying one hand on each machine as he passed, and every gear he touched settled and purred."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s-watch",
+      "text": "From his cardigan he pulled a silver pocket watch and clicked it once. The grinding stopped dead. The whole Gearhouse held its breath."
+    },
+    {
+      "id": "p47",
+      "sceneId": "s-watch",
+      "text": "\"I can pause it for four minutes,\" said Grandpa. \"Not a second more. Where is it?\""
+    },
+    {
+      "id": "p48",
+      "sceneId": "s-elbow",
+      "text": "Milo pointed at the pipe. Grandpa rolled up his sleeve and pushed his arm in. It stopped at the elbow. His arm was far too big."
+    },
+    {
+      "id": "p49",
+      "sceneId": "s-elbow",
+      "text": "\"Mine's too short,\" said Milo miserably. \"I already tried.\""
+    },
+    {
+      "id": "p50",
+      "sceneId": "s-elbow",
+      "text": "Grandpa looked at the pipe. Then he looked at Milo, very hard, the way he looked at a difficult clue. \"Not if you go in head first.\""
+    },
+    {
+      "id": "p51",
+      "sceneId": "s-ferret",
+      "text": "So Milo wriggled into the pipe like a ferret, while Grandpa held him firmly by both ankles. It was dark and greasy and smelled of a thousand old Tuesdays."
+    },
+    {
+      "id": "p52",
+      "sceneId": "s-ferret",
+      "text": "\"Two minutes,\" called Ponderous."
+    },
+    {
+      "id": "p53",
+      "sceneId": "s-heap",
+      "text": "Milo stretched. His fingers closed around the cog. \"Got it! Pull!\" Grandpa pulled, and Milo shot out of the pipe and landed on top of him in a heap."
+    },
+    {
+      "id": "p54",
+      "sceneId": "s-slot",
+      "text": "They ran to the clock together, Grandpa's slippers flapping. Grandpa boosted Milo up the ladder, and Milo slotted the Tuesday cog home with a satisfying clunk."
+    },
+    {
+      "id": "p55",
+      "sceneId": "s-slot",
+      "text": "\"Ten seconds,\" said Ponderous. Grandpa clicked the watch. The great hand swept smoothly round and settled exactly where it should. Every gear in the Gearhouse sighed with relief."
+    },
+    {
+      "id": "p56",
+      "sceneId": "s-slot",
+      "text": "Milo sat down on the floor, black with grease. \"I'm sorry,\" he said. \"I touch things. I can't help it. Mum says my fingers have their own opinions.\""
+    },
+    {
+      "id": "p57",
+      "sceneId": "s-talk",
+      "text": "Grandpa sat down beside him, knees creaking. \"So did mine,\" he said. \"That's how I found this place. I was eleven, and I twisted the wrong jar.\""
+    },
+    {
+      "id": "p58",
+      "sceneId": "s-talk",
+      "text": "Milo stared. \"You were a fidget?\""
+    },
+    {
+      "id": "p59",
+      "sceneId": "s-talk",
+      "text": "\"The worst. Why do you think I do the crossword? It gives my hands something to do while my head keeps the world running.\""
+    },
+    {
+      "id": "p60",
+      "sceneId": "s-talk",
+      "text": "Milo thought about all those Sundays. \"I thought you just found me boring. You never said much.\""
+    },
+    {
+      "id": "p61",
+      "sceneId": "s-talk",
+      "text": "Grandpa laughed, a real one, surprised out of him. \"I thought you found me boring. Seven letters, 'extremely dull.' I saw your face.\""
+    },
+    {
+      "id": "p62",
+      "sceneId": "s-talk",
+      "text": "\"Tedious,\" said Milo, and went red. Grandpa only nodded. \"Good answer. Wrong man.\""
+    },
+    {
+      "id": "p63",
+      "sceneId": "s-talk",
+      "text": "Then he looked up at the endless gears, and his voice went quiet. \"It's a big machine for one old pair of hands. There are pipes I can't reach any more. I've been doing it alone for a long time.\""
+    },
+    {
+      "id": "p64",
+      "sceneId": "s-talk",
+      "text": "Ponderous cleared his throat. \"I am present,\" he said, a little hurt."
+    },
+    {
+      "id": "p65",
+      "sceneId": "s-talk",
+      "text": "\"Alone apart from Ponderous,\" Grandpa agreed."
+    },
+    {
+      "id": "p66",
+      "sceneId": "s-talk",
+      "text": "They rode the Downwards Lift back up, which, Milo discovered, was even worse going upwards. They came out into the basement, and Grandpa swung the shelf shut."
+    },
+    {
+      "id": "p67",
+      "sceneId": "s-talk",
+      "text": "Back in the sitting room, the clock on the mantelpiece said Sunday. It was still Sunday. It had been Sunday all along, more or less."
+    },
+    {
+      "id": "p68",
+      "sceneId": "s-home",
+      "text": "Grandpa settled into his green armchair and picked up his crossword. Milo sat on the arm of it, and hummed the four notes, and Grandpa hummed the fifth."
+    },
+    {
+      "id": "p69",
+      "sceneId": "s-home",
+      "text": "\"Same time next week?\" said Grandpa, not looking up."
+    },
+    {
+      "id": "p70",
+      "sceneId": "s-home",
+      "text": "\"Next week,\" said Milo. \"And I'm bringing a torch for the pipes.\""
+    },
+    {
+      "id": "p71",
+      "sceneId": "s-home",
+      "text": "\"Bring the pickles back up, too,\" said Grandpa. \"You left them on the Wednesday lever.\""
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-sunday",
+      "alt": "Grandpa does his crossword in the armchair while Milo flicks a rubber band at the window.",
+      "image": "images/09f68063236116b9ca89.webp"
+    },
+    {
+      "id": "s-jars",
+      "alt": "Milo stands at the foot of the basement stairs peering along shelves of jars, one purple jar labelled DO NOT.",
+      "image": "images/621c9e8ff5e6d9f6cef7.webp"
+    },
+    {
+      "id": "s-basement",
+      "alt": "Milo twists a beetroot jar and the basement shelf swings open, spilling blue light.",
+      "image": "images/c7262130263f11e6ef2e.webp"
+    },
+    {
+      "id": "s-lab",
+      "alt": "Milo stares into a secret lab full of blueprints, lightning tubes and a copper lift cabinet.",
+      "image": "images/064e8ce42247f81fb2a1.webp"
+    },
+    {
+      "id": "s-plunge",
+      "alt": "Milo clings inside the copper cabinet as it plunges down a dark shaft.",
+      "image": "images/b05d1e9e878f8b90d170.webp"
+    },
+    {
+      "id": "s-cavern",
+      "alt": "Milo steps out into a vast cavern of gears beneath a giant clock of days.",
+      "image": "images/1606cd748f98096afa65.webp"
+    },
+    {
+      "id": "s-ponder",
+      "alt": "A clockwork tortoise speaks to Milo, who is standing on a lever.",
+      "image": "images/929cd19c7a692439b2a8.webp"
+    },
+    {
+      "id": "s-cog",
+      "alt": "Milo spins a small shiny cog on a ledge.",
+      "image": "images/13e19a0f1e82e8d2cd39.webp"
+    },
+    {
+      "id": "s-fall",
+      "alt": "The cog bounces down iron steps while Milo grabs at it.",
+      "image": "images/9e25b3c3a89a6aa9604e.webp"
+    },
+    {
+      "id": "s-clock",
+      "alt": "The giant day-clock shudders and its hand jumps to Wednesday.",
+      "image": "images/8bce7f40179636db9cad.webp"
+    },
+    {
+      "id": "s-chase",
+      "alt": "Milo leaps a whipping chain as he runs through the machinery.",
+      "image": "images/086cff2fe35d8ca6c2b5.webp"
+    },
+    {
+      "id": "s-pipe",
+      "alt": "Milo pushes his arm into a narrow pipe reaching for the stuck cog.",
+      "image": "images/4237fe549f186c7585d6.webp"
+    },
+    {
+      "id": "s-call",
+      "alt": "Milo shouts into a brass funnel on the wall while the clock goes wild.",
+      "image": "images/6e6b0d21ef8597a95b4a.webp"
+    },
+    {
+      "id": "s-arrive",
+      "alt": "Grandpa strides across the cavern in slippers, touching machines that calm.",
+      "image": "images/30fb76e3467b6e173f73.webp"
+    },
+    {
+      "id": "s-watch",
+      "alt": "Grandpa clicks a silver pocket watch and the whole Gearhouse freezes.",
+      "image": "images/efa1ac73e05c5fb2fbf2.webp"
+    },
+    {
+      "id": "s-elbow",
+      "alt": "Grandpa's arm is stuck at the elbow in the pipe.",
+      "image": "images/134db5310ec99aacae0f.webp"
+    },
+    {
+      "id": "s-ferret",
+      "alt": "Grandpa holds Milo's ankles as Milo wriggles head first into the pipe.",
+      "image": "images/3bbefb5acb96c5eb88a4.webp"
+    },
+    {
+      "id": "s-heap",
+      "alt": "Milo shoots out of the pipe with the cog and lands on Grandpa.",
+      "image": "images/ae00e7d9951624c0be59.webp"
+    },
+    {
+      "id": "s-slot",
+      "alt": "Milo slots the cog into the giant clock from a ladder.",
+      "image": "images/a6e06b129caa193bc6ed.webp"
+    },
+    {
+      "id": "s-talk",
+      "alt": "Milo and Grandpa sit side by side on the cavern floor laughing together.",
+      "image": "images/2b8fea9cfd1f639c6c6e.webp"
+    },
+    {
+      "id": "s-home",
+      "alt": "Milo sits on the armchair arm humming with Grandpa.",
+      "image": "images/440fec9c05eb6e3bb284.webp"
+    }
+  ]
+}

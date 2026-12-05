@@ -7,6 +7,210 @@
     "cover": "images/c2724bba5bcdc68ef47f.webp"
   },
   {
+    "id": "c899902f-2d0b-4cba-bd1e-5b2ff003bf84",
+    "title": "The Swirly Whirl Bakery",
+    "description": "A small poop and a puddle of pee climb out of the toilet and sneak into a bakery, where things get very swirly indeed.",
+    "minutes": 10,
+    "cover": "images/b42c582b9dd845a7628f.webp"
+  },
+  {
+    "id": "d2bb5c4e-2869-4763-a0fb-d78543b6d192",
+    "title": "The Good Bubble Bun",
+    "description": "When Mom has to go to work at a bouncy castle, a little girl and her robot friend Clonk bake something to bring her for lunch.",
+    "minutes": 9,
+    "cover": "images/08dc85b8bfccb2ecd70e.webp"
+  },
+  {
+    "id": "a2180406-b985-45ef-a197-b5db96e5bd45",
+    "title": "The Crown, the Clue, the Clonk",
+    "description": "Princess Tilly's crown vanishes from a park bench, and a round little robot is the first suspect in a mystery that leads them both somewhere very high.",
+    "minutes": 10,
+    "cover": "images/184af9a0e9da94d14012.webp"
+  },
+  {
+    "id": "aaea581b-f83d-4551-9fb9-31162d9f7a6f",
+    "title": "Grandpa's Tuesday Cog",
+    "description": "When Milo goes down to his grandfather's basement for a jar of pickles, he finds a door that was never meant for him and a world that runs on more than he ever guessed.",
+    "minutes": 14,
+    "cover": "images/09f68063236116b9ca89.webp"
+  },
+  {
+    "id": "add04b0b-3bcb-47c6-b6bb-87caf92bf0d9",
+    "title": "Detective Coil and the Waa-Waa Babies",
+    "description": "A robot detective with springy arms and a whirly head takes in a basket of crying babies, and his house will never be the same.",
+    "minutes": 10,
+    "cover": "images/70da173d04be611afc63.webp"
+  },
+  {
+    "id": "aea91495-ea3d-4a64-96da-806deaea3d5d",
+    "title": "Peter and the Zap-Zap Hunter",
+    "description": "Peter, a quick little bird, a proud duck and a sneaky cat meet a hungry wolf in the green meadow, and someone surprising comes out of the trees.",
+    "minutes": 10,
+    "cover": "images/012552238568ed594a94.webp",
+    "kind": "comic"
+  },
+  {
+    "id": "7aa2aa8a-3450-423e-b9ee-a644f796f24d",
+    "title": "Shuffle, Stomp, Uuurgh!",
+    "description": "A small green zombie shuffles into a dark graveyard to find someone to play with, but everyone he meets runs away.",
+    "minutes": 5,
+    "cover": "images/d321b5bbed5a29671943.webp"
+  },
+  {
+    "id": "fe11a5cb-cc00-4550-ace9-64522e1aa3ca",
+    "title": "Frederick's Peppermint Profits",
+    "description": "A lighthouse keeper in need of money wanders into the woods, finds a house you could eat, and has a very sweet idea about what to do with it.",
+    "minutes": 5,
+    "cover": "images/356913e95f51420c028b.webp"
+  },
+  {
+    "id": "653f4a3e-3609-4d0b-a3fa-201954303212",
+    "title": "The Empty Sleeping Bag",
+    "description": "When an astronaut vanishes from a shuttle in the middle of the night, his crewmates must search every shadowed corner of their small ship to learn where he went and why.",
+    "minutes": 10,
+    "cover": "images/56c7ee2e03c86f50830b.webp"
+  },
+  {
+    "id": "b528da79-862e-4565-9ad8-20476fc9490a",
+    "title": "Pop Goes the Sprinkler",
+    "description": "At a big bouncy hotel, a girl named Nell and a fixer named Felix keep watch on a tiny red bulb in the ceiling and find out what it can do.",
+    "minutes": 10,
+    "cover": "images/5a7801eb9bab148ab65b.webp"
+  },
+  {
+    "id": "351d3d86-dbee-4746-aba6-2c1f8d63f04d",
+    "title": "Gulp and the Grumbly Troll",
+    "description": "Gulp the garbage truck loves every stinky, smelly thing on his route, until one morning a bin goes missing.",
+    "minutes": 5,
+    "cover": "images/26d857b9fa2fc4d20f90.webp"
+  },
+  {
+    "id": "d455f23d-4f3b-49f6-bc01-89cd194c7fdb",
+    "title": "Wibble Wobble Who Done It?",
+    "description": "Three police officers at a busy building site follow sticky clues to find out who has been making the new walls wobble.",
+    "minutes": 9,
+    "cover": "images/d08fd0ef210ccbd10f42.webp"
+  },
+  {
+    "id": "8e4c4735-8391-4b7c-80c5-55f1dc70ed7b",
+    "title": "Enrico and the Gobblebooks",
+    "description": "Enrico the swordsman sails with the quiet library pirates into a crumbly lair to rescue their stolen books from a hungry, wriggling enemy.",
+    "minutes": 10,
+    "cover": "images/44c1d0e64ddf774c0b13.webp"
+  },
+  {
+    "id": "98d58e9e-8cb6-4597-9b30-1f1404750fb9",
+    "title": "Bo and the Wobble-Jellies",
+    "description": "Bo visits a glowing jellyfish garden under the sea and helps a mommy jellyfish count her wiggly babies.",
+    "minutes": 5,
+    "cover": "images/ff87baade4d09a6eee6b.webp"
+  },
+  {
+    "id": "84540ed5-23a6-405e-af8b-837e2d938cf0",
+    "title": "Enrico and the Tea-Party Pirates",
+    "description": "A dashing swordsman on the high seas faces the strangest pirate crew that ever raised a flag.",
+    "minutes": 5,
+    "cover": "images/7151ebf6a51999f8d5e6.webp"
+  },
+  {
+    "id": "3861b1d7-b7b1-4582-8756-d74a05c29272",
+    "title": "Who Toots in the Caboose?",
+    "description": "A sleepy little mouse on a night train keeps hearing noises from the next carriage and wants to know who is making them.",
+    "minutes": 5,
+    "cover": "images/f093dff3c2f54106c053.webp"
+  },
+  {
+    "id": "6034472c-36da-4008-a2e8-2fd0f37b4533",
+    "title": "Little Lamb, Big Baa",
+    "description": "A little lamb chases a red kite over the hill and then goes looking for her flock among all the fluffy things she can find.",
+    "minutes": 5,
+    "cover": "images/391d50f2d33afbf519da.webp"
+  },
+  {
+    "id": "bdc2bc38-9d4a-496e-9ab7-c3041bdbb957",
+    "title": "Barnaby and the Buzzing Bell",
+    "description": "Barnaby, a bear who can never pass by anyone needing help, leads two very different friends deep into the forest after the finest honey in the world.",
+    "minutes": 5,
+    "cover": "images/135eb1d8a02e037d4a91.webp"
+  },
+  {
+    "id": "258269e3-8df8-41b4-a872-0e5224ee91e3",
+    "title": "Mr. Pell Straightens Things",
+    "description": "A spy stuck at a basement desk for years is suddenly sent out on one foggy night, to a seaside pier, because his enemies have no idea what he looks like.",
+    "minutes": 5,
+    "cover": "images/d78d59fcd00acffe6e02.webp"
+  },
+  {
+    "id": "524d52de-2f03-41f3-bbb7-0572b63d2fa6",
+    "title": "The Case of the Holey Cookie",
+    "description": "Grumpy Inspector Grumbleby and his clumsy helper Pip hurry to the bakery to solve a most mysterious crime.",
+    "minutes": 5,
+    "cover": "images/55b605bfe3d366b58568.webp"
+  },
+  {
+    "id": "9910f654-4f99-42a0-b32d-59d20921e597",
+    "title": "Clip-Clop, Little Horse",
+    "description": "A little horse trots around the farm at bedtime, looking for one special thing before she can sleep.",
+    "minutes": 5,
+    "cover": "images/0cb8fe24d9dbd7ff7422.webp"
+  },
+  {
+    "id": "2757f807-f5a1-41a1-ae78-86f0aad97bb0",
+    "title": "Enkidu and the Fly-Mouse",
+    "description": "Enkidu, a very fluffy cat who is very easily startled, faces the most tempting creature that ever buzzed or squeaked into her house.",
+    "minutes": 5,
+    "cover": "images/4eb20ba16b472930d92f.webp"
+  },
+  {
+    "id": "69e8c563-ef63-49c7-9e81-b33f6509e100",
+    "title": "Dad's Sweaty Secret Suit",
+    "description": "Dad wears his superhero suit hidden under his work clothes, and a very sweaty day lands him in front of the boss and the whole Board of Directors.",
+    "minutes": 5,
+    "cover": "images/e942ffe5d43933f894ef.webp"
+  },
+  {
+    "id": "5f7f562a-aedf-4ea5-8baf-9af9c57f7080",
+    "title": "The Eucalyptus Rocket",
+    "description": "A young koala and his dad make a promise under the stars, and it takes a whole lifetime to keep.",
+    "minutes": 5,
+    "cover": "images/1f54f760f51466dafcbc.webp"
+  },
+  {
+    "id": "50d364d7-e76b-46d2-9e68-be2ea104cf6f",
+    "title": "Sir Puffleton the Very Brave",
+    "description": "A boastful little knight brags to anyone who will listen, and to his unimpressed horse when nobody will, until his most boring story of all saves the whole town from a dragon by accident.",
+    "minutes": 10,
+    "cover": "images/6be4b514b0feeeb2aee7.webp"
+  },
+  {
+    "id": "5aeea78d-0a08-433b-b0af-a8d060641b6a",
+    "title": "The Wizard and the Fancy Troll King",
+    "description": "A big blue wizard with a very long nose goes deep underground to find a magic stone, slides through troll mud, survives a burping contest and a troll baby, and meets a Troll King who loves chandeliers just as much as clean socks.",
+    "minutes": 10,
+    "cover": "images/68a43d7fc2cd762daaa7.webp"
+  },
+  {
+    "id": "5ebdd111-1956-42f7-a909-56db68ad730e",
+    "title": "The Unicorn Who Pooped Bricks",
+    "description": "In the soft Land of the Baby, a special unicorn with blue and red poop comes to visit. The baby makes a tiny poop, the Lego people discover something surprising, and a big water bottle fills the air with bubbles. Together they build a happy ending.",
+    "minutes": 10,
+    "cover": "images/ed5d6a3fe2d0f6b04bef.webp"
+  },
+  {
+    "id": "b2b62b6b-e800-48ca-9370-10fd3f222b55",
+    "title": "The Robot Bee Shark Who Wanted Dinner",
+    "description": "A gigantic, hungry robot bee shark flies all the way up to the sky, goes looking for dinner at the beach, and gobbles up a man who is having a very bad day. Then the police come.",
+    "minutes": 10,
+    "cover": "images/74075aee1133172c53b7.webp"
+  },
+  {
+    "id": "4b4e8b19-158b-4eff-83cc-094cb5b63d29",
+    "title": "Gilgamesh and the Path to the Pagoda",
+    "description": "Gilgamesh, a Siamese cat who can never finish anything, walks a few blocks through Jenkintown to visit a wise master at the pagoda. Along the way he meets a crafty fox, an angry dog and a very wild squirrel. Then he brings home what he learned.",
+    "minutes": 5,
+    "cover": "images/d4c932873a34739f54a6.webp"
+  },
+  {
     "id": "6898e0b9-3a87-47fb-be94-82c8519e3e49",
     "title": "A Tiny Garden, A Big Discovery",
     "description": "A friendly blue robot looks closely at a very small garden.",

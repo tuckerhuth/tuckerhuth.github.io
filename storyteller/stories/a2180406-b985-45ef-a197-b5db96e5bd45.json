@@ -1,0 +1,395 @@
+{
+  "id": "a2180406-b985-45ef-a197-b5db96e5bd45",
+  "title": "The Crown, the Clue, the Clonk",
+  "description": "Princess Tilly's crown vanishes from a park bench, and a round little robot is the first suspect in a mystery that leads them both somewhere very high.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p01",
+      "sceneId": "s01",
+      "text": "Princess Tilly took her crown to the park every morning. She wore it on the swings. She wore it down the slide. Whee!"
+    },
+    {
+      "id": "p02",
+      "sceneId": "s02",
+      "text": "Then she took it off to do a roly-poly on the grass. She put the crown on the bench. Just for a moment. Roll, roll, roll."
+    },
+    {
+      "id": "p03",
+      "sceneId": "s03",
+      "text": "When she sat up, the bench was empty. \"My crown!\" said Tilly. \"Where has it gone?\" Nobody answered. Only the ducks went quack."
+    },
+    {
+      "id": "p04",
+      "sceneId": "s04",
+      "text": "Tilly put her hands on her hips. \"This,\" she said, \"is a mystery. And I am going to solve it.\""
+    },
+    {
+      "id": "p05",
+      "sceneId": "s05",
+      "text": "She looked under the bench. A crumb. A ladybird. And something small, shiny and round."
+    },
+    {
+      "id": "p06",
+      "sceneId": "s05",
+      "text": "It was a bolt. A metal bolt, with a twisty bit. \"Hmm,\" said Tilly. \"Crowns do not have bolts.\""
+    },
+    {
+      "id": "p07",
+      "sceneId": "s06",
+      "text": "Then she saw marks in the mud. Not feet. Not paws. Two long, thin lines, side by side, rolling away across the grass."
+    },
+    {
+      "id": "p08",
+      "sceneId": "s06",
+      "text": "\"Wheels,\" whispered Tilly. Then she heard it. Beep. Bip. Beep-bip. From behind the big bushes."
+    },
+    {
+      "id": "p09",
+      "sceneId": "s07",
+      "text": "Tilly tiptoed. Tip, tip, tip. She parted the leaves. And there, peering into the pond, was a robot."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s07",
+      "text": "He was round like a teapot. He had wheels instead of feet, and a bendy arm with a little grabber. And where his nose should be, there was only a hole."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s08",
+      "text": "\"A-ha!\" said Tilly, jumping out. \"You took my crown!\" The robot spun round so fast he wobbled. \"Beep! No! I did not!\""
+    },
+    {
+      "id": "p12",
+      "sceneId": "s08",
+      "text": "\"I found wheel tracks,\" said Tilly. \"And I found this.\" She held up the bolt."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s09",
+      "text": "The robot looked down at his tummy. One little hole was empty. \"Oh. Thank you,\" he said, and screwed the bolt back in. Twist, twist, click."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s09",
+      "text": "\"But I did not take your crown,\" he said sadly. \"Somebody took my nose. It was red, and it went flash, flash. I am looking for it too.\""
+    },
+    {
+      "id": "p15",
+      "sceneId": "s09",
+      "text": "\"What is your name?\" asked Tilly. \"Clonk,\" said the robot. \"I come from the Robot Works, far over the hills. I came to see the ducks.\""
+    },
+    {
+      "id": "p16",
+      "sceneId": "s10",
+      "text": "\"Then we have two mysteries,\" said Tilly. \"A missing crown and a missing nose. We will solve them both. Together.\" \"Beep,\" said Clonk happily."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s11",
+      "text": "First they asked the ducks. \"Did you see a crown?\" said Tilly. \"Quack.\" \"Did you see a nose?\" said Clonk. \"Quack.\" That was no help at all."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s12",
+      "text": "Next they tried the sandpit. Tilly dug with her hands. Clonk dug with his grabber. They found a spade, a sock and a very surprised worm. No crown. No nose."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s13",
+      "text": "They tried the bin. Clonk had the long arm, so he did the rummaging. Banana skin. Crisp packet. Sticky lolly stick. \"Yuck,\" said Clonk. \"Beep.\""
+    },
+    {
+      "id": "p20",
+      "sceneId": "s14",
+      "text": "Tilly sat down on the grass. \"This is a very hard mystery,\" she sighed. Then something came floating down and landed on her knee."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s14",
+      "text": "A feather. Black and white, with a shimmer of blue, like a rainbow in a puddle."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s14",
+      "text": "\"A clue!\" said Tilly. Clonk's eyes went whirr. \"Whose feather?\" \"I don't know,\" said Tilly. \"But it fell from up there.\""
+    },
+    {
+      "id": "p23",
+      "sceneId": "s15",
+      "text": "They looked up. Up the big oak tree. Up past the branches. Right at the very top, something glinted in the sun."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s15",
+      "text": "And something else blinked. Red. Flash. Flash. \"My NOSE!\" beeped Clonk. \"And something glinty,\" said Tilly. \"I think that is my crown!\""
+    },
+    {
+      "id": "p25",
+      "sceneId": "s16",
+      "text": "But the tree was tall. Much too tall. Tilly tried to climb it, but the bark was slippery, and down she slid. Bump."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s17",
+      "text": "Clonk tried to roll up the trunk. His wheels went round and round, and he stayed exactly where he was. Whirr, whirr, whirr. Bump. He landed on his back."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s18",
+      "text": "Then Clonk's eyes lit up. \"Hold on tight,\" he said. He pressed a button on his tummy."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s19",
+      "text": "His legs began to grow. Up went Clonk, longer and longer, like a telescope. Taller than the swings. Taller than the slide."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s19",
+      "text": "Tilly held on to his head. \"Higher!\" she said. Taller than the lamppost. Right up to the top of the oak."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s20",
+      "text": "And there was a nest. A big, messy, twiggy nest. In the middle sat Tilly's crown, upside down like a bowl. Next to it, Clonk's nose went flash, flash."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s21",
+      "text": "On the edge of the nest sat a magpie, black and white and blue. She fluffed up her feathers and glared. \"Chak-chak-chak!\""
+    },
+    {
+      "id": "p32",
+      "sceneId": "s21",
+      "text": "\"That is my crown,\" said Tilly. \"You took it.\" \"Chak,\" said the magpie, which meant yes. She did not look sorry at all."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s30",
+      "text": "Tilly reached out to take it back. Then she stopped. Something was wriggling inside the crown."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s22",
+      "text": "Three tiny baby birds. Bald and pink and fluffy at the edges, with their beaks wide open. \"Peep! Peep! Peep!\""
+    },
+    {
+      "id": "p35",
+      "sceneId": "s22",
+      "text": "The magpie had not taken the crown to wear. She had taken it for her babies. It was just the right shape for a bed, round and safe, with pointy bits to keep them in."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s22",
+      "text": "And Clonk's nose? It went flash, flash, all night long, so the babies would not be scared of the dark."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s23",
+      "text": "\"Oh,\" said Tilly softly. \"Oh,\" said Clonk. The mystery was solved. But now what?"
+    },
+    {
+      "id": "p38",
+      "sceneId": "s23",
+      "text": "Tilly thought about her crown. She loved it. Then she looked at the babies, snuggled down so cosy."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s24",
+      "text": "\"You can keep it,\" she told the magpie. \"Just until they can fly.\" The magpie tipped her head. \"Chak,\" she said, softer now."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s24",
+      "text": "\"And they need a nightlight more than I need a nose,\" said Clonk. \"Beep.\" The babies peeped."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s25",
+      "text": "Slowly, slowly, Clonk's legs went down again, until Tilly could hop off onto the grass."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s25",
+      "text": "\"Now you have no crown,\" said Clonk. \"And you have no nose,\" said Tilly. Then she had an idea."
+    },
+    {
+      "id": "p43",
+      "sceneId": "s26",
+      "text": "She picked daisies. Lots and lots of daisies. She made a daisy chain for her head. Then she pushed the biggest daisy into the hole on Clonk's face."
+    },
+    {
+      "id": "p44",
+      "sceneId": "s27",
+      "text": "Clonk went cross-eyed to look at it. \"A daisy nose! Beep! I am very handsome.\" \"And I am a very fine princess,\" said Tilly."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s27",
+      "text": "Every day after that, Tilly and Clonk met under the oak tree. They watched the babies grow feathers. They watched them flap."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s28",
+      "text": "And one morning, three little magpies fluttered down and dropped two things at Tilly's feet. A crown. And a red nose. Flash, flash."
+    },
+    {
+      "id": "p47",
+      "sceneId": "s29",
+      "text": "\"Chak!\" said their mum from the branch, which meant thank you. Tilly wore her crown and her daisies, both at once. And Clonk kept his daisy, tucked behind his bolt. Beep."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "alt": "Tilly whooshes down the slide wearing her crown.",
+      "image": "images/184af9a0e9da94d14012.webp"
+    },
+    {
+      "id": "s02",
+      "alt": "Tilly rolls on the grass while her crown sits on the bench.",
+      "image": "images/b05f889de8dbf3c642f5.webp"
+    },
+    {
+      "id": "s03",
+      "alt": "Tilly sits up and stares at the empty bench while ducks quack.",
+      "image": "images/9ddeb9a81ae1369a6c19.webp"
+    },
+    {
+      "id": "s04",
+      "alt": "Tilly stands with hands on hips, determined to solve the mystery.",
+      "image": "images/28b6504a3776c2bd0472.webp"
+    },
+    {
+      "id": "s05",
+      "alt": "Tilly peers under the bench at a crumb, a ladybird and a shiny bolt.",
+      "image": "images/ae2e4eddee2b60b79e38.webp"
+    },
+    {
+      "id": "s06",
+      "alt": "Tilly follows two thin wheel lines in the mud toward the bushes.",
+      "image": "images/bc3419ccfb0b588e23c4.webp"
+    },
+    {
+      "id": "s07",
+      "alt": "Tilly parts the bush leaves and sees a robot peering into the pond.",
+      "image": "images/09ef8050db7a01faffe3.webp"
+    },
+    {
+      "id": "s08",
+      "alt": "Tilly jumps out pointing and Clonk spins round wobbling.",
+      "image": "images/da539b00f4a4bdd90aac.webp"
+    },
+    {
+      "id": "s09",
+      "alt": "Clonk screws the bolt back into his tummy as Tilly watches.",
+      "image": "images/2b88322d6d98cbe0e747.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "Tilly and Clonk shake hand and grabber, agreeing to solve both mysteries.",
+      "image": "images/19f2516142a064a0a225.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "Tilly and Clonk ask the ducks who just quack.",
+      "image": "images/5208195d93218b4dcb59.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "Tilly and Clonk dig in the sandpit and find a spade, a sock and a surprised worm.",
+      "image": "images/e80fd6c0dea4129f31ad.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "Clonk pulls a banana skin from the bin while Tilly holds her nose.",
+      "image": "images/9f47ae6a88a46f38266b.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "A shimmery black, white and blue feather floats down onto Tilly's knee.",
+      "image": "images/3d9d89a198230d919fcd.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "Tilly and Clonk gaze up the tall oak at something glinting and a red light blinking at the top.",
+      "image": "images/0658765d4108fd0efb15.webp"
+    },
+    {
+      "id": "s16",
+      "alt": "Tilly slides down the slippery oak trunk with a bump.",
+      "image": "images/809671a4cb169a107035.webp"
+    },
+    {
+      "id": "s17",
+      "alt": "Clonk lies on his back at the foot of the oak, wheels spinning.",
+      "image": "images/00e8e6ea5e986a5180ac.webp"
+    },
+    {
+      "id": "s18",
+      "alt": "Clonk's eyes light up as he presses the button on his tummy and Tilly grabs his head.",
+      "image": "images/e04148dac479fd57ca26.webp"
+    },
+    {
+      "id": "s19",
+      "alt": "Clonk stretches up on long legs past the swings and slide with Tilly on his head.",
+      "image": "images/ab0970ec59502a87cd38.webp"
+    },
+    {
+      "id": "s20",
+      "alt": "At the treetop, Tilly finds a messy nest with her crown upside down and Clonk's red nose beside it.",
+      "image": "images/429a45ad591331add809.webp"
+    },
+    {
+      "id": "s21",
+      "alt": "A magpie on the nest's edge fluffs up and glares at Tilly and Clonk.",
+      "image": "images/e9da98bdb7a8dba31a23.webp"
+    },
+    {
+      "id": "s30",
+      "alt": "Tilly's hand stops above the upside-down crown as something stirs inside it.",
+      "image": "images/0aa17fdce6ed7b4fcbc6.webp"
+    },
+    {
+      "id": "s22",
+      "alt": "Three bald pink baby birds peep with open beaks inside the upside-down crown.",
+      "image": "images/f0386ed430230c063cbe.webp"
+    },
+    {
+      "id": "s23",
+      "alt": "The babies snuggle in the crown under the red nose's glow as Tilly and Clonk look on softly.",
+      "image": "images/c079f8dfc381b9e01cda.webp"
+    },
+    {
+      "id": "s24",
+      "alt": "Tilly tells the magpie she can keep the crown and the magpie tips her head.",
+      "image": "images/d7fa776b5233e4b64f6c.webp"
+    },
+    {
+      "id": "s25",
+      "alt": "Clonk's legs shrink down and Tilly hops onto the grass.",
+      "image": "images/947cc9b3ae6f0acd1125.webp"
+    },
+    {
+      "id": "s26",
+      "alt": "Tilly pushes a big daisy into Clonk's nose hole, wearing a daisy chain.",
+      "image": "images/77b8656c59710f30b2e6.webp"
+    },
+    {
+      "id": "s27",
+      "alt": "Clonk goes cross-eyed at his daisy nose while Tilly poses proudly.",
+      "image": "images/ac42181a9f9b0713a18c.webp"
+    },
+    {
+      "id": "s28",
+      "alt": "Three young magpies flutter down and drop the crown and red nose at Tilly's feet.",
+      "image": "images/0fb2b1d5d4fd19dbddd7.webp"
+    },
+    {
+      "id": "s29",
+      "alt": "Tilly wears her crown and daisies and Clonk wears his nose with a daisy by his bolt.",
+      "image": "images/b8aa629921c8c37201b9.webp"
+    }
+  ]
+}

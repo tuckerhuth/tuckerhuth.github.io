@@ -1,0 +1,340 @@
+{
+  "id": "653f4a3e-3609-4d0b-a3fa-201954303212",
+  "title": "The Empty Sleeping Bag",
+  "description": "When an astronaut vanishes from a shuttle in the middle of the night, his crewmates must search every shadowed corner of their small ship to learn where he went and why.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s-wake",
+      "text": "Priya Nair woke with a headache like a fist behind her eyes. The cabin lights were dim. Somewhere a fan hummed. And one sleeping bag, strapped to the wall beside hers, hung open and empty."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s-wake",
+      "text": "It belonged to Mateo Ruiz. Mateo, who snored. Mateo, who hummed old songs while he brushed his teeth in floating blobs of foam. The bag was cold inside. He had been gone for hours."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s-groggy",
+      "text": "\"Commander,\" Priya called. Her voice came out thick and slow, as if she were talking through syrup. Across the cabin, Commander Hale unzipped her own bag and rubbed her temples."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s-groggy",
+      "text": "\"My head is splitting,\" Hale said. Below them, Benji Cole groaned and pressed a hand to his stomach. \"Feel sick,\" he mumbled. \"Like I slept inside a gym sock.\""
+    },
+    {
+      "id": "p5",
+      "sceneId": "s-groggy",
+      "text": "Three people with headaches. One person missing. Priya noticed that, and she did not like the way the two facts sat side by side. Priya was the crew's puzzle-solver. Things that fit together were her business."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s-search",
+      "text": "\"Mateo isn't scheduled for anything,\" Hale said, checking the clipboard. \"No experiments. No repairs. He should be right here.\" She pushed off the wall. \"Search the ship. Every corner.\""
+    },
+    {
+      "id": "p7",
+      "sceneId": "s-shuttle",
+      "text": "A space shuttle is not large. There is the flight deck on top, with its windows and switches. There is the middle deck below, where they ate and slept. And below that, behind a heavy hatch, the equipment bay, full of pipes and tanks."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s-shuttle",
+      "text": "There was nowhere to go. You could not step out for a walk. Outside the windows was only black space and the slow blue curve of the Earth. Wherever Mateo was, he was inside with them."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s-flight",
+      "text": "They began on the flight deck. Benji drifted up first, peering behind the pilot seats. Nothing. Only a pencil turning slowly in the air, like a compass needle that had lost north."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-airlock",
+      "text": "Priya checked the windows. Hale checked the airlock, the small round room where astronauts climbed into their spacesuits before going outside. All the suits hung in their places, white and empty, like ghosts on hooks."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-airlock",
+      "text": "\"He didn't go out,\" Hale said quietly. Priya heard relief in her voice, and something underneath it that wasn't relief at all."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-airlock",
+      "text": "Then they heard it. A soft, breathy whisper, coming from the wall. Hhhhhhhh. It rose and fell, rose and fell, like someone breathing very carefully in the dark."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-whisper",
+      "text": "Benji went pale. \"Mateo?\" he whispered back. He pressed his ear to a panel. \"Mateo, are you in there?\""
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-vent",
+      "text": "Priya floated closer. She laid her palm flat against the panel and felt it shiver. Then she looked up at the little vent above it, where a strip of tape fluttered like a tiny flag."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-vent",
+      "text": "\"It's the fan,\" she said. \"Running on high. Somebody turned it up.\" She frowned. \"Why would anyone turn it up in the middle of the night?\""
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-redlight",
+      "text": "Nobody answered. Benji let out a long breath and laughed, a wobbly laugh that didn't quite work. Hale did not laugh. Her eyes had gone to the control panel, where one small light glowed red."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-redlight",
+      "text": "\"That light wasn't on last night,\" Hale said. She tapped it. \"Cabin air warning. It must have tripped while we slept.\" She read the screen and her face went still. \"It says the problem has stopped.\""
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-redlight",
+      "text": "\"Stopped,\" Priya repeated. Her headache throbbed. Her thoughts were coming back now, one by one, like lamps switching on along a hallway. A headache. Benji sick. The fan turned up. A warning light. Something had been wrong with the air."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-log",
+      "text": "\"The laptop,\" she said. \"Mateo writes everything down. Every sneeze.\" She swam to the middle deck, where the crew's laptop was velcroed to the table, and opened the log."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-log",
+      "text": "The last entry was from 2:14 in the morning. The letters were crooked, as if typed by a hand that was trembling or in a terrible hurry."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-log",
+      "text": "\"Woke up smelling something sharp. Like cleaning stuff. Ammonia? Others won't wake. Tried shaking them. Turned fans and fresh oxygen up full. Leak is coming from below.\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-below",
+      "text": "Priya read it aloud. Her voice faltered on the last word. Below. The three of them turned, together, toward the floor, and the heavy round hatch that led down to the equipment bay."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-below",
+      "text": "Ammonia. Priya knew what it was. The shuttle used it in its cooling pipes, to carry heat away and keep the machines from cooking. Safe inside the pipes. Deadly in the air. Breathe enough of it and your lungs would burn."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-below",
+      "text": "\"He went down there,\" Benji whispered. \"To find the leak.\""
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-hatch-locked",
+      "text": "Hale reached for the hatch handle. It would not turn. She braced her feet against the wall and pulled until the tendons stood out in her neck. Nothing. It was locked. From the other side."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-hatch-locked",
+      "text": "\"Why would he lock it?\" Benji said. \"Why would he lock us out?\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-tape",
+      "text": "Priya didn't answer. She was looking at the edges of the hatch. Someone had run thick gray tape all around it, on the far side; she could see its gray edge squeezed hard into the seam, smoothed with care, so that not a sliver of air could slip through."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-tape",
+      "text": "Her stomach dropped. Mateo hadn't locked them out. He had locked the air in. Whatever was down there, he had made very sure it could not come up."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-window",
+      "text": "In the center of the hatch was a small round window, no bigger than a dinner plate. It was fogged on the inside. Priya pressed her face to the cold glass and wiped at it uselessly with her sleeve."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-window",
+      "text": "Through the gray haze, she could make out pipes. Tanks. The faint red pulse of another warning light. And then, near the back, a shape that did not belong to the machinery."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-mateo",
+      "text": "A man, floating very still. One hand was wrapped around a big metal valve wheel, as if he had turned it with all his strength and then simply stayed there, holding it closed."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-mateo",
+      "text": "Mateo."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-grief",
+      "text": "Priya made a sound she did not mean to make. Hale's hand found her shoulder and held on. Benji covered his mouth. For a long moment, the only noise in the shuttle was the fan, breathing for all of them."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-note",
+      "text": "There was something stuck to the inside of the little window. A page torn from Mateo's notebook, pressed flat against the glass so they could read it. The handwriting was wobbly but clear."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-note",
+      "text": "\"DON'T OPEN THIS. Air down here is poison. Found the cracked pipe. Shut the valve by hand. Sealed the hatch so it can't reach you. Upstairs air will clear by morning. Tell my sister I said hi.\""
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-note",
+      "text": "And underneath, smaller: \"Sorry about the mess. — M.\""
+    },
+    {
+      "id": "p37",
+      "sceneId": "s-note",
+      "text": "Priya understood it all at once, the way a puzzle snaps together when the last piece falls in. The leak had spilled ammonia into the whole ship while they slept. It had sunk them deeper and deeper, too deep to wake."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s-note",
+      "text": "Mateo had woken. Maybe because he snored, and coughed himself awake. He had tried to save them the fast way first, by shaking them, by shouting. When that didn't work, he chose the only other way left."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s-note",
+      "text": "He had gone down into the poison to close the valve. And he had taped the door shut behind him, knowing exactly what that meant, so that the three people sleeping upstairs would wake up with nothing worse than a headache."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s-grief",
+      "text": "\"He could have stayed up here,\" Benji said hoarsely. \"Put on a mask. Waited.\""
+    },
+    {
+      "id": "p41",
+      "sceneId": "s-grief",
+      "text": "\"Then the leak would have kept going,\" Priya said. \"And we wouldn't have woken up at all.\""
+    },
+    {
+      "id": "p42",
+      "sceneId": "s-radio",
+      "text": "Commander Hale was quiet for a long time. Then she floated to the radio and pressed the button. Her voice was steady, though her eyes were not. \"Houston, this is the shuttle. We have a report to make.\""
+    },
+    {
+      "id": "p43",
+      "sceneId": "s-radio",
+      "text": "They did not open the hatch. Not that day, nor the next. They left it sealed, exactly as Mateo had wanted, while the ground crew talked them through every step of bringing the ship safely home."
+    },
+    {
+      "id": "p44",
+      "sceneId": "s-bag",
+      "text": "On the last night before they came down, Priya couldn't sleep. She drifted over to the empty sleeping bag. Someone had zipped it closed, neat and tidy, the way you make a bed for a guest who isn't coming back."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s-earth",
+      "text": "Out the window, the Earth turned slowly, blue and white and enormous. Somewhere down there was Mateo's sister, who did not know yet."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s-earth",
+      "text": "Priya pressed her hand to the glass. The fan hummed softly behind her, breathing clean air into the cabin. She thought she could almost hear an old song in it. She would say hi, she decided. She would tell her everything."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-wake",
+      "alt": "Priya wakes in her sleeping bag beside an empty, open one.",
+      "image": "images/56c7ee2e03c86f50830b.webp"
+    },
+    {
+      "id": "s-groggy",
+      "alt": "Three astronauts wake with headaches in the dim cabin.",
+      "image": "images/df25cf0d552426a91b58.webp"
+    },
+    {
+      "id": "s-search",
+      "alt": "Hale pushes off the wall and orders a search of the ship.",
+      "image": "images/e52d28660ecec15831f9.webp"
+    },
+    {
+      "id": "s-shuttle",
+      "alt": "The shuttle floats above the blue curve of the Earth in black space.",
+      "image": "images/8d60e1bd9db8570ed1ad.webp"
+    },
+    {
+      "id": "s-flight",
+      "alt": "Benji peers behind the pilot seats as a pencil turns in the air.",
+      "image": "images/3e3e781dbffb57e2dbbd.webp"
+    },
+    {
+      "id": "s-airlock",
+      "alt": "Hale looks at empty white spacesuits hanging in the airlock.",
+      "image": "images/223e81617286bdb42ed6.webp"
+    },
+    {
+      "id": "s-whisper",
+      "alt": "Benji presses his ear to a whispering wall panel.",
+      "image": "images/6243463480adf47b8ce0.webp"
+    },
+    {
+      "id": "s-vent",
+      "alt": "Priya touches the shivering panel and looks up at the fluttering tape on the vent.",
+      "image": "images/fdfad2778c12fc0f311c.webp"
+    },
+    {
+      "id": "s-redlight",
+      "alt": "Hale stares at one small red warning light on the control panel.",
+      "image": "images/db7e56eaa0192a161215.webp"
+    },
+    {
+      "id": "s-log",
+      "alt": "Priya opens the laptop log at the table.",
+      "image": "images/e83b9ddd361cade6cd83.webp"
+    },
+    {
+      "id": "s-below",
+      "alt": "The three astronauts turn together toward the hatch in the floor.",
+      "image": "images/6c7382aa0d82165c3beb.webp"
+    },
+    {
+      "id": "s-hatch-locked",
+      "alt": "Hale braces her feet and strains at the locked hatch handle.",
+      "image": "images/fd7c1d593dd14569c1f3.webp"
+    },
+    {
+      "id": "s-tape",
+      "alt": "Priya looks closely at gray tape pressed into the hatch seam.",
+      "image": "images/1f7ee6c5c8201ded4f1c.webp"
+    },
+    {
+      "id": "s-window",
+      "alt": "Priya presses her face to the fogged hatch window.",
+      "image": "images/ade68e37371ea5da82fc.webp"
+    },
+    {
+      "id": "s-mateo",
+      "alt": "Through haze, a still man floats holding a valve wheel among pipes.",
+      "image": "images/9101a3bf8b2851903a73.webp"
+    },
+    {
+      "id": "s-grief",
+      "alt": "Hale holds Priya's shoulder while Benji covers his mouth beside the hatch.",
+      "image": "images/1ea5a86537d8984ebf66.webp"
+    },
+    {
+      "id": "s-note",
+      "alt": "A notebook page pressed against the inside of the hatch window.",
+      "image": "images/e7669ba23e56ac1f0693.webp"
+    },
+    {
+      "id": "s-radio",
+      "alt": "Hale speaks into the radio with wet eyes.",
+      "image": "images/032deaf5d2ff9ec27dba.webp"
+    },
+    {
+      "id": "s-bag",
+      "alt": "Priya floats by the empty sleeping bag, now zipped neatly closed.",
+      "image": "images/fd46ab3d6b070b3add13.webp"
+    },
+    {
+      "id": "s-earth",
+      "alt": "Priya presses her hand to the window as the Earth turns below.",
+      "image": "images/079488331c6377d3674a.webp"
+    }
+  ]
+}

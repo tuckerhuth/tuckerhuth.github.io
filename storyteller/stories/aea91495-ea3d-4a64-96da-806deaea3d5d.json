@@ -1,0 +1,161 @@
+{
+  "id": "aea91495-ea3d-4a64-96da-806deaea3d5d",
+  "title": "Peter and the Zap-Zap Hunter",
+  "description": "Peter, a quick little bird, a proud duck and a sneaky cat meet a hungry wolf in the green meadow, and someone surprising comes out of the trees.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "w1",
+      "sceneId": "p1",
+      "text": "Early one morning, Peter opened the gate to the green meadow. Creak! Good morning, Bird! Tweet! All is quiet!"
+    },
+    {
+      "id": "w2",
+      "sceneId": "p2",
+      "text": "Duck waddled in for a swim. Splash! What sort of bird can't fly? What sort of bird can't swim?"
+    },
+    {
+      "id": "w3",
+      "sceneId": "p3",
+      "text": "Something was creeping through the grass. Look out, Bird! Flap!"
+    },
+    {
+      "id": "w4",
+      "sceneId": "p4",
+      "text": "The meadow is dangerous, Peter! What if a wolf comes out of the forest? Grandfather locked the gate. Clunk!"
+    },
+    {
+      "id": "w5",
+      "sceneId": "p5",
+      "text": "And then, out of the dark forest, came a wolf. Grrr!"
+    },
+    {
+      "id": "w6",
+      "sceneId": "p6",
+      "text": "Up, up, up! Scramble! But Duck jumped out of the pond. Quack! Quack! Quaaack!"
+    },
+    {
+      "id": "w7",
+      "sceneId": "p7",
+      "text": "The wolf swallowed Duck whole. Gulp!"
+    },
+    {
+      "id": "w8",
+      "sceneId": "p8",
+      "text": "I'm not scared of that wolf. Peter grabbed a rope and climbed the tree."
+    },
+    {
+      "id": "w9",
+      "sceneId": "p9",
+      "text": "Bird, fly round and round his nose! Round and round and round. Snap!"
+    },
+    {
+      "id": "w10",
+      "sceneId": "p10",
+      "text": "Peter lowered a loop, very carefully. Got you! Yank!"
+    },
+    {
+      "id": "w11",
+      "sceneId": "p11",
+      "text": "Out of the trees strode a hunter. Hum! He's chewing the rope! Rrrip!"
+    },
+    {
+      "id": "w12",
+      "sceneId": "p12",
+      "text": "The hunter fired his laser gun. ZAP!"
+    },
+    {
+      "id": "w13",
+      "sceneId": "p13",
+      "text": "The wolf was dead. He would never bite anyone again. Then, from inside his tummy... Quack?"
+    },
+    {
+      "id": "w14",
+      "sceneId": "p14",
+      "text": "It was very dark and very smelly in there. Duck! You're alive! Pop!"
+    },
+    {
+      "id": "w15",
+      "sceneId": "p15",
+      "text": "What a parade it was! Tweet! All is quiet again! Tramp, tramp! Hmph. But what if he hadn't caught that wolf?"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "p1",
+      "alt": "Peter pushes open a wooden gate onto a sunny green meadow.",
+      "image": "images/012552238568ed594a94.webp"
+    },
+    {
+      "id": "p2",
+      "alt": "Duck waddles into the pond and argues with Bird.",
+      "image": "images/771bbdfee9bfce807f04.webp"
+    },
+    {
+      "id": "p3",
+      "alt": "A grey cat creeps through the grass toward Bird, and Peter shouts a warning.",
+      "image": "images/e0c208ccb338489aa981.webp"
+    },
+    {
+      "id": "p4",
+      "alt": "Grandfather scolds Peter and locks him inside the garden.",
+      "image": "images/7854a69e154c069b0af4.webp"
+    },
+    {
+      "id": "p5",
+      "alt": "A huge grey wolf with yellow eyes steps out of the dark forest.",
+      "image": "images/fb483d8c069302cb2a9a.webp"
+    },
+    {
+      "id": "p6",
+      "alt": "The cat races up the oak tree, Bird sits high above, and Duck flaps out of the pond.",
+      "image": "images/3dbfbf91e45a825650bb.webp"
+    },
+    {
+      "id": "p7",
+      "alt": "The wolf swallows Duck in one big gulp.",
+      "image": "images/ae8c6f005ebdd4ef6980.webp"
+    },
+    {
+      "id": "p8",
+      "alt": "Peter watches from the wall, then fetches a rope and climbs onto a branch of the oak.",
+      "image": "images/46e844b4182b394dfb82.webp"
+    },
+    {
+      "id": "p9",
+      "alt": "Bird zooms around the wolf's nose while the wolf snaps and misses.",
+      "image": "images/a83c56d69bd889948c91.webp"
+    },
+    {
+      "id": "p10",
+      "alt": "Peter loops the rope around the wolf's tail and pulls it tight.",
+      "image": "images/2b0751e1b3a98bad43a8.webp"
+    },
+    {
+      "id": "p11",
+      "alt": "A hunter in a silver helmet strides out of the trees carrying a shiny laser gun.",
+      "image": "images/52dc1ccc2cc71e6101db.webp"
+    },
+    {
+      "id": "p12",
+      "alt": "The hunter fires a bright laser beam at the wolf.",
+      "image": "images/3378bce406d76c7277dd.webp"
+    },
+    {
+      "id": "p13",
+      "alt": "The wolf lies still on the grass, and a quack comes from his tummy.",
+      "image": "images/25cda80dd07487358f47.webp"
+    },
+    {
+      "id": "p14",
+      "alt": "Duck waddles out of the wolf's mouth, damp and grumpy but safe.",
+      "image": "images/0131d0f0ff7a9244f87f.webp"
+    },
+    {
+      "id": "p15",
+      "alt": "Everyone parades home past Grandfather, who scratches his head.",
+      "image": "images/a47eee609b239e268e06.webp"
+    }
+  ],
+  "kind": "comic"
+}

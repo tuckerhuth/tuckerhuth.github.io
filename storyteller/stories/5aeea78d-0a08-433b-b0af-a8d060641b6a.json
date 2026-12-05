@@ -1,0 +1,315 @@
+{
+  "id": "5aeea78d-0a08-433b-b0af-a8d060641b6a",
+  "title": "The Wizard and the Fancy Troll King",
+  "description": "A big blue wizard with a very long nose goes deep underground to find a magic stone, slides through troll mud, survives a burping contest and a troll baby, and meets a Troll King who loves chandeliers just as much as clean socks.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "Once there was a big blue wizard with a very long, hooked nose. His nose was so long that when he sniffed, his hat wobbled."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s1",
+      "text": "The wizard was looking for a magic stone. It glowed like a little sun, and it lived deep, deep underground, in the realm of the Troll King."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s1",
+      "text": "\"Trolls,\" said the wizard, sniffing. \"Trolls are grubby. Trolls are grumpy. And the Troll King must be the grubbiest, grumpiest troll of all.\""
+    },
+    {
+      "id": "p4",
+      "sceneId": "s1",
+      "text": "He held his long nose, took a big breath, and stepped into the dark hole in the hill."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s12",
+      "text": "The tunnel went down. And down. Then, whoops! The floor turned to mud, and the wizard went sliding on his bottom."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s2",
+      "text": "\"Wheeee!\" shouted three trolls, sliding right behind him. They were lumpy and brown and covered in mud from their ears to their toes."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s2",
+      "text": "Splat! They all landed in a big mud puddle at the bottom. The trolls laughed so hard they blew mud bubbles out of their noses."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s2",
+      "text": "The wizard wiped mud off his nose. Then he wiped mud off his hat. Then he found a worm in his pocket. \"Hmph,\" he said."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s2",
+      "text": "\"Again!\" shouted the trolls, and they ran back up to slide down again. The wizard did not slide again. Well, maybe just once."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s3",
+      "text": "Next he came to a big cave full of trolls. They were having a burping contest."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s3",
+      "text": "The first troll burped. BURRP! A bat fell off the ceiling. The second troll burped. BUURRRP! A rock rolled away."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s3",
+      "text": "The third troll was the biggest. She took a breath, and burped so loud the wizard's hat flew right off his head."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s3",
+      "text": "A little troll caught the hat and put it on. It came down over his eyes, and he walked straight into a wall. Bonk. He handed it back with a muddy thumbprint on the brim."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s3",
+      "text": "\"Your turn!\" cried the trolls. The wizard blushed bluer. \"Wizards do not burp,\" he said. Then his tummy went... hic!"
+    },
+    {
+      "id": "p15",
+      "sceneId": "s3",
+      "text": "It was only a tiny hiccup. But the trolls cheered and cheered, and they gave him a prize: a very old, very smelly sock."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s3",
+      "text": "\"Er, thank you,\" said the wizard, holding it far, far away from his long nose."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s4",
+      "text": "Deeper down, the wizard smelled something. Something BIG. His long nose twitched, and twitched, and twitched."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s4",
+      "text": "It was the troll kitchen. Troll cooks were stirring a giant pot of stew. In went a boot. In went some mud. In went a sock."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s4",
+      "text": "\"Hungry?\" asked a cook, and he held out a dripping spoon. Something in the spoon waved at the wizard."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s4",
+      "text": "\"No, thank you,\" said the wizard quickly. \"I just ate. Last week.\" The cook shrugged and slurped it up himself. \"Mmm,\" he said. \"Bootiful.\""
+    },
+    {
+      "id": "p21",
+      "sceneId": "s4",
+      "text": "\"Trolls are grubby,\" the wizard grumbled, tiptoeing past. \"And the king will be the grubbiest. He probably eats boot stew for breakfast, lunch and dinner.\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s5",
+      "text": "In a narrow tunnel, a tiny troll baby sat in a puddle, chewing on a rock. It saw the wizard's long nose and grinned."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s6",
+      "text": "Grab! The baby held on to his nose with two muddy hands and would not let go."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s6",
+      "text": "The wizard walked left. The baby swung left. The wizard walked right. The baby swung right. \"Wheee!\" said the baby."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s6",
+      "text": "\"Please let go,\" said the wizard. The baby did not let go. So the wizard did the only thing he could. He wiggled his nose."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s5",
+      "text": "Wiggle, wiggle, waggle. The baby giggled so hard it let go and plopped back into its puddle. Splash!"
+    },
+    {
+      "id": "p27",
+      "sceneId": "s5",
+      "text": "Now the wizard was muddy, smelly and splashed. He had a worm in one pocket and a sock in the other. He sighed a big blue sigh."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s7",
+      "text": "At last he reached the bottom of everything. There stood two tall doors, shiny and gold, with a sign that said: KING. PLEASE WIPE YOUR FEET."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s7",
+      "text": "\"Wipe my feet?\" said the wizard. \"In a troll palace?\" He looked down. He was mud from his hat to his boots."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s7",
+      "text": "He wiped his feet anyway. Then he knocked. Knock, knock, knock. A small, polite voice called, \"Come in! But mind the rug!\""
+    },
+    {
+      "id": "p31",
+      "sceneId": "s8",
+      "text": "The doors swung open, and the wizard blinked. There were chandeliers. Sparkling, twinkling chandeliers. There was a long table with a white cloth and silver forks."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s8",
+      "text": "And at the end of the table sat the Troll King. He had a curled moustache and a lace napkin, and he was not grubby at all."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s8",
+      "text": "The king looked at the wizard. He looked at the mud. He looked at the worm poking out of his pocket. \"Oh dear,\" said the king. \"Oh dear, dear, dear.\""
+    },
+    {
+      "id": "p34",
+      "sceneId": "s8",
+      "text": "\"You came for the magic stone,\" said the king. \"Everyone does. They all think I am a grubby, grumpy troll.\""
+    },
+    {
+      "id": "p35",
+      "sceneId": "s8",
+      "text": "\"Well,\" said the wizard, turning bluer, \"I did think that. But you have chandeliers.\" \"Twelve of them,\" said the king proudly. \"I polish them myself.\""
+    },
+    {
+      "id": "p36",
+      "sceneId": "s8",
+      "text": "\"Would you like to wash before dinner?\" asked the king. The wizard nodded so hard his nose went boing."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s9",
+      "text": "Soon the wizard was clean and blue again, sitting at the long table. The king served the soup himself, in little gold bowls. Nothing in it waved."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s9",
+      "text": "\"My people are lovely,\" sighed the king, \"but they put boots in the stew. They burp at dinner. Nobody ever uses a napkin.\""
+    },
+    {
+      "id": "p39",
+      "sceneId": "s9",
+      "text": "\"One of them gave me a sock,\" said the wizard. He held it up. The king held his nose. The wizard held his nose too."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s9",
+      "text": "Then they looked at each other, two fancy fellows with their noses pinched, and they laughed until the chandeliers jingled."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s9",
+      "text": "\"Do you know,\" said the king, \"I thought wizards would be stuck-up.\" \"Do you know,\" said the wizard, \"I thought kings would be grubby.\""
+    },
+    {
+      "id": "p42",
+      "sceneId": "s9",
+      "text": "They talked all night. They both liked tea with honey. They both liked clean socks. They both, it turned out, had once hiccupped at a very fancy party."
+    },
+    {
+      "id": "p43",
+      "sceneId": "s10",
+      "text": "When the candles were low, the king stood up. He opened a little gold box, and out came a warm, golden glow. The magic stone!"
+    },
+    {
+      "id": "p44",
+      "sceneId": "s10",
+      "text": "\"How much does it cost?\" asked the wizard. He had only a worm and a sock. \"Nothing at all,\" said the king. \"It is a present. For my friend.\""
+    },
+    {
+      "id": "p45",
+      "sceneId": "s10",
+      "text": "The wizard held the stone close. It was warm as a hug. \"Thank you, my friend,\" he said, and he gave the king a big blue bow."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s10",
+      "text": "The king blushed a little greener and bowed back, so low that his tiny crown fell off. The wizard caught it with his nose."
+    },
+    {
+      "id": "p47",
+      "sceneId": "s11",
+      "text": "The next morning, all the trolls came to wave goodbye. They were muddy. They were smelly. The baby burped."
+    },
+    {
+      "id": "p48",
+      "sceneId": "s11",
+      "text": "\"Do come back for dinner,\" said the king, dabbing his eyes with his lace napkin. \"And bring your nose.\""
+    },
+    {
+      "id": "p49",
+      "sceneId": "s11",
+      "text": "\"I will,\" said the wizard. And with the magic stone glowing in his pocket, he climbed up and up toward home, smiling the whole way."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "The blue wizard sniffs at a dark hole in a hill.",
+      "image": "images/68a43d7fc2cd762daaa7.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "The blue wizard slides down a muddy tunnel on his bottom.",
+      "image": "images/b4a261432a4675241e39.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "The wizard and three muddy trolls splash into a mud puddle.",
+      "image": "images/ee56185412a617eafce6.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "Trolls hold a burping contest in a big cave.",
+      "image": "images/44dae14f0d26c0aa989a.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "Troll cooks stir a giant pot of stew with a boot in it.",
+      "image": "images/77a94971979e7269aebd.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "A tiny troll baby in a puddle grins at the wizard's nose.",
+      "image": "images/9f97589ae65762b9c51d.webp"
+    },
+    {
+      "id": "s6",
+      "alt": "The baby troll swings from the wizard's long nose.",
+      "image": "images/c1bb82e67f0d8ed8feab.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "Tall golden doors with a sign saying KING. PLEASE WIPE YOUR FEET.",
+      "image": "images/8bcd49baab30fd567647.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "The Troll King sits at a long elegant table under chandeliers.",
+      "image": "images/30c4c2fa7f444c4969e8.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "The clean wizard and the king laugh over soup, both pinching their noses.",
+      "image": "images/660664042c376875ccb0.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "The king opens a gold box and a glowing golden stone shines out.",
+      "image": "images/dc429249472d01239b75.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "Muddy trolls and the king wave goodbye as the wizard leaves with the glowing stone.",
+      "image": "images/8ae75b7edb07df34f499.webp"
+    }
+  ]
+}

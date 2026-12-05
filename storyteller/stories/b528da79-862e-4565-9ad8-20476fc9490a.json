@@ -1,0 +1,380 @@
+{
+  "id": "b528da79-862e-4565-9ad8-20476fc9490a",
+  "title": "Pop Goes the Sprinkler",
+  "description": "At a big bouncy hotel, a girl named Nell and a fixer named Felix keep watch on a tiny red bulb in the ceiling and find out what it can do.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p01",
+      "sceneId": "s-lobby",
+      "text": "Nell and Grandpa rolled their squeaky suitcase into the Hotel Marigold. The lobby was enormous. The carpet was swirly. The ceiling was so high that Nell had to tip her head way, way back."
+    },
+    {
+      "id": "p02",
+      "sceneId": "s-knob",
+      "text": "Up on the ceiling sat a little silver knob. In the middle of the knob was a tiny glass bulb, filled with something red. Nell pointed. \"What is THAT?\""
+    },
+    {
+      "id": "p03",
+      "sceneId": "s-felix",
+      "text": "\"That,\" said a man on a tall ladder, \"is my favorite thing in the whole hotel.\" He wore a tool belt that jingled. \"I'm Felix. I fix things here.\""
+    },
+    {
+      "id": "p04",
+      "sceneId": "s-felix",
+      "text": "Felix climbed down, jingle, jingle, jingle. \"That knob is a sprinkler,\" he said. \"There is one in every room. In the lobby. In the hallways. Even in your bedroom.\""
+    },
+    {
+      "id": "p05",
+      "sceneId": "s-knob",
+      "text": "\"What does it do?\" asked Nell. \"Right now?\" said Felix. \"It waits. Up in the ceiling, the sprinkler waits.\" Nell looked at it. It did not wiggle. It did not blink. It just waited."
+    },
+    {
+      "id": "p06",
+      "sceneId": "s-felix",
+      "text": "\"Want to see a secret?\" said Felix. Nell nodded so hard her bunches bounced. Felix climbed back up and pushed open a square of ceiling, like a little trapdoor."
+    },
+    {
+      "id": "p07",
+      "sceneId": "s-hatch",
+      "text": "Grandpa lifted Nell up high. Inside the ceiling ran a long gray pipe. It went this way. It went that way. It went all over the hotel, like a road for water."
+    },
+    {
+      "id": "p08",
+      "sceneId": "s-tonk",
+      "text": "Felix tapped the pipe. Tonk, tonk. \"This pipe is full of water,\" he said. \"Full right up, all the time. The water is pushing and pushing, trying to get out.\""
+    },
+    {
+      "id": "p09",
+      "sceneId": "s-tonk",
+      "text": "\"Why doesn't it come out?\" asked Nell. Felix pointed at the tiny red bulb. \"Because that little bulb is a plug. It holds the water in, tight as a cork in a bottle.\""
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-tonk",
+      "text": "\"When does the bulb let go?\" asked Nell. Felix smiled. \"Only when it gets very, very hot. Hot like a fire. Then the red stuff inside swells up, bigger and bigger, until the glass goes...\""
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-pop-gesture",
+      "text": "\"POP!\" said Felix, and he flicked his fingers open. Nell giggled. \"Pop!\" she said. \"Pop!\" said Grandpa, much too loudly, and a lady with a poodle jumped."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-pop-gesture",
+      "text": "Felix closed the trapdoor. \"Most days,\" he said, \"nothing pops at all. Up in the ceiling, the sprinkler waits.\" Nell waved at the little red bulb. It did not wave back. It was busy waiting."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-night1",
+      "text": "That night, Nell lay in a giant hotel bed. Above her, in the ceiling, was a sprinkler with its own tiny red bulb. \"Goodnight, sprinkler,\" she whispered. Up in the ceiling, the sprinkler waited."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-breakfast",
+      "text": "In the morning, Nell and Grandpa went down to the breakfast room. It smelled of toast and syrup. A cook in a tall white hat was making pancakes at a long hot stove."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-breakfast",
+      "text": "Flip went a pancake. Flop went a pancake. The cook was very fast. Nell ate one pancake, then another, then half of Grandpa's. \"Hey!\" said Grandpa."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-flame",
+      "text": "Then the cook turned to grab more batter. Behind him, a pan of butter got too hot. It sizzled. It spat. And then, with a whoosh, a flame leapt up out of the pan."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-flame",
+      "text": "\"Oh!\" said the cook. \"Oh!\" said Nell. The flame was orange and flappy, and it was growing. Gray smoke curled up from it."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-heat",
+      "text": "Now here is the thing about heat. Heat goes UP. The hot air from the flame rose up and up, past the cook's tall hat, all the way to the ceiling."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-heat",
+      "text": "And what was waiting in the ceiling, right above the stove? A little silver sprinkler, with a tiny red bulb."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-swell",
+      "text": "The hot air wrapped around the bulb. The bulb got warm. Then hot. Then very, very hot. Inside, the red stuff began to swell. Bigger. Bigger. Bigger."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-grab",
+      "text": "Nell grabbed Grandpa's sleeve. She knew what came next. \"It's going to...\" she said."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-burst",
+      "text": "POP! The tiny glass bulb burst into sparkly bits. Nothing held the water in anymore."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-spray",
+      "text": "All that pushing water came gushing down the pipe and shot out of the sprinkler. It hit a little metal crown at the bottom, and the crown splashed it out in every direction."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-rain",
+      "text": "Down came the water, like a tiny rainstorm, right on top of the stove. Pitter, patter, splatter, sploosh!"
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-steam",
+      "text": "The flame hissed. It sputtered. It shrank. It got smaller and smaller and smaller until there was no flame left at all. Just a soggy pan and a cloud of steam."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-onlyone",
+      "text": "Nell looked up. The sprinkler over the stove was raining. But the sprinkler over her table was dry. So was the one over the juice. So was the one over the door."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-onlyone",
+      "text": "\"Only one?\" said Nell. That was the surprise. Felix had told her: each bulb only pops when it gets very hot. Only the bulb right over the fire got hot. So only that one popped."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-onlyone",
+      "text": "\"Clever sprinkler,\" said Grandpa. Not a single drop landed on his pancakes. Well. Not a single drop of water. There was plenty of syrup."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-bell",
+      "text": "Then, BRRRING! BRRRING! A big bell started to ring. When water rushes through the pipes, it sets off the alarm, so everybody knows."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-walk",
+      "text": "\"Time to go outside,\" said the cook, calm as a cucumber. Everyone stood up. Nobody ran. Nell held Grandpa's hand, and they walked out the big front doors."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-outside",
+      "text": "Outside, there were lots of people. The lady with the poodle. A man in pajamas with one sock. And the cook, still wearing his tall white hat, a little bit damp."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-engine",
+      "text": "Then, nee-naw, nee-naw, a red fire engine came bouncing up the street. Out jumped the firefighters in their big boots and yellow coats."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-thumbs",
+      "text": "They marched inside to look. They checked the stove. They checked the pan. They checked the ceiling. Then the chief came out and gave a big thumbs-up. \"The fire is out!\""
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-thumbs",
+      "text": "\"Who put it out?\" asked Nell. \"Not us,\" said the chief. \"Your sprinkler did. It got there first. It was right there, waiting.\""
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-thumbs",
+      "text": "\"Up in the ceiling!\" said Nell. \"Up in the ceiling,\" said the chief."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-wheel",
+      "text": "But the sprinkler was still raining. Someone had to stop it. A firefighter opened a little door in the wall. Inside was a big red wheel. She turned it, round and round."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s-wheel",
+      "text": "The wheel shut off the water in the pipes. Inside, the rainstorm slowed to a drizzle, then a drip, then one last plink. The bell stopped ringing."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s-cheer",
+      "text": "Everyone clapped. The poodle barked. The man in pajamas found his other sock, which had been in his pocket the whole time."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s-spent",
+      "text": "Back inside, there was Felix with his jingling tool belt, already up his tall ladder. The old sprinkler had no bulb left. It could not wait anymore. It had done its job."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s-replace",
+      "text": "So Felix twisted it off and screwed on a brand-new sprinkler, with a brand-new tiny red bulb. Then he went to the little door and turned the red wheel back, round and round."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s-refill",
+      "text": "Gurgle, gurgle went the pipe in the ceiling, filling right back up with water. Pushing and pushing. And the new red bulb held it in, tight as a cork."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s-refill",
+      "text": "\"Is it ready?\" asked Nell. Felix climbed down. Jingle, jingle, jingle. \"Ready,\" he said. \"Even at night, when everyone is fast asleep, it will be ready.\""
+    },
+    {
+      "id": "p43",
+      "sceneId": "s-pancake",
+      "text": "The cook mopped the floor. Then he wiped his stove, found a dry pan, and flipped one more pancake, just for Nell. It was the most splendid pancake she had ever had."
+    },
+    {
+      "id": "p44",
+      "sceneId": "s-night2",
+      "text": "That night, Nell lay in the giant hotel bed again. She looked up at the little silver sprinkler on her ceiling, with its tiny red bulb."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s-night2",
+      "text": "\"Thank you,\" she whispered. \"Goodnight.\" Grandpa snored. The hotel was quiet. And up in the ceiling, the sprinkler waited."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-lobby",
+      "alt": "Nell and Grandpa wheel a suitcase into a huge hotel lobby and Nell tips her head back.",
+      "image": "images/5a7801eb9bab148ab65b.webp"
+    },
+    {
+      "id": "s-knob",
+      "alt": "Nell points up at a little silver sprinkler with a red bulb in the ceiling.",
+      "image": "images/3f35c574832cb01d1e12.webp"
+    },
+    {
+      "id": "s-felix",
+      "alt": "Felix on a tall ladder smiles down with his jingling tool belt.",
+      "image": "images/0bad27d592f778bed621.webp"
+    },
+    {
+      "id": "s-hatch",
+      "alt": "Grandpa lifts Nell up to peer into a trapdoor in the ceiling at a long gray pipe.",
+      "image": "images/2fede9ec0ba9e009a91c.webp"
+    },
+    {
+      "id": "s-tonk",
+      "alt": "Felix taps the full pipe while water inside pushes at the red bulb.",
+      "image": "images/290b42a894775009222e.webp"
+    },
+    {
+      "id": "s-pop-gesture",
+      "alt": "Felix flicks his fingers open saying pop, Nell giggles, Grandpa shouts and a poodle lady jumps.",
+      "image": "images/14491c541326eeba4611.webp"
+    },
+    {
+      "id": "s-night1",
+      "alt": "Nell lies tucked under the covers of a giant bed whispering goodnight to the sprinkler on the ceiling.",
+      "image": "images/001bcc99d0501672ccf2.webp"
+    },
+    {
+      "id": "s-breakfast",
+      "alt": "Nell munches pancakes as the cook flips them and Grandpa protests.",
+      "image": "images/ce6089060b527e15d047.webp"
+    },
+    {
+      "id": "s-flame",
+      "alt": "A flame leaps from a pan of butter behind the cook.",
+      "image": "images/c6bfcccf607145adba47.webp"
+    },
+    {
+      "id": "s-heat",
+      "alt": "Hot air rises from the flame past the cook's hat to the sprinkler, and its red bulb swells.",
+      "image": "images/489fc9957cff4b0e2d6e.webp"
+    },
+    {
+      "id": "s-swell",
+      "alt": "Close-up of the hot red bulb swelling.",
+      "image": "images/273104fe14ec31f75ae8.webp"
+    },
+    {
+      "id": "s-grab",
+      "alt": "Nell grabs Grandpa's sleeve, staring up.",
+      "image": "images/edacbf3659d0b00ad808.webp"
+    },
+    {
+      "id": "s-burst",
+      "alt": "The red glass bulb bursts into sparkly bits.",
+      "image": "images/b55b66439fb9a3598718.webp"
+    },
+    {
+      "id": "s-spray",
+      "alt": "Water shoots out of the sprinkler and the crown splashes it in all directions.",
+      "image": "images/1b2d2f4652b7ecdd1596.webp"
+    },
+    {
+      "id": "s-rain",
+      "alt": "Water rains on the stove and the flame shrinks.",
+      "image": "images/331e7843ce9dbe37335c.webp"
+    },
+    {
+      "id": "s-steam",
+      "alt": "The flame is out, leaving a soggy pan and a cloud of steam.",
+      "image": "images/f33b4e77f86ddd0643ff.webp"
+    },
+    {
+      "id": "s-onlyone",
+      "alt": "Nell looks up: one sprinkler rains over the stove while the others stay dry.",
+      "image": "images/3a37dc9d7e713e65e5df.webp"
+    },
+    {
+      "id": "s-bell",
+      "alt": "A big alarm bell rings on the wall.",
+      "image": "images/f99417d9a01ad858f2d5.webp"
+    },
+    {
+      "id": "s-walk",
+      "alt": "Nell and Grandpa walk out the front doors calmly.",
+      "image": "images/df458cf1f11e30357c0a.webp"
+    },
+    {
+      "id": "s-outside",
+      "alt": "People gather outside the hotel, including a man in pajamas with one sock.",
+      "image": "images/b77597f267bb35a17839.webp"
+    },
+    {
+      "id": "s-engine",
+      "alt": "A red fire engine bounces up and firefighters jump out.",
+      "image": "images/7d31e6c1fcb419714134.webp"
+    },
+    {
+      "id": "s-thumbs",
+      "alt": "The fire chief gives a big thumbs-up.",
+      "image": "images/5fe56252e0b834380ae4.webp"
+    },
+    {
+      "id": "s-wheel",
+      "alt": "A firefighter turns a red wheel inside a wall door.",
+      "image": "images/ae9ff51ce87259a9e018.webp"
+    },
+    {
+      "id": "s-cheer",
+      "alt": "Everyone claps outside and the pajama man pulls a sock from his pocket.",
+      "image": "images/48040ef75f1294dda56f.webp"
+    },
+    {
+      "id": "s-spent",
+      "alt": "Felix at the top of his ladder looks closely at the old sprinkler with no bulb left.",
+      "image": "images/391e6a866411517a3bfd.webp"
+    },
+    {
+      "id": "s-replace",
+      "alt": "Felix on his ladder screws a new sprinkler with a red bulb into the ceiling.",
+      "image": "images/e4cfbb7fcb26b96f9c86.webp"
+    },
+    {
+      "id": "s-refill",
+      "alt": "Water fills the pipe back up, held in by the new red bulb.",
+      "image": "images/a444272d98f069432b1c.webp"
+    },
+    {
+      "id": "s-pancake",
+      "alt": "The cook flips one splendid pancake for Nell.",
+      "image": "images/46fdebeedec357c88b65.webp"
+    },
+    {
+      "id": "s-night2",
+      "alt": "Nell, tucked under the covers, looks up at the sprinkler while Grandpa snores.",
+      "image": "images/3b8689bb870731d46517.webp"
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "5f7f562a-aedf-4ea5-8baf-9af9c57f7080",
+  "title": "The Eucalyptus Rocket",
+  "description": "A young koala and his dad make a promise under the stars, and it takes a whole lifetime to keep.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s-tree",
+      "text": "Every night, Banjo the koala climbed to the very top of the gum tree, where the branches went thin and wobbly, and his dad climbed up right behind him."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s-tree",
+      "text": "\"There,\" Dad would say, pointing a fuzzy finger. \"That bright one is the Evening Star. And those three in a row are the Pot.\""
+    },
+    {
+      "id": "p3",
+      "sceneId": "s-tree",
+      "text": "\"I want to go there,\" said Banjo. \"I want to touch one.\""
+    },
+    {
+      "id": "p4",
+      "sceneId": "s-tree",
+      "text": "Dad laughed his rumbly laugh. \"Then one day we'll go together, you and me. I promise.\""
+    },
+    {
+      "id": "p5",
+      "sceneId": "s-tree",
+      "text": "Banjo held on to that promise the way he held on to the tree: tight, with all four paws."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s-tree",
+      "text": "The trouble was, Dad was not an astronaut. Dad fixed tractors. He had grease on his elbows and a toolbox that clanked."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s-tree",
+      "text": "\"When are we going?\" Banjo asked, every single night."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s-tree",
+      "text": "\"When we find a rocket,\" said Dad. \"Keep looking.\""
+    },
+    {
+      "id": "p9",
+      "sceneId": "s-countdown",
+      "text": "So Banjo built one. He made it from a cardboard box, three saucepans and a broom. He painted SPACE on the side in big wobbly letters."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-countdown",
+      "text": "He counted down. \"Five, four, three, two, one... BLAST OFF!\""
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-build",
+      "text": "The rocket did not blast off. The broom fell over. A saucepan rolled into the creek. A kookaburra laughed so hard it nearly fell off its branch."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-cry",
+      "text": "Banjo sat in the squashed box and felt like crying."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-dadsit",
+      "text": "Dad sat down beside him, which squashed the box even more. \"Rockets are tricky,\" he said. \"You'll need to learn a lot of things.\""
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-dadsit",
+      "text": "\"Then I'll learn them,\" said Banjo."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-dadsit",
+      "text": "And he did. He learned about numbers, and engines, and why things fall down instead of up. He learned that space has no air, so you have to bring your own."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-grow",
+      "text": "He grew taller. His ears grew fluffier. The gum tree stayed the same, but the town around it changed."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-grow",
+      "text": "Trains began to hum along on cushions of air. Robots delivered the mail. Lamps switched themselves on when you walked past."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-town",
+      "text": "And one day, on the radio, a voice said: \"Wanted: astronauts. Must be brave, clever, and good at holding on.\""
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-town",
+      "text": "Banjo was all three. Especially the holding on."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-school",
+      "text": "Astronaut school was hard. He spun round and round in a machine until his eyes went swirly. He floated upside down and bumped his nose."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-school",
+      "text": "Some nights he wanted to give up. Then he remembered the gum tree, and the bright Evening Star, and Dad saying, \"I promise.\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-space",
+      "text": "Banjo flew to space three times. He fixed a satellite. He planted a tiny gum seedling on a space station. He saw the Earth spinning, blue and enormous."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-space",
+      "text": "But every time, he looked at the empty seat beside him, and something felt missing."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-home",
+      "text": "When he came home, Dad was waiting at the bottom of the gum tree. His fur had gone silver. He walked slowly now, with a stick."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-home",
+      "text": "\"Tell me everything,\" said Dad, and Banjo did, but Dad's eyes looked a little far away."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-home",
+      "text": "\"I'd have liked to see it,\" Dad said softly. \"But I'm too old for rockets now.\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-home",
+      "text": "Banjo thought about this all night. In the morning, he went to the rocket builders."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-builders",
+      "text": "\"I need a rocket,\" he said, \"with a very comfy seat, extra cushions, and a handrail. And a cup holder for tea.\""
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-builders",
+      "text": "The engineers scratched their heads. Then they got to work."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-builders",
+      "text": "Rockets were gentler now. They rose smoothly, like a lift. Even grandparents could ride, if their doctors said yes, and Dad's doctor said a cheerful yes."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-buckle",
+      "text": "On launch day, Banjo buckled Dad in himself. Dad's paws trembled. \"Are you sure about this?\" he asked."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-buckle",
+      "text": "\"You promised,\" said Banjo. \"I'm just helping you keep it.\""
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-launch",
+      "text": "Five, four, three, two, one... and this time, the rocket really did blast off."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-launch",
+      "text": "Up through the clouds. Up past the birds. Up until the sky went from blue to purple to deep, velvety black."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-stars",
+      "text": "Dad pressed his nose against the window. Stars blazed everywhere, thousands of them, more than any gum tree could ever show."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-stars",
+      "text": "\"There,\" said Dad, pointing a silver finger, just like long ago. \"The Evening Star.\""
+    },
+    {
+      "id": "p37",
+      "sceneId": "s-stars",
+      "text": "\"And the Pot,\" said Banjo."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s-touch",
+      "text": "Then Dad unbuckled one paw, very carefully, and floated it up toward the window, as if he could touch a star."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s-touch",
+      "text": "\"We made it,\" he whispered. \"You and me.\""
+    },
+    {
+      "id": "p40",
+      "sceneId": "s-touch",
+      "text": "Banjo held his dad's paw, tight, the way he always had. Outside, the stars kept shining, close enough at last."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-tree",
+      "alt": "Banjo and his dad sit at the top of a gum tree pointing at the stars.",
+      "image": "images/1f54f760f51466dafcbc.webp"
+    },
+    {
+      "id": "s-countdown",
+      "alt": "Little Banjo stands proudly by his homemade cardboard rocket, counting down.",
+      "image": "images/8f4509b1fa767daf0d27.webp"
+    },
+    {
+      "id": "s-build",
+      "alt": "Banjo's homemade cardboard rocket falls apart as a kookaburra laughs.",
+      "image": "images/72860c7e83674fe897ec.webp"
+    },
+    {
+      "id": "s-cry",
+      "alt": "Banjo sits sadly in a squashed box as Dad sits down beside him.",
+      "image": "images/b26eeea6619015c22f7f.webp"
+    },
+    {
+      "id": "s-dadsit",
+      "alt": "Dad sits beside Banjo, squashing the box even more.",
+      "image": "images/a09fd4dd5b64fd392b11.webp"
+    },
+    {
+      "id": "s-grow",
+      "alt": "Grown-up Banjo walks through the changed town past the same gum tree.",
+      "image": "images/2cd3fcdd2900db8d20dc.webp"
+    },
+    {
+      "id": "s-town",
+      "alt": "Grown-up Banjo hears a radio call for astronauts in a changed town.",
+      "image": "images/4158192d83394b29c9e1.webp"
+    },
+    {
+      "id": "s-school",
+      "alt": "Banjo floats upside down at astronaut school and bumps his nose.",
+      "image": "images/41c7e19484bf8be9379b.webp"
+    },
+    {
+      "id": "s-space",
+      "alt": "Banjo in a spacecraft beside an empty seat looks at the blue Earth.",
+      "image": "images/1fbfb86d966cdffc2b5a.webp"
+    },
+    {
+      "id": "s-home",
+      "alt": "Old silver-furred Dad with a stick greets Banjo at the gum tree.",
+      "image": "images/3282e4c93db6fa2f11f8.webp"
+    },
+    {
+      "id": "s-builders",
+      "alt": "Engineers build a rocket with a comfy cushioned seat and a cup holder.",
+      "image": "images/5a0c5a290b08e926abfa.webp"
+    },
+    {
+      "id": "s-buckle",
+      "alt": "Banjo buckles trembling Dad into a cushioned rocket seat.",
+      "image": "images/b8a28c3eebf6c593f907.webp"
+    },
+    {
+      "id": "s-launch",
+      "alt": "The rocket blasts off past the gum tree into the sky.",
+      "image": "images/bae0af84cbfae39055bd.webp"
+    },
+    {
+      "id": "s-stars",
+      "alt": "Dad presses his nose to the window and points at the star-filled sky.",
+      "image": "images/3a780a6d9383282e9603.webp"
+    },
+    {
+      "id": "s-touch",
+      "alt": "Dad's floating paw reaches toward a star while Banjo holds his other paw.",
+      "image": "images/1b5671171b814d573e0e.webp"
+    }
+  ]
+}

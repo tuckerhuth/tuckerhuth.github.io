@@ -1,0 +1,165 @@
+{
+  "id": "4b4e8b19-158b-4eff-83cc-094cb5b63d29",
+  "title": "Gilgamesh and the Path to the Pagoda",
+  "description": "Gilgamesh, a Siamese cat who can never finish anything, walks a few blocks through Jenkintown to visit a wise master at the pagoda. Along the way he meets a crafty fox, an angry dog and a very wild squirrel. Then he brings home what he learned.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1-home",
+      "text": "Gilgamesh was a Siamese cat with blue eyes and a very busy brain. He started to eat breakfast. Then, a toy mouse! He batted it. He started to wash his paws. Then, a fly! Bounce, pounce, flop."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s1-home",
+      "text": "\"I never finish anything,\" sighed Gilgamesh. \"My breakfast is cold. My paws are half washed.\" Then he remembered the pagoda a few blocks away in Jenkintown. A wise master lived there. \"The master will know what to do!\""
+    },
+    {
+      "id": "p3",
+      "sceneId": "s2-sidewalk",
+      "text": "So Gilgamesh trotted down the sidewalk. Past the mailbox. Past the big oak tree. A moth fluttered by. His tail twitched. \"No,\" he told himself. \"Pagoda first.\" And he kept walking."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s3-fox",
+      "text": "Beside a hedge sat a fox with a sly smile. \"Where are you going, little cat?\" \"To see the master,\" said Gilgamesh. \"I need to stop getting distracted.\" The fox grinned. \"Oh, I can help with that.\""
+    },
+    {
+      "id": "p5",
+      "sceneId": "s3b-fox-toys",
+      "text": "The fox pulled out a jingly ball. Jingle! Gilgamesh pounced. A feather. Swish! Gilgamesh leaped. A squeaky mouse. Squeak! Gilgamesh spun in a circle until his fur stuck up. \"Ha!\" laughed the fox. \"Not so easy, is it?\" \"That was a trick,\" said Gilgamesh, dizzy. And he marched away."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s4-dog",
+      "text": "At the next corner, a big brown dog jumped up against a fence. \"GRRR! WOOF! I'm angry at the mailman! I'm angry at the wind! I'm angry at my own tail!\""
+    },
+    {
+      "id": "p7",
+      "sceneId": "s4-dog",
+      "text": "Gilgamesh's ears folded flat. He wanted to hiss. He wanted to run. He wanted to chase the beetle crawling up the fence. Instead, he tiptoed past. \"Good luck with your tail,\" he whispered."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s5-squirrel",
+      "text": "Then down a telephone pole zoomed a squirrel. Zip! Zap! Zoom! Its eyes were spinning. Its tail was frizzy. Its cheeks were stuffed with acorns. \"Chitter-chatter-NUTS!\" It ran up Gilgamesh's back, around his ears, and down his tail."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s5-squirrel",
+      "text": "\"Nuts-nuts-NUTS!\" Acorns flew everywhere. Plink! Plunk! Bonk! One bounced off Gilgamesh's nose. The squirrel zipped up a tree, down a tree, and up again. Gilgamesh shook his head and hurried on."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s6-pagoda",
+      "text": "At last he saw it: a red pagoda with curly roofs, tucked between the houses. A little bell hung by the door. Ding. The door slid slowly open."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s7-master",
+      "text": "Out stepped a Japanese Bobtail cat, white with orange and black patches and a puffy tail like a pom-pom. She wore a little orange robe. \"Welcome, Gilgamesh,\" said the master. \"Please sit.\""
+    },
+    {
+      "id": "p12",
+      "sceneId": "s7-master",
+      "text": "\"Master, what is the trick to not getting distracted?\" The master smiled. \"There is no trick.\" Gilgamesh's whiskers drooped. \"But I walked all this way!\" A fly buzzed past. His eyes followed it. Zip, zip, zip."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s7-master",
+      "text": "\"Ah,\" said the master. \"You see the fly. That is fine. Now feel your paws on the floor. Take one slow breath. Then come back.\" Gilgamesh felt his paws. He breathed in... and out. The fly buzzed away. He was still sitting."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s7-master",
+      "text": "\"Every time you wander, come back,\" said the master. \"Again and again. One breath, one step, one thing at a time. That is the path.\" Gilgamesh bowed. \"Thank you, Master.\""
+    },
+    {
+      "id": "p15",
+      "sceneId": "s8-walk-home",
+      "text": "On the way home, a beetle crawled across the sidewalk. Gilgamesh's tail twitched. He felt his paws. He breathed in... and out. He kept walking. \"One breath, one step,\" he said."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s9-friends-home",
+      "text": "But waiting at his front steps were the fox, the dog, and the squirrel! \"Want to play?\" said the fox, jingling his ball. \"GRRR!\" said the dog. \"NUTS!\" said the squirrel, zooming in circles."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s9-friends-home",
+      "text": "\"Everyone,\" said Gilgamesh, \"feel your paws on the ground.\" The fox looked at his paws. The dog looked at his paws. The squirrel ran in a circle, then looked at his paws. \"Now one slow breath in... and out.\""
+    },
+    {
+      "id": "p18",
+      "sceneId": "s10-breathing",
+      "text": "The fox put down his ball. The dog stopped growling. The squirrel stopped spinning. Well, almost. Its tail still twitched. \"Is that the trick?\" asked the fox. \"There is no trick,\" said Gilgamesh. \"You just keep coming back.\""
+    },
+    {
+      "id": "p19",
+      "sceneId": "s11-nap",
+      "text": "Then Gilgamesh went inside. He ate his whole breakfast. He washed both paws. And he took a long, long nap, until a fly landed on his nose. He opened one eye, took one slow breath, and went right back to sleep."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1-home",
+      "alt": "A Siamese cat leaps after a fly in a cozy kitchen, with a toy mouse and a full food bowl nearby.",
+      "image": "images/d4c932873a34739f54a6.webp"
+    },
+    {
+      "id": "s2-sidewalk",
+      "alt": "The Siamese cat walks down a leafy suburban sidewalk past a mailbox and an oak tree while a moth flutters by.",
+      "image": "images/bee89682dbdec95d745b.webp"
+    },
+    {
+      "id": "s3-fox",
+      "alt": "A sly red fox peeks out from behind a hedge and smiles at the Siamese cat.",
+      "image": "images/f66fa127f46f757a84bb.webp"
+    },
+    {
+      "id": "s3b-fox-toys",
+      "alt": "The fox dangles a feather while the Siamese cat spins and pounces, with a jingly ball and a squeaky mouse on the ground.",
+      "image": "images/7489205b1c75dfc569e3.webp"
+    },
+    {
+      "id": "s4-dog",
+      "alt": "A big brown dog barks loudly over a picket fence as the Siamese cat flattens his ears.",
+      "image": "images/2fd8ecbc377b483f372a.webp"
+    },
+    {
+      "id": "s5-squirrel",
+      "alt": "A wild-eyed gray squirrel with puffed cheeks and a frizzy tail zooms over the Siamese cat while acorns fly.",
+      "image": "images/63204062e3f2a82c5730.webp"
+    },
+    {
+      "id": "s6-pagoda",
+      "alt": "A small red pagoda with curved roofs stands between houses, its door sliding open while the Siamese cat looks up.",
+      "image": "images/ac0ed011e2a2a4f5e8cd.webp"
+    },
+    {
+      "id": "s7-master",
+      "alt": "A Japanese Bobtail cat in a little orange robe sits calmly facing the Siamese cat inside the pagoda.",
+      "image": "images/da5d2d051f316532e3f5.webp"
+    },
+    {
+      "id": "s8-walk-home",
+      "alt": "The Siamese cat walks calmly home along the sidewalk with his eyes half closed as a beetle crosses in front of him.",
+      "image": "images/9d763b8207848f166b7c.webp"
+    },
+    {
+      "id": "s9-friends-home",
+      "alt": "The fox, the dog and the squirrel wait noisily at the front steps of a house as the Siamese cat arrives.",
+      "image": "images/d141b37ab0e97b961e46.webp"
+    },
+    {
+      "id": "s10-breathing",
+      "alt": "The fox, the dog and the squirrel sit on the front steps with their eyes closed, breathing slowly beside the Siamese cat.",
+      "image": "images/d70839f714189a32d8dc.webp"
+    },
+    {
+      "id": "s11-nap",
+      "alt": "The Siamese cat naps peacefully in a sunny window next to an empty food bowl.",
+      "image": "images/50191c07de303136ff4c.webp"
+    }
+  ]
+}

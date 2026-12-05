@@ -1,0 +1,260 @@
+{
+  "id": "bdc2bc38-9d4a-496e-9ab7-c3041bdbb957",
+  "title": "Barnaby and the Buzzing Bell",
+  "description": "Barnaby, a bear who can never pass by anyone needing help, leads two very different friends deep into the forest after the finest honey in the world.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s-arrival",
+      "text": "Barnaby the bear was halfway through mending a squirrel's roof when Rook the crow crashed into the shingles beside him, talking before her feet had landed."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s-arrival",
+      "text": "\"The Bell Honey! It's real! A moth told a mole who told a vole who told me! Deep, deep in the Hollow Wood, bees live inside a bell!\""
+    },
+    {
+      "id": "p3",
+      "sceneId": "s-arrival",
+      "text": "\"A bell?\" said Barnaby. \"Bells belong on ships, or in towers. Not in forests.\""
+    },
+    {
+      "id": "p4",
+      "sceneId": "s-arrival",
+      "text": "\"This one fell off a ship, flew over the hills in a storm, and landed in an oak. Probably. Possibly. The vole wasn't sure.\""
+    },
+    {
+      "id": "p5",
+      "sceneId": "s-arrival",
+      "text": "Barnaby hammered in the last nail, patted the squirrel's roof, and licked his lips. \"Then we'll go and see.\""
+    },
+    {
+      "id": "p6",
+      "sceneId": "s-arrival",
+      "text": "\"We\" meant Clover too. Clover was a porcupine who checked every log for snakes, every puddle for depth, and every sky for weather, twice."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s-packing",
+      "text": "\"The Hollow Wood is dark,\" said Clover. \"And damp. And full of things that go crunch.\" But she packed a lantern, a rope and three spare socks, and came anyway."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s-packing",
+      "text": "The path narrowed. The trees grew taller and closer, until the light came down in thin green threads."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s-helping",
+      "text": "On the way, Barnaby helped. He couldn't stop himself. He untangled a deer from a bramble, lifted a fallen branch off a badger's door, and carried a lost hedgehog home."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-helping",
+      "text": "\"At this rate,\" grumbled Rook, \"the honey will be fossilised before we get there.\""
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-helping",
+      "text": "Then they reached the gorge. A rope bridge had once crossed it. Now it hung in tatters, swaying over the drop like a broken necklace."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-quills",
+      "text": "Clover's quills shot straight up. Whenever she was frightened, a few always came loose, and three of them pattered onto the rocks."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-quills",
+      "text": "\"I knew there'd be a gorge,\" she whispered. \"I said gorge. Didn't I say gorge?\""
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-quills",
+      "text": "\"You said crunch,\" said Rook."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-quills",
+      "text": "Barnaby studied the drop. Then he took Clover's rope, tied one end round a stump, and handed the other to Rook."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-crossing",
+      "text": "Rook flapped it across and looped it round a tree on the far side. Barnaby crossed hand over paw, Clover clinging to his back, her eyes squeezed shut."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-crossing",
+      "text": "Beyond the gorge, the forest went quiet. Then, faintly, came a sound: a low, sad clang, and under it, a hum."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-bell-found",
+      "text": "There it was. Wedged in the arms of an ancient oak hung a great brass bell, green with age, with bees drifting in and out of its mouth."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-swarm",
+      "text": "Barnaby's stomach rumbled so loudly that the bees heard it. They poured out in a furious, golden cloud."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-swarm",
+      "text": "\"RUN!\" shrieked Rook, already running, which for a crow meant flying in circles shouting."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-crack",
+      "text": "Barnaby didn't run. He had noticed something. Down the side of the bell ran a long, jagged crack, and through it, honey was dripping onto the moss below."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-crack",
+      "text": "And the bees weren't attacking. They were swarming over the crack, pressing wax into it, losing the race."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-crack",
+      "text": "\"It's broken,\" Barnaby said softly. \"Every time it rains, their honey leaks away.\""
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-crack",
+      "text": "\"So?\" said Rook from a safe branch. \"Grab some and go!\""
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-bear-climbs",
+      "text": "But Barnaby was already climbing. The bees buzzed at his ears, but he kept his paws slow and gentle, the way you'd lift a baby bird."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-bear-climbs",
+      "text": "\"Clover,\" he called down. \"I need something to pin the wax. Something thin and strong.\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-quills-up",
+      "text": "Clover looked at the three quills she'd dropped at the gorge, now tucked in her sock bag because she never threw anything away. She sighed and held them up."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-stitch",
+      "text": "Barnaby stitched the crack with quills, like a tailor with brass cloth. The bees pressed fresh wax over each one until the dripping stopped."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-stitch",
+      "text": "The humming changed. It grew warm and round. The whole bell gave a soft, glad ring, as if it were remembering the sea."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-queen",
+      "text": "Then a single bee, larger than the rest, floated down and settled on Barnaby's nose. Behind her came a stream of bees, each carrying a bead of dark gold."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-queen",
+      "text": "They filled Clover's lantern, Rook's beak, and both of Barnaby's paws."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-taste",
+      "text": "Barnaby tasted it. It tasted of oak and thunder and salt wind, and something else he couldn't name."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-taste",
+      "text": "\"Best honey in the world?\" asked Rook, very stickily."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-taste",
+      "text": "\"Best honey in the world,\" said Barnaby."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-home",
+      "text": "They took the long way home, of course. There was a deer to check on, and a badger, and a hedgehog who had probably got lost again."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-home",
+      "text": "And if you ever hear a bell ringing deep in the forest, where no bell ought to be, that's the bees, saying thank you."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-arrival",
+      "alt": "Rook the crow crash-lands on a squirrel's roof beside Barnaby, who holds a hammer.",
+      "image": "images/135eb1d8a02e037d4a91.webp"
+    },
+    {
+      "id": "s-packing",
+      "alt": "Clover the porcupine frowns as she packs a lantern, a rope and socks while Barnaby and Rook wait.",
+      "image": "images/43dc5dd2f2ea4f80a1f6.webp"
+    },
+    {
+      "id": "s-helping",
+      "alt": "Barnaby frees a deer from a bramble in the dim green forest as Rook rolls her eyes.",
+      "image": "images/e75dfdb450e658834f43.webp"
+    },
+    {
+      "id": "s-quills",
+      "alt": "Clover's quills shoot up in fright at the edge of the gorge, three falling onto the rocks.",
+      "image": "images/4bcc5b32798436ce983b.webp"
+    },
+    {
+      "id": "s-crossing",
+      "alt": "Barnaby crosses the gorge hand over paw on a rope with Clover clinging to his back.",
+      "image": "images/daccac107876a167fdac.webp"
+    },
+    {
+      "id": "s-bell-found",
+      "alt": "The friends gaze up at a great old brass bell wedged in an ancient oak, bees drifting in and out.",
+      "image": "images/6356640d6454a208f0f2.webp"
+    },
+    {
+      "id": "s-swarm",
+      "alt": "A furious golden cloud of bees pours out of the bell as Rook flies in panicked circles.",
+      "image": "images/f7f028be9d7e641ce6b6.webp"
+    },
+    {
+      "id": "s-crack",
+      "alt": "Close-up of honey dripping from a jagged crack in the bell while bees press wax into it.",
+      "image": "images/a4a4d0af856613a053cd.webp"
+    },
+    {
+      "id": "s-bear-climbs",
+      "alt": "Barnaby climbs the oak slowly toward the bell while bees buzz around his ears.",
+      "image": "images/5ab816229ad72ec432e1.webp"
+    },
+    {
+      "id": "s-quills-up",
+      "alt": "Clover reluctantly holds up three quills to Barnaby in the tree.",
+      "image": "images/57408aa9e56b1169ddab.webp"
+    },
+    {
+      "id": "s-stitch",
+      "alt": "Barnaby stitches the bell's crack with quills as bees press wax over them.",
+      "image": "images/a497a5a97b235cf76109.webp"
+    },
+    {
+      "id": "s-queen",
+      "alt": "A large bee lands on Barnaby's nose as bees bring beads of dark gold honey.",
+      "image": "images/ef55373ff76598502855.webp"
+    },
+    {
+      "id": "s-taste",
+      "alt": "Barnaby tastes the honey with sticky paws as Rook and Clover share theirs.",
+      "image": "images/7cd4c38cfaa443327144.webp"
+    },
+    {
+      "id": "s-home",
+      "alt": "The three friends walk home through the forest with a hedgehog and deer greeting them.",
+      "image": "images/dd96ebe684532647338e.webp"
+    }
+  ]
+}

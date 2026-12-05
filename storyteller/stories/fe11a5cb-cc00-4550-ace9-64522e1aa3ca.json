@@ -1,0 +1,240 @@
+{
+  "id": "fe11a5cb-cc00-4550-ace9-64522e1aa3ca",
+  "title": "Frederick's Peppermint Profits",
+  "description": "A lighthouse keeper in need of money wanders into the woods, finds a house you could eat, and has a very sweet idea about what to do with it.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "On the night the lighthouse lamp cracked with a sad little ping, Frederick the keeper said a word that made his seagull, Admiral, cover her ears."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s2",
+      "text": "\"A new lamp costs forty gold coins,\" Frederick groaned. \"I have three coins, a button, and a sardine.\" Admiral ate the sardine. Now he had three coins and a button."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s3",
+      "text": "So at dawn Frederick pulled on his boots and marched inland, toward the town market, to sell his only treasure: a ship in a bottle with no ship in it."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s4",
+      "text": "The shortcut ran through the deep woods. Frederick had never been in woods before. Trees, he decided, were like masts that had given up and grown leaves."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s5",
+      "text": "Then his nose twitched. The air smelled of warm toffee. Through the branches stood a cottage with gingerbread walls, gumdrop roof tiles, and a chimney of stacked caramels."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s5",
+      "text": "Frederick had heard the old stories. Children nibble, witch pounces, oven door slams. \"I shan't nibble,\" he whispered to Admiral. \"Nibbling is for amateurs.\""
+    },
+    {
+      "id": "p7",
+      "sceneId": "s6",
+      "text": "He tiptoed up and snapped off a peppermint shutter. Then a licorice drainpipe. Then a doorknob that was one enormous gobstopper, heavy as a cannonball."
+    },
+    {
+      "id": "p8",
+      "sceneId": "s6",
+      "text": "Admiral pecked loose a row of jelly-bean bricks. Frederick filled his sack, his pockets, and his hat, and they crept away with the stealth of two very sticky burglars."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s7",
+      "text": "Behind them, a window opened. Nobody saw it. Nobody saw the long nose that poked out, or the eyes that followed them all the way down the path."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s8",
+      "text": "At the market, Frederick spread his loot on an upturned barrel. \"Genuine woodland sweets!\" he bellowed in his best storm voice. \"Fresh off the wall!\""
+    },
+    {
+      "id": "p11",
+      "sceneId": "s9",
+      "text": "The townsfolk swarmed. A baker bought the drainpipe. The mayor bought the gobstopper and couldn't lift it. A tiny girl paid a whole coin for one jelly-bean brick."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s10",
+      "text": "By noon the coins clinked like a pirate's dream. Frederick counted them twice. Thirty-nine. One short. He looked hopefully at the button."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s11",
+      "text": "Then a shadow fell across the barrel. A tall woman in a pointed hat stood there, holding a broom, and her boots left little sugary footprints behind her."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s11",
+      "text": "Frederick's knees went wobbly as jelly. \"Madam,\" he squeaked, \"I can explain. Mostly. Partly. Not really.\""
+    },
+    {
+      "id": "p15",
+      "sceneId": "s12",
+      "text": "\"You stole my shutter,\" said the witch. \"And my drainpipe. And my doorknob.\" She leaned closer. Frederick shut his eyes and thought about ovens."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s12",
+      "text": "\"Thank you,\" said the witch."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s13",
+      "text": "Frederick opened one eye. The witch sighed a long, weary sigh. \"Do you know what it's like to live in a candy house? Ants. Millions of ants. And every summer, the roof drips on my head.\""
+    },
+    {
+      "id": "p18",
+      "sceneId": "s13",
+      "text": "\"I've tried giving it away for forty years,\" she said. \"Children run off screaming. You're the first person sensible enough to take some.\""
+    },
+    {
+      "id": "p19",
+      "sceneId": "s13",
+      "text": "\"But now,\" she added glumly, \"I have no shutters, no drainpipe, and rain is coming. Unless you know somewhere dry, sailor?\""
+    },
+    {
+      "id": "p20",
+      "sceneId": "s14",
+      "text": "Frederick looked at his thirty-nine coins. He looked at the witch. Then he had an idea so good that Admiral squawked with surprise."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s14",
+      "text": "\"Madam, do you happen to keep a fire?\" \"A magnificent one,\" said the witch. \"Green flames. They never go out. Very good for toasting marshmallows, which I'm sick of.\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s15",
+      "text": "So Frederick spent the coins, but not on a lamp. He hired every cart in the market, and they hauled the whole candy house, crumb by crumb, to sell."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s16",
+      "text": "Gumdrops went to the fishermen, gingerbread to the school, and caramels to the dentist, who rubbed his hands with glee. The witch, at last, was ant-free."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s16",
+      "text": "With the money from the house, Frederick bought her a cozy room at the top of his lighthouse, stone walls, nothing edible except the biscuit tin."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s17",
+      "text": "That night she lit her fire beside the cracked lamp. Its emerald glow blazed out over the sea, brighter than any lamp had ever shone."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s18",
+      "text": "Out on the dark water, a captain squinted. \"Green light! Must be a new lighthouse.\" He steered safely past the rocks, whistling."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s19",
+      "text": "And up in the tower, Frederick and the witch sat by the window, sharing the last peppermint shutter, while Admiral ate the button."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "Frederick shouts beside the cracked lighthouse lamp while Admiral covers her ears with her wings.",
+      "image": "images/356913e95f51420c028b.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "Admiral gulps a sardine from Frederick's palm beside three coins and a button.",
+      "image": "images/3d1e638f1dc56c67ad4c.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "Frederick marches down a dawn road with an empty ship-in-a-bottle and Admiral on his shoulder.",
+      "image": "images/d087b846c227ee3f2de0.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "Frederick peers up at tall forest trees, puzzled.",
+      "image": "images/aa8297ff79cb5f559292.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "Frederick sniffs the air and spots the candy cottage through the branches.",
+      "image": "images/254bf4693f20b2c4cb60.webp"
+    },
+    {
+      "id": "s6",
+      "alt": "Frederick hugs a heavy gobstopper doorknob, a shutter and drainpipe under his arm.",
+      "image": "images/8a69e4413adb9ac1146a.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "The witch's long nose pokes from a cottage window as she watches two figures leave.",
+      "image": "images/35e08eff1864504db751.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "Frederick bellows behind a barrel heaped with candy.",
+      "image": "images/ecc47b6707bab17ecf8a.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "Townsfolk crowd the barrel; the mayor strains at the gobstopper, a little girl pays for a jelly-bean brick.",
+      "image": "images/d0ee5f735ef32b1c13f2.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "Frederick counts coins and eyes a button hopefully.",
+      "image": "images/55bf6d78d9c0abb628b2.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "The witch towers over the barrel as Frederick quakes.",
+      "image": "images/60677979e5ddc488259e.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "The witch leans close to Frederick, who squeezes his eyes shut.",
+      "image": "images/0d430479f0467aa1be8d.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "The witch sighs about ants while Frederick peeks with one eye.",
+      "image": "images/d2d2e92c1cce9ceb42ad.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "Frederick has a bright idea as Admiral squawks.",
+      "image": "images/44a55990cd380e32d713.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "A line of carts hauls the candy house through town.",
+      "image": "images/64152276277915f8b3d2.webp"
+    },
+    {
+      "id": "s16",
+      "alt": "A dentist rubs his hands over caramels while the witch brushes off her dress, ant-free.",
+      "image": "images/9ad90899fc4576fbec82.webp"
+    },
+    {
+      "id": "s17",
+      "alt": "Green firelight blazes beside the cracked lamp out over the sea.",
+      "image": "images/a9bd910a5f332fa90559.webp"
+    },
+    {
+      "id": "s18",
+      "alt": "A ship captain squints at green light while steering past rocks.",
+      "image": "images/942751d063dc9fedd639.webp"
+    },
+    {
+      "id": "s19",
+      "alt": "Frederick and the witch share a peppermint shutter by the window as Admiral eats the button.",
+      "image": "images/713eaf3844952fb4bcf8.webp"
+    }
+  ]
+}

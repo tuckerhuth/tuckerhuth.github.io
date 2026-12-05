@@ -1,0 +1,235 @@
+{
+  "id": "7aa2aa8a-3450-423e-b9ee-a644f796f24d",
+  "title": "Shuffle, Stomp, Uuurgh!",
+  "description": "A small green zombie shuffles into a dark graveyard to find someone to play with, but everyone he meets runs away.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "Down a crooked lane, past a crooked gate, a small green zombie named Stumpkin climbed out of bed. Shuffle. Stomp. Uuurgh. That is how zombies say good morning."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s1",
+      "text": "But it was not morning. It was night. The moon was thin and the sky was black as a boot."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s2",
+      "text": "Stumpkin picked up his jar. Inside, three fat glowworms glimmered. Stumpkin did not like the dark one bit. Not one tiny bit."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s2",
+      "text": "\"Tonight,\" said Stumpkin, \"I will find a friend.\" And off he went to the dark graveyard. Shuffle. Stomp. Uuurgh."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s3",
+      "text": "The graveyard was gloomy. The gravestones leaned like sleepy teeth. The trees creaked. The wind went whoooo."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s3",
+      "text": "Stumpkin held his jar tight. The glowworms made a little puddle of light, just big enough for his two green feet."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s4",
+      "text": "On a branch sat an owl. \"Hello!\" said Stumpkin. But it came out the zombie way. \"Uuurgh!\""
+    },
+    {
+      "id": "p8",
+      "sceneId": "s5",
+      "text": "\"Hoo! A monster!\" screeched the owl. Flap, flap, gone."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s6",
+      "text": "Stumpkin's shoulders drooped. \"I'm not a monster,\" he said. \"I'm a zombie.\" But nobody was there to hear."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s6",
+      "text": "He shambled on. Shuffle. Stomp. Uuurgh. Under a stone bench hung a bat, upside down."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s7",
+      "text": "\"Want to play?\" asked Stumpkin. \"UUURGH?\" The bat squeaked so high it made the gravestones shiver. Zip, zip, gone."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s8",
+      "text": "Then a skeleton popped up from behind a hedge. Its bones went clickety-clack."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s9",
+      "text": "\"Uuurgh!\" said Stumpkin, as friendly as he could. The skeleton rattled all over and clattered off, clickety-clackety-clack."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s10b",
+      "text": "Stumpkin sat down on a cold stone. \"Everybody runs away,\" he whispered. A glowworm blinked at him, as if to say, we're still here."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s11",
+      "text": "Just then, from behind the biggest, blackest gravestone of all, came a sound. \"Ooooooo.\""
+    },
+    {
+      "id": "p16",
+      "sceneId": "s11",
+      "text": "Stumpkin's knees knocked. His teeth chattered. Something was in the dark. Something he couldn't see."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s12",
+      "text": "He tiptoed back. Shuffle. Stomp. And his big zombie foot caught on a root. Whump! Down went Stumpkin."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s13",
+      "text": "Up went the jar. The lid popped off. Out flew the glowworms, twirling and swirling, and the whole dark graveyard filled with soft golden light."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s10",
+      "text": "Now Stumpkin could see what was behind the big gravestone. A tiny ghost, pale as milk, quivering like jelly."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s14",
+      "text": "\"Ooooo,\" said the little ghost. \"I'm scared of the dark.\" Stumpkin blinked. \"Me too,\" he said. And this time, it came out just right."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s15",
+      "text": "In the light, the owl came back. The bat came back. The skeleton peeked out, clickety-clack. \"Oh,\" said the owl. \"It's only a little zombie.\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s15",
+      "text": "\"And a little ghost,\" said the bat. \"Let's play hide-and-seek!\" said the skeleton."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s15",
+      "text": "So they did. The glowworms floated over the stones like tiny lanterns, so nobody was scared to hide."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s16",
+      "text": "The ghost hid in a tree. The skeleton hid in a flowerpot, bones sticking out. Stumpkin hid behind a gravestone, but everyone could hear him. Shuffle. Stomp. Giggle."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s17",
+      "text": "When the sky turned pink, they all yawned. \"Same time tomorrow night?\" asked the little ghost."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s18",
+      "text": "Stumpkin nodded. He scooped his glowworms home in their jar and shuffled off to bed. Shuffle. Stomp. Uuurgh. That is how zombies say goodnight."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "A small green zombie climbs out of a crooked bed at night.",
+      "image": "images/d321b5bbed5a29671943.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "Stumpkin holds a jar of glowing glowworms and peers nervously at the dark.",
+      "image": "images/077e563136227722db18.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "Stumpkin walks into a gloomy graveyard with leaning gravestones and a creaking tree.",
+      "image": "images/aea77bf95f24e25696a7.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "Stumpkin groans up at an owl on a branch.",
+      "image": "images/cbf221363007a0be67c1.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "The owl flaps away screeching while Stumpkin watches.",
+      "image": "images/78834d07c229b41a261e.webp"
+    },
+    {
+      "id": "s6",
+      "alt": "Stumpkin stands alone with drooping shoulders.",
+      "image": "images/7fe503b4d4be8e6964fd.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "A bat squeaks and zips away from under a stone bench as Stumpkin asks to play.",
+      "image": "images/1b18705c52978ad6392a.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "A skeleton pops up from behind a hedge.",
+      "image": "images/fdb71a8985806dc34e36.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "The skeleton rattles and runs off as Stumpkin groans hello.",
+      "image": "images/aa4236103af894325514.webp"
+    },
+    {
+      "id": "s10b",
+      "alt": "Stumpkin sits sadly on a cold stone while a glowworm blinks at him.",
+      "image": "images/c294e48232e7151e52ad.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "Stumpkin trembles as a spooky sound comes from behind the biggest gravestone.",
+      "image": "images/4d6b62b7924e59ebbaed.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "Stumpkin trips on a root and falls.",
+      "image": "images/aa042453a1a096e2de24.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "Glowworms swirl out of the flying jar and fill the graveyard with golden light.",
+      "image": "images/4bad03a5d1753fbf797d.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "A tiny ghost quivers behind the big gravestone as Stumpkin sees it.",
+      "image": "images/857f7f79cf0aa6dee74b.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "Stumpkin and the little ghost smile at each other.",
+      "image": "images/c6f64388ec1171271620.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "The owl, bat and skeleton return to meet Stumpkin and the ghost.",
+      "image": "images/7017a06c7fd2d52cdf9e.webp"
+    },
+    {
+      "id": "s16",
+      "alt": "Friends play hide-and-seek; the skeleton's bones stick out of a flowerpot.",
+      "image": "images/4f5d2bc46109ebcac3a2.webp"
+    },
+    {
+      "id": "s17",
+      "alt": "At pink dawn the friends yawn together.",
+      "image": "images/21ad594fb402411322c9.webp"
+    },
+    {
+      "id": "s18",
+      "alt": "Stumpkin shuffles home with his glowing jar at dawn.",
+      "image": "images/903464492feb1c01cd85.webp"
+    }
+  ]
+}

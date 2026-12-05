@@ -1,0 +1,360 @@
+{
+  "id": "5ebdd111-1956-42f7-a909-56db68ad730e",
+  "title": "The Unicorn Who Pooped Bricks",
+  "description": "In the soft Land of the Baby, a special unicorn with blue and red poop comes to visit. The baby makes a tiny poop, the Lego people discover something surprising, and a big water bottle fills the air with bubbles. Together they build a happy ending.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p01",
+      "sceneId": "s01-land",
+      "text": "Far, far away, past the sleepy hills, there is a land made just for a baby. It is called the Land of the Baby."
+    },
+    {
+      "id": "p02",
+      "sceneId": "s01-land",
+      "text": "In the Land of the Baby, the grass is soft like a blanket. The clouds are soft like pillows. Even the rocks are squishy."
+    },
+    {
+      "id": "p03",
+      "sceneId": "s01-land",
+      "text": "And right in the middle, on a big fluffy blanket, sits the baby. The baby is the boss of everything here."
+    },
+    {
+      "id": "p04",
+      "sceneId": "s01-land",
+      "text": "The baby says, \"Ba!\" and the flowers wiggle. The baby says, \"Ba ba!\" and the clouds wiggle. Everything listens to the baby."
+    },
+    {
+      "id": "p05",
+      "sceneId": "s02-unicorn-arrives",
+      "text": "One morning, clip-clop, clip-clop, somebody new came trotting over the hill. It was a unicorn! A very special unicorn, with a shiny golden horn."
+    },
+    {
+      "id": "p06",
+      "sceneId": "s02-unicorn-arrives",
+      "text": "\"Hello, baby,\" said the unicorn, and bowed down low. \"I have come to visit the Land of the Baby. I hear it is the softest land of all.\""
+    },
+    {
+      "id": "p07",
+      "sceneId": "s02-unicorn-arrives",
+      "text": "The baby clapped. The unicorn swished its tail. Then the unicorn got a funny look on its face. A wiggly, jiggly, uh-oh sort of look."
+    },
+    {
+      "id": "p08",
+      "sceneId": "s02-unicorn-arrives",
+      "text": "\"Excuse me,\" said the unicorn. \"I need to poop.\" The baby gasped. Unicorns poop? The unicorn lifted its tail high."
+    },
+    {
+      "id": "p09",
+      "sceneId": "s03-unicorn-poop",
+      "text": "Plop! Plop! Out came poop. But not brown poop. This poop was BLUE. And this poop was RED. Blue, red, blue, red, in a tidy little pile."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s03-unicorn-poop",
+      "text": "\"That,\" said the unicorn proudly, \"is special unicorn poop.\" The baby laughed so hard the baby fell over backwards onto the fluffy blanket."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s03-unicorn-poop",
+      "text": "\"Ba ba BA!\" said the baby, pointing at the pile. That means, \"Do it again!\" in baby talk. But the unicorn shook its head."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s03-unicorn-poop",
+      "text": "\"I can only poop when I am ready,\" said the unicorn. \"Can you poop, baby?\" The baby stopped laughing. The baby thought hard."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s04-baby-potty",
+      "text": "Then the baby crawled to a little potty, sat down, and scrunched up its face. Hmmm. Hmmmmm. HMMMMMMM."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s04-baby-potty",
+      "text": "Plip. Out came a poop. A tiny poop. The tiniest poop you ever saw, no bigger than a pea."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s04-baby-potty",
+      "text": "\"Wonderful!\" said the unicorn. \"That is a perfect baby poop!\" The baby smiled from ear to ear and kept the tiny poop safe on the potty."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s05-lego-arrive",
+      "text": "Just then, the ground began to go tap, tap, tap. Over the blanket came marching a line of little Lego people!"
+    },
+    {
+      "id": "p17",
+      "sceneId": "s05-lego-arrive",
+      "text": "They had yellow faces, little hands, and shiny hats. They were your very own Lego people, all the way from your toy box!"
+    },
+    {
+      "id": "p18",
+      "sceneId": "s05-lego-arrive",
+      "text": "The Lego people marched right up to the unicorn's pile. They looked at the blue. They looked at the red. They tapped it. Click, click."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s05-lego-arrive",
+      "text": "\"This isn't poop,\" said one Lego person. \"These are BRICKS! Blue bricks and red bricks!\" The unicorn blushed. \"I told you it was special.\""
+    },
+    {
+      "id": "p20",
+      "sceneId": "s06-lego-wall",
+      "text": "The Lego people cheered. They picked up the bricks, one, two, three, and began to build. Click, click, click. Up went a little wall."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s06-lego-wall",
+      "text": "Click, click. Up went a little door. Click, click. Up went a little window. Then the Lego people looked down. The pile was gone."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s06-lego-wall",
+      "text": "\"More bricks, please!\" they called. \"We want to build a castle for the baby!\" The baby bounced up and down. \"Ba! Ba!\""
+    },
+    {
+      "id": "p23",
+      "sceneId": "s07-unicorn-strains",
+      "text": "The unicorn lifted its tail. It pushed. It squeezed. It wiggled. Nothing. Not one blue brick. Not one red brick. Not even a crumb."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s07-unicorn-strains",
+      "text": "\"Oh dear,\" said the unicorn. \"My tummy is empty and my mouth is dry. I am too thirsty to make bricks.\""
+    },
+    {
+      "id": "p25",
+      "sceneId": "s08-walk-to-bottle",
+      "text": "The baby pointed across the meadow. Over there, standing tall in the grass, was a big water bottle. A really big one. As big as a house."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s08-walk-to-bottle",
+      "text": "Clip-clop, clip-clop, the unicorn trotted to the big water bottle. The baby crawled behind. The Lego people marched behind the baby. Tap, tap, tap."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s09-drinking",
+      "text": "The unicorn put its lips on the big water bottle's straw and drank. Glug. Glug. Glug, glug, glug, GLUG."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s09-drinking",
+      "text": "The unicorn drank and drank and drank. Its tummy got rounder and rounder. \"Ahhh,\" said the unicorn. \"Much better.\" And then..."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s10-bubbles",
+      "text": "HIC! A bubble popped out of the unicorn's mouth. A big, shiny, rainbow bubble. HIC! Another one. HIC! HIC! HIC!"
+    },
+    {
+      "id": "p30",
+      "sceneId": "s10-bubbles",
+      "text": "Bubbles everywhere! Bubbles floating up to the soft clouds. Bubbles bumping into the flowers. The baby reached out a finger. Pop! The baby giggled."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s11-bubble-ride",
+      "text": "Then a bubble floated down over the Lego people and scooped them right up. Whoosh! Up they went, riding bubbles like balloons."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s11-bubble-ride",
+      "text": "\"Wheee!\" said the Lego people. The baby laughed and waved. The unicorn said, \"HIC! Sorry! HIC!\" and made even more bubbles."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s11-bubble-ride",
+      "text": "Pop! Pop! Pop! One by one, the bubbles popped, and the Lego people landed softly on the squishy grass. Boing. Boing. Boing."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s12-uh-oh",
+      "text": "Then the unicorn got that look again. That wiggly, jiggly, uh-oh look. Only bigger. Much, much bigger. \"Everybody,\" it said, \"stand back.\""
+    },
+    {
+      "id": "p35",
+      "sceneId": "s13-brick-mountain",
+      "text": "PLOP! PLOP! PLOPPITY PLOP! Out came a mountain of bricks. Blue and red, red and blue, higher than the baby, higher than the unicorn!"
+    },
+    {
+      "id": "p36",
+      "sceneId": "s13-brick-mountain",
+      "text": "The Lego people threw their hats in the air. \"Hooray for the big water bottle! Hooray for the unicorn! Now we can build!\""
+    },
+    {
+      "id": "p37",
+      "sceneId": "s14-building",
+      "text": "Click, click, click went the Lego people. Click, click, click, all day long. A blue tower. A red tower. A blue and red bridge in between."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s14-building",
+      "text": "The unicorn carried bricks on its back. The baby handed bricks up, one at a time. \"Ba,\" said the baby with every brick. Click."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s15-castle-hole",
+      "text": "At last the castle was almost done. It had towers and windows, a big door, and a slide. But at the very top, there was a hole."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s15-castle-hole",
+      "text": "\"We need one more brick,\" said a Lego person. \"A tiny one, for the very top.\" Everybody looked at the unicorn. The unicorn shook its head."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s15-castle-hole",
+      "text": "\"I am all pooped out,\" said the unicorn. \"I cannot make a brick that tiny. My bricks are too big.\" The Lego people sighed."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s15-castle-hole",
+      "text": "Then the baby crawled away. Crawl, crawl, crawl, all the way back to the little potty. And the baby came back holding something."
+    },
+    {
+      "id": "p43",
+      "sceneId": "s16-golden-brick",
+      "text": "Can you guess what it was? The baby's tiny poop! But look closer. It wasn't poop anymore. It was a tiny, shiny, golden brick!"
+    },
+    {
+      "id": "p44",
+      "sceneId": "s17-top-of-castle",
+      "text": "The unicorn lowered its head. The baby climbed on, holding tight to the blue and red mane. Up, up, up to the very top of the castle."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s17-top-of-castle",
+      "text": "The baby leaned out and pressed the golden brick into the hole. Click. It fit just right. The castle was finished!"
+    },
+    {
+      "id": "p46",
+      "sceneId": "s18-celebration",
+      "text": "The Lego people cheered. The unicorn cheered. The flowers wiggled and the clouds wiggled, and the whole Land of the Baby cheered too."
+    },
+    {
+      "id": "p47",
+      "sceneId": "s18-celebration",
+      "text": "The unicorn took one more sip from the big water bottle, just for fun. HIC! Out came a bubble. HIC! A hundred bubbles floated over the castle."
+    },
+    {
+      "id": "p48",
+      "sceneId": "s18-celebration",
+      "text": "The baby slid down the castle slide, whoosh, into the soft grass, and lay there laughing and popping bubbles. Pop. Pop. Pop."
+    },
+    {
+      "id": "p49",
+      "sceneId": "s19-goodnight",
+      "text": "When the sky turned pink, the Lego people tucked the baby into the castle's softest room. The unicorn lay down by the door."
+    },
+    {
+      "id": "p50",
+      "sceneId": "s19-goodnight",
+      "text": "\"Goodnight, baby,\" whispered the unicorn. The baby yawned a big yawn, smiled a big smile, and said one last tiny word. \"Ba.\" That means, \"I am happy.\""
+    },
+    {
+      "id": "p51",
+      "sceneId": "s19-goodnight",
+      "text": "And the baby was happy, in the Land of the Baby, in a blue and red castle with one tiny golden brick on top. The end."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01-land",
+      "alt": "A happy baby sits on a fluffy blanket in a soft pastel land of round hills and pillowy clouds.",
+      "image": "images/ed5d6a3fe2d0f6b04bef.webp"
+    },
+    {
+      "id": "s02-unicorn-arrives",
+      "alt": "A white unicorn with a blue and red mane and golden horn bows to the clapping baby.",
+      "image": "images/ea426b8b8989ba4e88eb.webp"
+    },
+    {
+      "id": "s03-unicorn-poop",
+      "alt": "A tidy pile of blue and red poop sits behind the proud unicorn while the baby laughs on its back.",
+      "image": "images/8e297d00b343f0031a84.webp"
+    },
+    {
+      "id": "s04-baby-potty",
+      "alt": "The baby sits on a little potty, smiling at a tiny pea-sized poop, while the unicorn cheers.",
+      "image": "images/f186e75aa7d287de450c.webp"
+    },
+    {
+      "id": "s05-lego-arrive",
+      "alt": "A line of little Lego people marches up and taps the blue and red pile.",
+      "image": "images/136b725bc96c68add70e.webp"
+    },
+    {
+      "id": "s06-lego-wall",
+      "alt": "The Lego people stand by a small blue and red brick wall with a door and window; the pile is gone.",
+      "image": "images/b131345bb82a05180917.webp"
+    },
+    {
+      "id": "s07-unicorn-strains",
+      "alt": "The unicorn scrunches its face and strains, but no bricks come out.",
+      "image": "images/e48283a8410ea970a92d.webp"
+    },
+    {
+      "id": "s08-walk-to-bottle",
+      "alt": "The unicorn trots toward a house-sized water bottle, with the baby crawling and Lego people marching behind.",
+      "image": "images/3a9a0edd18e051740668.webp"
+    },
+    {
+      "id": "s09-drinking",
+      "alt": "The unicorn drinks from the giant water bottle's straw, its tummy round.",
+      "image": "images/6536806bf008761aec50.webp"
+    },
+    {
+      "id": "s10-bubbles",
+      "alt": "Shiny rainbow bubbles burst from the hiccuping unicorn while the baby pops one with a finger.",
+      "image": "images/ef769d2b9f6ee66930c6.webp"
+    },
+    {
+      "id": "s11-bubble-ride",
+      "alt": "Lego people float through the air inside shiny bubbles, waving, as the baby waves back.",
+      "image": "images/ad9f0b583375fae6963f.webp"
+    },
+    {
+      "id": "s12-uh-oh",
+      "alt": "The unicorn has a big wiggly uh-oh look while everyone steps back.",
+      "image": "images/eadd6e7351882020867b.webp"
+    },
+    {
+      "id": "s13-brick-mountain",
+      "alt": "A huge mountain of blue and red Lego bricks towers over the baby and unicorn as Lego people toss their hats.",
+      "image": "images/4de4c165194bc26c74ff.webp"
+    },
+    {
+      "id": "s14-building",
+      "alt": "Lego people build blue and red towers and a bridge while the unicorn carries bricks and the baby hands them up.",
+      "image": "images/08412aef1b09b9ae5af9.webp"
+    },
+    {
+      "id": "s15-castle-hole",
+      "alt": "A nearly finished blue and red castle with a slide has an empty hole at the very top, and everyone looks up at it.",
+      "image": "images/040f01c6468417a317e7.webp"
+    },
+    {
+      "id": "s16-golden-brick",
+      "alt": "The baby proudly holds up a tiny shiny golden brick as everyone gasps.",
+      "image": "images/49d42e5acc095067b2e7.webp"
+    },
+    {
+      "id": "s17-top-of-castle",
+      "alt": "The baby rides the unicorn up to the castle top and presses the golden brick into place.",
+      "image": "images/af23a7c42af39c80b291.webp"
+    },
+    {
+      "id": "s18-celebration",
+      "alt": "The finished castle with a golden brick on top, bubbles everywhere, and the baby sliding down the slide.",
+      "image": "images/fe35506f04570fa25b1f.webp"
+    },
+    {
+      "id": "s19-goodnight",
+      "alt": "At pink sunset, the baby sleeps smiling in a cozy castle room while the unicorn rests by the door.",
+      "image": "images/685c83390fe3e3d5f079.webp"
+    }
+  ]
+}

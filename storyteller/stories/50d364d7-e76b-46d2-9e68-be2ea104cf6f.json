@@ -1,0 +1,340 @@
+{
+  "id": "50d364d7-e76b-46d2-9e68-be2ea104cf6f",
+  "title": "Sir Puffleton the Very Brave",
+  "description": "A boastful little knight brags to anyone who will listen, and to his unimpressed horse when nobody will, until his most boring story of all saves the whole town from a dragon by accident.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p01",
+      "sceneId": "s1-hill",
+      "text": "This is Sir Puffleton. He is a knight. He has shiny armour, a fine red feather, and a very big moustache. He thinks he is the bravest knight in the whole wide world."
+    },
+    {
+      "id": "p02",
+      "sceneId": "s1-hill",
+      "text": "This is Pickle. Pickle is his horse. Pickle has knobbly knees and a shaggy mane, and Pickle does not think Sir Puffleton is the bravest knight in the whole wide world."
+    },
+    {
+      "id": "p03",
+      "sceneId": "s1-hill",
+      "text": "This morning, Sir Puffleton climbed a hill. A small hill. A hill a duck could climb. \"Pickle!\" he cried from the top. \"Behold! I have conquered the mountain!\""
+    },
+    {
+      "id": "p04",
+      "sceneId": "s1-hill",
+      "text": "Pickle looked at the hill. Pickle looked at the knight. \"Hrrrmph,\" said Pickle. That is how horses say, Oh, please."
+    },
+    {
+      "id": "p05",
+      "sceneId": "s1-hill",
+      "text": "\"Come along,\" said Sir Puffleton. \"The people must hear of this!\" And off they trotted, clippety-clop, down the little hill to the town."
+    },
+    {
+      "id": "p06",
+      "sceneId": "s2-square",
+      "text": "Sir Puffleton rode into the square and puffed out his chest. \"Good people!\" he boomed. \"Gather round! Hear of my valour!\""
+    },
+    {
+      "id": "p07",
+      "sceneId": "s2-square",
+      "text": "But the good people did not gather round. They were in a terrible hurry. They scurried this way. They scuttled that way. They bolted their doors and shut their shutters."
+    },
+    {
+      "id": "p08",
+      "sceneId": "s2-square",
+      "text": "\"I climbed a mountain!\" called Sir Puffleton. \"Very nice,\" said a man with a ladder, and he ran away."
+    },
+    {
+      "id": "p09",
+      "sceneId": "s2-square",
+      "text": "\"I have a fine feather!\" called Sir Puffleton. \"Lovely,\" said a lady with a goose, and she ran away too. The goose ran fastest of all."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s3-bakery",
+      "text": "So Sir Puffleton went into the bakery. The baker was stacking buns as high as she could, as if she wanted to hide behind them."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s3-bakery",
+      "text": "\"Baker!\" said Sir Puffleton. \"Yesterday I slew a dreadful beast!\" \"Goodness,\" said the baker. \"What beast?\" \"A worm,\" said Sir Puffleton. \"A long one. Nearly as long as a spoon.\""
+    },
+    {
+      "id": "p12",
+      "sceneId": "s3-bakery",
+      "text": "The baker did not say Goodness again. She gave him a bun to make him go away. \"Ah,\" said Sir Puffleton. \"A reward. Of course.\""
+    },
+    {
+      "id": "p13",
+      "sceneId": "s4-lane",
+      "text": "Out in the lane, there was nobody left. Not a man. Not a lady. Not even a goose. Every door was shut tight."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s4-lane",
+      "text": "So Sir Puffleton bragged to Pickle. \"Pickle, did I ever tell you about the time I climbed a hill?\" Pickle had been there. Pickle had carried him up it."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s4-lane",
+      "text": "\"And the time I slew the worm?\" Pickle had been there too. The worm had wriggled away. It was perfectly fine."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s4-lane",
+      "text": "\"And the time I ate a whole bun in one bite?\" said Sir Puffleton, and he tried it right then, and his cheeks went as round as apples."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s4-lane",
+      "text": "Pickle rolled his eyes so far that he could nearly see his own ears. \"Hrrrmph,\" said Pickle."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s5a-roarshut",
+      "text": "Just then, from far away on the big, dark mountain, came a sound. ROOOAAAR! The shutters rattled. The windows wobbled. Pickle's mane stood straight up."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s5-roar",
+      "text": "A little window opened a crack. A small boy peeked out. \"That's the dragon,\" he whispered. \"It roars every night. Everybody is scared.\""
+    },
+    {
+      "id": "p20",
+      "sceneId": "s5-roar",
+      "text": "\"A dragon?\" said Sir Puffleton. He twirled his moustache. \"Nonsense. That is the wind. Now, did I tell you about my hill?\" The window shut with a bang."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s5b-sigh",
+      "text": "Sir Puffleton sighed a large sigh. \"Nobody in this town wants to hear about my valour,\" he said. \"Pickle, we must find someone who does.\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s6-path",
+      "text": "So they set off up the big, dark mountain, clippety-clop, clippety-clop. The path was steep and stony. Pickle did most of the climbing."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s6-path",
+      "text": "\"I am climbing a mountain,\" said Sir Puffleton. \"A real one this time. Write that down, Pickle.\" Pickle could not write. Pickle was a horse."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s6b-squirrel",
+      "text": "Halfway up, they met a squirrel. \"Squirrel!\" said Sir Puffleton. \"Hear of my valour!\" The squirrel threw an acorn at him. Bonk."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s6b-squirrel",
+      "text": "Nobody wanted to listen. Not the town. Not the squirrel. Pickle's ears drooped. It was getting dark, and the mountain was getting very quiet."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s7-cave",
+      "text": "At the very top was a cave. A big, black, gaping cave. A warm wind puffed out of it, smelling of smoke and old socks."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s7-cave",
+      "text": "Pickle stopped. Pickle's knobbly knees knocked together. \"Hrrrmph?\" said Pickle, which is how horses say, Let's go home now, please."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s7-cave",
+      "text": "But Sir Puffleton hopped down. \"Hello?\" he called into the dark. \"Hello... hello... hello...\" said the cave. \"Aha!\" said Sir Puffleton. \"Someone is listening at last!\""
+    },
+    {
+      "id": "p29",
+      "sceneId": "s8-eyes",
+      "text": "Deep in the dark, something opened two big yellow eyes. Sir Puffleton did not notice. He was too busy clearing his throat."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s8-eyes",
+      "text": "\"Ahem,\" said Sir Puffleton. \"Let me tell you about the time I climbed a hill.\""
+    },
+    {
+      "id": "p31",
+      "sceneId": "s9-dragon",
+      "text": "Out of the cave came the dragon. It was enormous. It was moss-green. Smoke curled from its snout. It opened its great jaws, and Pickle shut his eyes."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s9-dragon",
+      "text": "But Sir Puffleton had shut his eyes too, the way he always did when he bragged. He did not see the dragon at all. \"It was a hill,\" he said. \"A green hill.\""
+    },
+    {
+      "id": "p33",
+      "sceneId": "s9-dragon",
+      "text": "The dragon blinked. \"And on the hill,\" said Sir Puffleton, \"there was grass. Short grass. Long grass. Medium grass.\""
+    },
+    {
+      "id": "p34",
+      "sceneId": "s10-yawn",
+      "text": "The dragon's jaws opened wider and wider and wider... into an enormous yawn. \"Hoooaaaawm,\" went the dragon. A smoke ring floated up."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s10-yawn",
+      "text": "\"And then,\" said Sir Puffleton, \"I slew the worm. It was nearly as long as a spoon. A teaspoon. A small one.\""
+    },
+    {
+      "id": "p36",
+      "sceneId": "s10-yawn",
+      "text": "The dragon's eyelids drooped. Its wings sagged. Its knobbly tail went flop. \"And THEN,\" said Sir Puffleton, \"I had a bun.\""
+    },
+    {
+      "id": "p37",
+      "sceneId": "s10-yawn",
+      "text": "That was too much. The dragon was so bored. It was the most bored a dragon has ever been, in all of dragon history."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s11-flyaway",
+      "text": "With a groan, the dragon spread its wings, flapped up out of the cave, and flew far, far away over the mountains, to find somewhere much more interesting."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s11-flyaway",
+      "text": "It never came back. Not ever. Pickle opened one eye. Then the other. Pickle stared at the sky with his mouth wide open."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s11-flyaway",
+      "text": "Sir Puffleton opened his eyes. \"Pickle,\" he said, \"where did my listener go? How rude. I had not even got to the best part.\""
+    },
+    {
+      "id": "p41",
+      "sceneId": "s12a-return",
+      "text": "They clip-clopped back down the mountain. By the time they reached the town, the sun was coming up, and every door was flung wide open."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s12b-boy",
+      "text": "The small boy had seen it all from his window. \"The dragon flew away!\" he shouted. \"Sir Puffleton chased it off!\""
+    },
+    {
+      "id": "p43",
+      "sceneId": "s12c-crowd",
+      "text": "And out came everybody. The man with the ladder. The lady with the goose. The baker with a cart full of buns. \"HIP, HIP, HURRAH!\""
+    },
+    {
+      "id": "p44",
+      "sceneId": "s12-hurrah",
+      "text": "They threw flowers. They threw hats. The goose threw a feather. \"Hurrah for Sir Puffleton, the bravest knight of all!\""
+    },
+    {
+      "id": "p45",
+      "sceneId": "s13-shoulders",
+      "text": "They lifted Sir Puffleton high on their shoulders, and the baker gave him the biggest bun of all, with a cherry on top."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s13-shoulders",
+      "text": "Sir Puffleton waved. He did not know about the dragon. He did not know about anything at all. \"Pickle,\" he said happily, \"they always cheer for me like this.\""
+    },
+    {
+      "id": "p47",
+      "sceneId": "s13-shoulders",
+      "text": "Pickle looked at the knight. Pickle looked at the cheering town. Pickle looked at the sky, where the dragon wasn't. \"Hrrrmph,\" said Pickle. And he ate a bun."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1-hill",
+      "alt": "A round little knight stands proudly on top of a tiny grassy hill beside his skinny grey horse.",
+      "image": "images/6be4b514b0feeeb2aee7.webp"
+    },
+    {
+      "id": "s2-square",
+      "alt": "The knight on his horse booms in the town square while townsfolk hurry away and shut their shutters.",
+      "image": "images/861e797a6d7a59f81f3e.webp"
+    },
+    {
+      "id": "s3-bakery",
+      "alt": "Inside a cosy bakery, the knight boasts to a baker who peeks over a tall stack of buns.",
+      "image": "images/285f51f8752ac49146a4.webp"
+    },
+    {
+      "id": "s4-lane",
+      "alt": "In an empty lane with every door shut, the knight talks to his horse, who rolls his eyes.",
+      "image": "images/26cba7837685d8e971a1.webp"
+    },
+    {
+      "id": "s5a-roarshut",
+      "alt": "At dusk, smoke rises from a far mountain over the shut-up lane, and the horse's mane stands on end.",
+      "image": "images/0f630fcd4773988159c2.webp"
+    },
+    {
+      "id": "s5-roar",
+      "alt": "At dusk, smoke rises from a far mountain; the horse's mane stands on end and a boy peeks from a window.",
+      "image": "images/3389eadfec593dc5ec5c.webp"
+    },
+    {
+      "id": "s5b-sigh",
+      "alt": "In the dusky lane with every window shut, the knight sighs a big sigh beside his horse.",
+      "image": "images/82109f2183e95cde35b4.webp"
+    },
+    {
+      "id": "s6-path",
+      "alt": "The knight rides his horse up a steep stony mountain path in the evening.",
+      "image": "images/75a6f906ec6daf8cb8c4.webp"
+    },
+    {
+      "id": "s6b-squirrel",
+      "alt": "A squirrel in a pine tree throws an acorn at the boasting knight.",
+      "image": "images/3d53d3b4a86a837d5d2b.webp"
+    },
+    {
+      "id": "s7-cave",
+      "alt": "At the mountaintop, the knight calls into a huge black cave while his horse's knees knock.",
+      "image": "images/e4b50cde020a28805222.webp"
+    },
+    {
+      "id": "s8-eyes",
+      "alt": "Two big yellow eyes glow in the cave darkness behind the knight, who is clearing his throat.",
+      "image": "images/1ab936fd0ef61d2056c8.webp"
+    },
+    {
+      "id": "s9-dragon",
+      "alt": "A huge green dragon looms out of the cave with jaws open while the knight boasts with his eyes shut.",
+      "image": "images/78880b7c2c68d44182fc.webp"
+    },
+    {
+      "id": "s10-yawn",
+      "alt": "The enormous dragon gives a giant sleepy yawn, wings sagging, while the knight keeps talking.",
+      "image": "images/d1ae5b276fa76cba84c4.webp"
+    },
+    {
+      "id": "s11-flyaway",
+      "alt": "The dragon flies far away over the moonlit mountains as the horse gapes and the knight looks puzzled.",
+      "image": "images/39de9ab78c5fd86d90bc.webp"
+    },
+    {
+      "id": "s12a-return",
+      "alt": "At sunrise the knight rides into the quiet square, where every door stands wide open.",
+      "image": "images/b9adfa8b68099a3aa967.webp"
+    },
+    {
+      "id": "s12b-boy",
+      "alt": "A small boy runs into the sunrise square shouting and pointing at the knight.",
+      "image": "images/a130f0509c99d4049230.webp"
+    },
+    {
+      "id": "s12c-crowd",
+      "alt": "Townsfolk pour out of their doors into the square, cheering the knight.",
+      "image": "images/b2621c6aa41aeaef5a64.webp"
+    },
+    {
+      "id": "s12-hurrah",
+      "alt": "At sunrise the whole town pours into the square cheering, throwing flowers and hats at the knight.",
+      "image": "images/ab518cb473dd173df4d8.webp"
+    },
+    {
+      "id": "s13-shoulders",
+      "alt": "The knight waves happily high on the townsfolk's shoulders while his horse eats a bun.",
+      "image": "images/07d23accff113cb6a562.webp"
+    }
+  ]
+}

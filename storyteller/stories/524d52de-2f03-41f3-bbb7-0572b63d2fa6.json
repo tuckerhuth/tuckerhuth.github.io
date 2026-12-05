@@ -1,0 +1,260 @@
+{
+  "id": "524d52de-2f03-41f3-bbb7-0572b63d2fa6",
+  "title": "The Case of the Holey Cookie",
+  "description": "Grumpy Inspector Grumbleby and his clumsy helper Pip hurry to the bakery to solve a most mysterious crime.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "Ding-a-ling! The bakery bell rang and rang. \"Inspector! Come quick!\" cried Mrs. Plum, the baker. \"Something terrible has happened!\""
+    },
+    {
+      "id": "p2",
+      "sceneId": "s2",
+      "text": "In walked Inspector Grumbleby. He had wild white hair, a long gray coat and a very big frown. He knew a great many things. He also knew he did not like being hurried."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s3",
+      "text": "Behind him tumbled Constable Pip. Pip tripped on the mat. Pip bumped the door. Pip dropped his sticky bun, picked it up, and dropped it again."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s3",
+      "text": "\"Hmph,\" said the Inspector. \"Show me the victim.\""
+    },
+    {
+      "id": "p5",
+      "sceneId": "s4",
+      "text": "Mrs. Plum pointed to the window shelf. There lay Gingerbread Gus, with icing buttons and a curly smile."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s18",
+      "text": "And right in the middle of his chest was a hole. A small, round hole, as round as a pea."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s18",
+      "text": "\"Oh no,\" whispered Pip. \"Poor Gus. Who would do such a thing?\""
+    },
+    {
+      "id": "p8",
+      "sceneId": "s18",
+      "text": "\"That,\" said the Inspector, \"is what we shall deduce.\" Deduce means work it out with your brain. The Inspector had an enormous brain."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s5",
+      "text": "He took out his magnifying glass. He peered. He squinted. He sniffed. \"Crumbs,\" he said. \"A trail of crumbs. Follow them, Pip.\""
+    },
+    {
+      "id": "p10",
+      "sceneId": "s6",
+      "text": "Pip followed the crumbs across the counter, past the jam tarts, and straight into a bag of flour. Poof! Out came a ghost. It was Pip, all white."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s6",
+      "text": "\"Hmph,\" said the Inspector."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s6",
+      "text": "\"Was it the mouse?\" asked Pip, pointing at a little mouse by the skirting board."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s7",
+      "text": "The Inspector bent down. \"Show me your teeth.\" The mouse showed them. Nibble-nibble, they went. \"No. A mouse leaves a ragged, nibbly hole. Our hole is perfectly round.\""
+    },
+    {
+      "id": "p14",
+      "sceneId": "s7",
+      "text": "\"Was it the cat?\" asked Pip, pointing at fat Marmalade, asleep in the sun."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s8",
+      "text": "The Inspector lifted one paw. \"Claws make scratches, Pip, not holes. And this cat has not moved since breakfast.\" Marmalade snored, to prove it."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s8",
+      "text": "Then, from outside, came a sound. Tap-tap-tap."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s9",
+      "text": "\"What's that?\" said Pip, spinning round. He knocked over a tray of muffins. Bump, bump, bump."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s10",
+      "text": "The Inspector looked at the window. It was open, just a crack. He looked at the hole in Gus. He looked at the crumbs on the sill."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s10",
+      "text": "Tap-tap-tap. \"Aha,\" he said. \"The culprit has a beak.\""
+    },
+    {
+      "id": "p20",
+      "sceneId": "s10",
+      "text": "\"A beak?\" said Pip."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s10",
+      "text": "\"A sharp, pointy beak that makes small round holes. A visitor from the deep, green forest, far away. A woodpecker!\""
+    },
+    {
+      "id": "p22",
+      "sceneId": "s11",
+      "text": "\"Where is it?\" cried Mrs. Plum. They rushed outside. Tap-tap-tap. The sound was everywhere. Up the lamppost? No. In the hedge? No."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s12",
+      "text": "Pip ran to look up a tree. He tripped on a root. His sticky bun flew out of his pocket, spun in the air, and landed splat on top of his own head."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s12",
+      "text": "\"Pip,\" sighed the Inspector, \"you are a catastrophe.\""
+    },
+    {
+      "id": "p25",
+      "sceneId": "s13",
+      "text": "Then, whoosh! Down swooped a red-capped bird. It landed right on Pip's head and began to peck. Tap-tap-tap went the bun. Tap-tap-tap went Pip."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s14",
+      "text": "\"Ow! Ow! Got him!\" shouted Pip, and he clapped his hat over the bird."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s14",
+      "text": "The Inspector stared. Then, for the very first time that day, the corner of his mouth went up. \"Well caught, Constable.\""
+    },
+    {
+      "id": "p28",
+      "sceneId": "s14",
+      "text": "From under the hat came a small voice. \"I'm sorry. I flew such a long way, and I was so hungry, and Gus smelled so gingery.\""
+    },
+    {
+      "id": "p29",
+      "sceneId": "s14",
+      "text": "Mrs. Plum put her hands on her hips. Then she laughed. \"You don't need to peck my cookies. I'll give you your own.\""
+    },
+    {
+      "id": "p30",
+      "sceneId": "s15",
+      "text": "She gave the woodpecker a big crumbly log of gingerbread, all for pecking. Tap-tap-tap, happily."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s16",
+      "text": "And Gingerbread Gus? Mrs. Plum filled his hole with a red jam heart. He looked better than ever."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s17",
+      "text": "\"Case closed,\" said Inspector Grumbleby. Pip saluted, knocked off his own hat, and the Inspector, very nearly, smiled again."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "Mrs. Plum rings the bakery bell and cries out for help.",
+      "image": "images/55b605bfe3d366b58568.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "The frowning Inspector strides into the bakery.",
+      "image": "images/686512a32ce433ec0803.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "Pip trips on the mat and drops his sticky bun.",
+      "image": "images/019da3fc9978121142a0.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "Mrs. Plum points toward the window shelf as the Inspector and Pip turn to look.",
+      "image": "images/eb5d98c8e3bea6ff8a08.webp"
+    },
+    {
+      "id": "s18",
+      "alt": "A close look at Gus shows a small round hole in his chest.",
+      "image": "images/cd06df28f2c5ce7baefa.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "The Inspector peers through his magnifying glass at a trail of crumbs.",
+      "image": "images/0701930cfaa604adcfd0.webp"
+    },
+    {
+      "id": "s6",
+      "alt": "Pip bursts out of a flour bag, white as a ghost.",
+      "image": "images/555cb33e72f793cafe9c.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "The Inspector crouches to inspect a little mouse's teeth.",
+      "image": "images/053e91a6c5c56bd1d924.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "The Inspector lifts a paw of the snoring sleeping cat.",
+      "image": "images/be097bcee8597ded3522.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "Pip spins round and knocks over a tray of muffins.",
+      "image": "images/26ef7aefa7b8758b6133.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "The Inspector looks at the open window and the crumbs on the sill.",
+      "image": "images/ae091e73ba261c2c1cf1.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "Everyone rushes into the street searching for the tapping.",
+      "image": "images/04398958603fc423c172.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "Pip trips on a root and his sticky bun lands on his head.",
+      "image": "images/ae66a50a226956157d8d.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "The woodpecker swoops onto Pip's head and pecks the bun.",
+      "image": "images/5501224ba53ef14cd616.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "Pip claps his hat over the bird as the Inspector nearly smiles.",
+      "image": "images/759b3fbeff006ca5b5f2.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "Mrs. Plum laughs as the woodpecker happily pecks a gingerbread log.",
+      "image": "images/d5276e523dba5fea0336.webp"
+    },
+    {
+      "id": "s16",
+      "alt": "Gus has a red jam heart filling his hole.",
+      "image": "images/85ecdee74c84995eeaa1.webp"
+    },
+    {
+      "id": "s17",
+      "alt": "Pip salutes and knocks his hat off while the Inspector nearly smiles.",
+      "image": "images/4a440b29e77fa76976b4.webp"
+    }
+  ]
+}

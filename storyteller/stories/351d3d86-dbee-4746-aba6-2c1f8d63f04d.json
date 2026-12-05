@@ -1,0 +1,320 @@
+{
+  "id": "351d3d86-dbee-4746-aba6-2c1f8d63f04d",
+  "title": "Gulp and the Grumbly Troll",
+  "description": "Gulp the garbage truck loves every stinky, smelly thing on his route, until one morning a bin goes missing.",
+  "minutes": 5,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "Beep, beep, beep! Gulp the garbage truck backed out of the big garage. The sun was coming up. The street was still asleep."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s1",
+      "text": "Gulp was green, and Gulp was hungry. Not for toast. Not for eggs. Gulp was hungry for garbage."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s2",
+      "text": "At the first curb sat a bin. Gulp's big arm reached out. Clunk! Up it went, and over. Down tumbled banana peels and soggy cereal."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s2",
+      "text": "\"Mmm,\" said Gulp. \"Stinky!\""
+    },
+    {
+      "id": "p5",
+      "sceneId": "s2",
+      "text": "Squish, squash, crunch went his belly. Gulp loved that sound. It was the sound of a job done right."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s3",
+      "text": "At the next curb, Clunk! Old fish bones. Fuzzy cheese. A sock that smelled like a sock should never smell."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s3",
+      "text": "\"Mmm,\" said Gulp. \"Stinkier!\""
+    },
+    {
+      "id": "p8",
+      "sceneId": "s3",
+      "text": "Squish, squash, crunch."
+    },
+    {
+      "id": "p9",
+      "sceneId": "s4",
+      "text": "At the next curb, Clunk! Rotten eggs. Sour milk. A diaper, heavy and warm."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s4",
+      "text": "Gulp shivered with joy all the way to his wheels. \"Mmm,\" he said. \"Stinkiest of all!\""
+    },
+    {
+      "id": "p11",
+      "sceneId": "s4",
+      "text": "Squish, squash, crunch."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s4",
+      "text": "Then Gulp came to the last house on the street. Gulp stopped. Gulp stared."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s5",
+      "text": "There was no bin. Just an empty curb and two wheel tracks, wobbling away down the hill."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s5",
+      "text": "\"Oh no,\" said Gulp. \"Somebody has run off with my breakfast!\""
+    },
+    {
+      "id": "p15",
+      "sceneId": "s5",
+      "text": "Gulp could not leave a bin behind. Not ever. That was not how a garbage truck did things."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s6",
+      "text": "So he did what he did best. He sniffed."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s6",
+      "text": "Sniff, sniff. Past the bakery. That smelled like bread. Too nice."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s6",
+      "text": "Sniff, sniff. Past the flower shop. That smelled like roses. Far too nice."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s6",
+      "text": "Sniff, sniff, SNIFF. Down by the river, under the old stone bridge, Gulp smelled something glorious. Something dreadful. Something perfectly stinky."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s7",
+      "text": "There was the bin. And sitting beside it, licking a fish head, was a troll."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s7",
+      "text": "He was big and lumpy and grey as a rock. Moss grew on his knees. He had come all the way down from the cold, far mountains."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s8",
+      "text": "\"Mine!\" growled the troll. He hugged the bin tight."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s9",
+      "text": "Gulp honked his horn. HONK! The troll did not budge."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s9",
+      "text": "Gulp flashed his lights. Blink, blink! The troll shut his eyes."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s18",
+      "text": "Gulp waved his big arm. The troll waved back, and then he snatched a potato peel and gobbled it up."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s18",
+      "text": "Gulp looked at the troll. The troll looked at Gulp. Then Gulp asked, \"Do you like stinky things?\""
+    },
+    {
+      "id": "p27",
+      "sceneId": "s10",
+      "text": "\"Love them,\" said the troll, very sadly. \"But the mountains smell of snow and pine trees. Clean, clean, clean. I walked for days to find one good stink.\""
+    },
+    {
+      "id": "p28",
+      "sceneId": "s10",
+      "text": "Gulp's engine rumbled softly. He knew that feeling exactly."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s10",
+      "text": "\"Climb up,\" said Gulp. \"I know a place.\""
+    },
+    {
+      "id": "p30",
+      "sceneId": "s11",
+      "text": "The troll climbed onto Gulp's back step. Gulp scooped up the bin. Clunk! Squish, squash, crunch."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s11",
+      "text": "Off they rumbled, out of town, past the fields, up a long, bumpy road."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s11",
+      "text": "Seagulls wheeled and squawked above them. Flies buzzed a happy tune. The air grew thick and warm and wonderfully whiffy."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s12",
+      "text": "And there it was. The landfill. A great, tall mountain of garbage, as high as the sky."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s12",
+      "text": "The troll's mouth fell open. \"A mountain,\" he whispered. \"A mountain that STINKS!\""
+    },
+    {
+      "id": "p35",
+      "sceneId": "s12",
+      "text": "Gulp backed up to the edge. Beep, beep, beep. He tipped his big body up, up, up."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s13",
+      "text": "Whoosh! Out tumbled the peels and the fish bones, the cheese and the sock, the eggs and the milk and the diaper, warm and heavy."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s14",
+      "text": "The troll leaped right in after them. He rolled. He wallowed. He sang a lumpy song."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s14",
+      "text": "\"Mmm,\" said the troll. \"Stinkiest of all!\""
+    },
+    {
+      "id": "p39",
+      "sceneId": "s14",
+      "text": "\"Will you stay?\" asked Gulp."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s15",
+      "text": "The troll patted the garbage like a pillow. \"I am home,\" he said."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s16",
+      "text": "So now, every morning, Gulp goes Clunk, and Squish, squash, crunch, from curb to curb, all over town."
+    },
+    {
+      "id": "p42",
+      "sceneId": "s16",
+      "text": "And every afternoon he rumbles up the bumpy road, with a belly full of breakfast for his friend."
+    },
+    {
+      "id": "p43",
+      "sceneId": "s17",
+      "text": "The troll waves from the top of his mountain. Gulp honks back. HONK!"
+    },
+    {
+      "id": "p44",
+      "sceneId": "s17",
+      "text": "And together they say, \"Mmm. Stinky!\""
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "Gulp the green garbage truck backs out of a big garage at sunrise.",
+      "image": "images/26d857b9fa2fc4d20f90.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "Gulp's arm tips a bin and banana peels and soggy cereal tumble into him.",
+      "image": "images/ec8d64dd8045527ab701.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "Gulp tips a bin of fish bones, fuzzy cheese and a smelly sock.",
+      "image": "images/fa4968a6a9fc6948cc4b.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "Gulp shivers with joy as rotten eggs, sour milk and a diaper fall in.",
+      "image": "images/6778eedd429920375e6a.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "Gulp stares at an empty curb with wheel tracks wobbling down the hill.",
+      "image": "images/0f334128dc9ccfaaeb1d.webp"
+    },
+    {
+      "id": "s6",
+      "alt": "Gulp sniffs his way past a bakery and a flower shop.",
+      "image": "images/194b4f751c8ae113a7e5.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "Under the stone bridge a big grey troll licks a fish head beside the bin.",
+      "image": "images/47cf39553ed33912d3c9.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "The troll hugs the bin and growls at Gulp.",
+      "image": "images/598f4c06d4af1b24407d.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "Gulp honks his horn but the troll does not budge.",
+      "image": "images/29cba2a2d87ce69a767e.webp"
+    },
+    {
+      "id": "s18",
+      "alt": "The troll waves back at Gulp while gobbling a potato peel.",
+      "image": "images/436c512af26afbcc11a6.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "The troll sadly tells Gulp how clean the mountains are.",
+      "image": "images/bdd1dfc0bbff3ddb0917.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "The troll rides on Gulp's back step as they rumble up a bumpy road.",
+      "image": "images/91cb7c6d297cd147f964.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "The troll gapes at the towering landfill.",
+      "image": "images/d22513f97280bac1ad95.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "Gulp tips up and garbage whooshes out onto the landfill.",
+      "image": "images/96267c48839af9ca846f.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "The troll rolls happily in the garbage.",
+      "image": "images/e4ad2a46416d80c1b749.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "The troll pats the garbage like a pillow.",
+      "image": "images/7dabe4c910fa1a964e13.webp"
+    },
+    {
+      "id": "s16",
+      "alt": "Gulp collects bins along the street in morning light.",
+      "image": "images/457dc521dbb01ef12bb9.webp"
+    },
+    {
+      "id": "s17",
+      "alt": "The troll waves from the top of the landfill as Gulp honks.",
+      "image": "images/1c03dc906954fd727d28.webp"
+    }
+  ]
+}
