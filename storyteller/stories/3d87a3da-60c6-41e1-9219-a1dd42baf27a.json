@@ -1,0 +1,315 @@
+{
+  "id": "3d87a3da-60c6-41e1-9219-a1dd42baf27a",
+  "title": "The Minotaur's Wiggly Fight",
+  "description": "A singing mermaid swims to a gloomy castle to ask the grumpiest Minotaur in the world for help, and he goes looking for a fight.",
+  "minutes": 10,
+  "passages": [
+    {
+      "id": "p1",
+      "sceneId": "s1",
+      "text": "On a rocky island, in a castle full of twisting corridors, lived a Minotaur. He had the body of a big man, the head of a bull, and a very bad temper."
+    },
+    {
+      "id": "p2",
+      "sceneId": "s1",
+      "text": "He also had a sword. It was white as a gull's feather, and he polished it every morning until it gleamed. Nobody else on the island was allowed to touch it. Nobody else on the island dared."
+    },
+    {
+      "id": "p3",
+      "sceneId": "s1",
+      "text": "The Minotaur was the bad guy of the island, and he liked it that way. He stomped. He snorted. He roared down the corridors just to hear the echo roar back."
+    },
+    {
+      "id": "p4",
+      "sceneId": "s1",
+      "text": "One morning, as he was polishing his sword, he heard something odd drifting up from the moat. It was singing. High, sweet, sparkling singing."
+    },
+    {
+      "id": "p5",
+      "sceneId": "s1",
+      "text": "\"Who is making that racket?\" bellowed the Minotaur. He stomped down three staircases and out to the castle wall, and peered over."
+    },
+    {
+      "id": "p6",
+      "sceneId": "s2",
+      "text": "There in the green water of the moat was a mermaid. Her tail was the color of a sunset, and she was singing at the top of her voice."
+    },
+    {
+      "id": "p7",
+      "sceneId": "s2",
+      "text": "\"Stop that at once!\" roared the Minotaur. \"This is a castle for snorting and stomping. There is no singing in my castle!\""
+    },
+    {
+      "id": "p8",
+      "sceneId": "s2",
+      "text": "\"I'm not in your castle,\" said the mermaid. \"I'm in your moat. And I've swum all the way from the far side of the sea to visit you.\""
+    },
+    {
+      "id": "p9",
+      "sceneId": "s2",
+      "text": "The Minotaur's ears twitched. Nobody ever visited him. People usually ran the other way, shrieking. \"Why?\" he asked suspiciously."
+    },
+    {
+      "id": "p10",
+      "sceneId": "s2",
+      "text": "\"Because you're the fiercest creature I've ever heard of,\" said the mermaid, \"and I need someone fierce. Something terrible has happened under the sea.\""
+    },
+    {
+      "id": "p11",
+      "sceneId": "s2",
+      "text": "\"Terrible?\" The Minotaur leaned further over the wall. He liked terrible things. \"How terrible?\""
+    },
+    {
+      "id": "p12",
+      "sceneId": "s2",
+      "text": "\"An enormous octopus has stolen my shell harp,\" said the mermaid. \"Every evening I play it for the fish, and now the whole reef is silent and gloomy.\""
+    },
+    {
+      "id": "p13",
+      "sceneId": "s2",
+      "text": "\"Gloomy sounds lovely,\" grunted the Minotaur. \"Why should I care about your harp?\""
+    },
+    {
+      "id": "p14",
+      "sceneId": "s3",
+      "text": "The mermaid smiled. \"Because the octopus says he's the toughest fighter in the ocean. He says nobody could beat him. Not even a Minotaur with a shiny white sword.\""
+    },
+    {
+      "id": "p15",
+      "sceneId": "s3",
+      "text": "The Minotaur went very still. Steam puffed from both nostrils. \"He said that?\""
+    },
+    {
+      "id": "p16",
+      "sceneId": "s3",
+      "text": "\"He did,\" said the mermaid, flicking her tail innocently."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s3",
+      "text": "Now, the Minotaur had been waiting years for somebody to fight. Somebody brave enough. Somebody big enough. He swung his white sword over his shoulder."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s3",
+      "text": "\"Show me this octopus,\" he snorted."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s4",
+      "text": "There was one small problem. Minotaurs cannot swim. They sink like anvils. So the mermaid found a rowing boat, and the Minotaur squashed himself into it, and she pushed it out across the waves."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s4",
+      "text": "As she swam, she sang. The Minotaur scowled and stuffed his fingers in his ears. But his hoof, all by itself, began to tap along. Tap, tap, tap."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s4",
+      "text": "\"Stop tapping,\" he told his hoof. His hoof did not stop. The mermaid sang a little louder and pretended not to notice."
+    },
+    {
+      "id": "p22",
+      "sceneId": "s5",
+      "text": "At last they reached a dark rock sticking out of the sea. Around it, the water swirled purple and black. \"His cave is underneath,\" whispered the mermaid."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s5",
+      "text": "The Minotaur stood up in the boat, which wobbled alarmingly. He raised his white sword high and bellowed, \"OCTOPUS! Come out and fight!\""
+    },
+    {
+      "id": "p24",
+      "sceneId": "s7",
+      "text": "For a moment, nothing happened. Then the water bulged. Up rose the octopus: huge, rubbery, and red as a boiled lobster, with eight long arms and two goggling eyes."
+    },
+    {
+      "id": "p25",
+      "sceneId": "s7",
+      "text": "Clutched in one arm was a harp made of pink shells. \"Fight?\" the octopus gurgled. \"Splendid! I've been waiting years for somebody to fight!\""
+    },
+    {
+      "id": "p26",
+      "sceneId": "s8",
+      "text": "And the fight began. The Minotaur swung his sword. Swish! The octopus dodged. The octopus slapped with an arm. Slap! The Minotaur ducked."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s8",
+      "text": "Swish, slap, swish, slap! Waves splashed. Seagulls screeched and flapped away. The little boat spun round and round like a teacup."
+    },
+    {
+      "id": "p28",
+      "sceneId": "s9",
+      "text": "Then the octopus grabbed the white sword with three arms and tugged. \"Let go!\" roared the Minotaur."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s9",
+      "text": "\"You let go!\" gurgled the octopus."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s9",
+      "text": "But the Minotaur never, ever let anybody touch his sword. He held on with both fists and both hooves and his teeth gritted. He was the most stubborn creature in the world."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s9",
+      "text": "So the octopus tugged with a fourth arm. And a fifth. And a sixth. He looped them over and under and round the sword, pulling and twisting and yanking."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s10",
+      "text": "Until, with a squelch, the octopus discovered he had tied himself into an enormous knot. Six arms were plaited together like a pretzel, and he could not wiggle out."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s10",
+      "text": "\"Oh dear,\" said the octopus in a very small voice. \"I seem to be stuck.\""
+    },
+    {
+      "id": "p34",
+      "sceneId": "s10",
+      "text": "\"HA!\" bellowed the Minotaur. \"I win!\" Then he looked down. The octopus was knotted around his sword. The sword was stuck too. \"Oh,\" he said. \"Bother.\""
+    },
+    {
+      "id": "p35",
+      "sceneId": "s11",
+      "text": "The mermaid swam up and plucked the shell harp from the octopus's seventh arm. He was far too tangled to stop her."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s11",
+      "text": "\"Now,\" she said, \"why did you take my harp?\""
+    },
+    {
+      "id": "p37",
+      "sceneId": "s11",
+      "text": "The octopus's skin turned from red to embarrassed pink. \"Because I wanted to play music too,\" he mumbled. \"But I have eight arms, and nobody ever taught me. So I just squeezed it.\""
+    },
+    {
+      "id": "p38",
+      "sceneId": "s12",
+      "text": "\"You could have asked,\" said the mermaid. She settled on the rock and began to play. Plink, plink, plonk. She sang along, slow and soft and soothing."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s12",
+      "text": "Something peculiar happened. The octopus relaxed. His arms went floppy and loose, like noodles in hot water. One by one, they slid apart."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s12",
+      "text": "The white sword slipped free. The Minotaur caught it, checked it for scratches, and found it was polished brighter than ever. Octopus arms are very good at polishing."
+    },
+    {
+      "id": "p41",
+      "sceneId": "s13",
+      "text": "The Minotaur gave the octopus a long, hard look. \"That,\" he said, \"was the best fight I have ever had.\""
+    },
+    {
+      "id": "p42",
+      "sceneId": "s13",
+      "text": "\"Mine too,\" said the octopus. \"Same time next week?\""
+    },
+    {
+      "id": "p43",
+      "sceneId": "s13",
+      "text": "\"Tuesday,\" grunted the Minotaur. \"Bring all eight arms.\""
+    },
+    {
+      "id": "p44",
+      "sceneId": "s14",
+      "text": "So now, every Tuesday, out by the dark rock, the Minotaur fights the octopus. Swish, slap, swish, slap. They both still say they won."
+    },
+    {
+      "id": "p45",
+      "sceneId": "s14",
+      "text": "And every Tuesday evening, when they are both worn out, the mermaid teaches the octopus to play the harp. He is getting quite good. Eight arms make a lot of music."
+    },
+    {
+      "id": "p46",
+      "sceneId": "s15",
+      "text": "As for the Minotaur, he is still the bad guy of the island. He still stomps, and snorts, and roars down his corridors."
+    },
+    {
+      "id": "p47",
+      "sceneId": "s15",
+      "text": "But if you listen very carefully on a Tuesday night, you might hear a hoof in that castle, going tap, tap, tap."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "alt": "The Minotaur polishes his white sword in a twisting stone corridor.",
+      "image": "images/c2724bba5bcdc68ef47f.webp"
+    },
+    {
+      "id": "s2",
+      "alt": "The Minotaur peers over the castle wall at a mermaid singing in the moat.",
+      "image": "images/b2f07096c64577bd5c57.webp"
+    },
+    {
+      "id": "s3",
+      "alt": "The mermaid smiles up from the moat, flicking her sunset tail.",
+      "image": "images/9c17265608eaa8e70c28.webp"
+    },
+    {
+      "id": "s4",
+      "alt": "The mermaid pushes the boat with the squashed Minotaur across the waves while his hoof taps.",
+      "image": "images/25b47f83d381692fd658.webp"
+    },
+    {
+      "id": "s5",
+      "alt": "The Minotaur stands in the wobbling boat by the dark rock, sword raised, bellowing.",
+      "image": "images/a0cd346ff0afb9529e31.webp"
+    },
+    {
+      "id": "s7",
+      "alt": "The huge red octopus rises from the sea clutching the shell harp.",
+      "image": "images/535a5cde61756caa56de.webp"
+    },
+    {
+      "id": "s8",
+      "alt": "The Minotaur swings his sword at the octopus as waves splash and the boat spins.",
+      "image": "images/4f182b2cbb4a0505d402.webp"
+    },
+    {
+      "id": "s9",
+      "alt": "The Minotaur and the octopus tug on the white sword from both ends.",
+      "image": "images/0730e8e7f7b7153c9886.webp"
+    },
+    {
+      "id": "s10",
+      "alt": "The octopus is tied in a pretzel knot around the sword as the Minotaur gapes.",
+      "image": "images/d486b2a549abc4f38988.webp"
+    },
+    {
+      "id": "s11",
+      "alt": "The octopus blushes pink as the mermaid takes back her harp.",
+      "image": "images/f1df3880f96aaa1b3f5c.webp"
+    },
+    {
+      "id": "s12",
+      "alt": "The mermaid plays the harp on the rock as the octopus's arms flop loose.",
+      "image": "images/8f669be290cdd18695a5.webp"
+    },
+    {
+      "id": "s13",
+      "alt": "The Minotaur and octopus shake on next week's fight.",
+      "image": "images/66a3bdf00a7e80c45ba8.webp"
+    },
+    {
+      "id": "s14",
+      "alt": "The octopus plays the shell harp with eight arms as the mermaid teaches him in the evening.",
+      "image": "images/50f63bdfd6da50a0adc6.webp"
+    },
+    {
+      "id": "s15",
+      "alt": "In his castle at night the Minotaur's hoof secretly taps along.",
+      "image": "images/93be59da3e8874207789.webp"
+    }
+  ]
+}
