@@ -19,6 +19,7 @@ try{const read=JSON.parse(localStorage.getItem('storytellerRead')||'{}');read[id
 // A comic book: each page is one upright picture with its words lettered in. The words are still
 // on the page for a screen reader and for reading aloud, and are shown only where the lettering
 // in the picture was read back and found to differ from the script.
+if(story.verse)document.body.classList.add('verse');
 if(story.kind==='comic'){document.body.classList.add('comic');$('.narration').setAttribute('aria-label','Page controls');$('.reader footer').textContent='Tap the arrows or swipe to turn the page. Pinch to look closer.';}
 document.title=story.title+' — StoryTeller';$('#title').textContent=story.title;sharing();devLink();noting();fit();await show(Math.min(story.passages.length-1,Math.max(0,(parseInt(new URLSearchParams(location.search).get('page'),10)||1)-1)));begin();})().catch(e=>{$('#loading').textContent=e.message;});
 // The end of a story (R97) is a screen of its own, in place of the pictures and words. One large

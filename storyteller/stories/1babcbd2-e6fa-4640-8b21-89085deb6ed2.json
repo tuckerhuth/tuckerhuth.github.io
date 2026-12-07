@@ -1,0 +1,345 @@
+{
+  "id": "1babcbd2-e6fa-4640-8b21-89085deb6ed2",
+  "title": "Shoes by the Door",
+  "description": "How a kind man named Nikolaus gave his treasure away in secret, and why Theo's family still puts shoes by the door every December.",
+  "minutes": 9,
+  "passages": [
+    {
+      "id": "p01",
+      "sceneId": "s-theohome",
+      "text": "In our family, there is a night in December when everybody puts their shoes by the door. The fifth of December. That is a night for remembering a man called Nikolaus."
+    },
+    {
+      "id": "p02",
+      "sceneId": "s-theohome",
+      "text": "This is his story. It is a very old story. It happened long, long ago, before cars, before lightbulbs, before anybody's grandma's grandma was born."
+    },
+    {
+      "id": "p03",
+      "sceneId": "s-town",
+      "text": "Nikolaus lived in a town by the sea, where the sun was hot and the boats bobbed in the harbor. When he was little, he was a boy just like you."
+    },
+    {
+      "id": "p04",
+      "sceneId": "s-family",
+      "text": "He had a mother and a father who loved him. And they had plenty of money. Plenty of bread. Plenty of warm blankets."
+    },
+    {
+      "id": "p05",
+      "sceneId": "s-sad",
+      "text": "When Nikolaus was a young man, a sickness came to the town, and his mother and father died. Nikolaus was very sad. He missed them terribly."
+    },
+    {
+      "id": "p06",
+      "sceneId": "s-gold",
+      "text": "His mother and father left him all their money. Bags and bags of gold coins, heavy and shiny. Clink, clink, clink."
+    },
+    {
+      "id": "p07",
+      "sceneId": "s-gold",
+      "text": "Nikolaus could have bought anything. A fancy horse. A boat of his very own, with a red sail. A cake as tall as a door. But Nikolaus looked out of his window."
+    },
+    {
+      "id": "p08",
+      "sceneId": "s-window",
+      "text": "He saw children with no shoes at all, walking on the hot stones. He saw a grandpa with an empty bowl. He saw a mother with nothing to cook."
+    },
+    {
+      "id": "p09",
+      "sceneId": "s-window",
+      "text": "Nikolaus believed in God, and he believed God wanted him to share. So he thought, \"I have too much. They have too little. That is not fair.\""
+    },
+    {
+      "id": "p10",
+      "sceneId": "s-share",
+      "text": "So Nikolaus began to give his gold away. But he had a funny way of doing it. He did it secretly. Sneakily. On tiptoe."
+    },
+    {
+      "id": "p11",
+      "sceneId": "s-found",
+      "text": "A coin in the grandpa's bowl. Bread for the mother's pot. He did not want anybody to say thank you. He did not want anybody to know it was him."
+    },
+    {
+      "id": "p12",
+      "sceneId": "s-newshoes",
+      "text": "And shoes for the children, too. Off they ran. Skip, skip, skip."
+    },
+    {
+      "id": "p13",
+      "sceneId": "s-worry",
+      "text": "Now, in that same town lived a poor father with three daughters. They lived in a little house with a crooked roof and a window that wouldn't quite shut."
+    },
+    {
+      "id": "p14",
+      "sceneId": "s-worry",
+      "text": "The father had no money at all. Not one coin. The girls were growing up, and they each needed a good start in life, and that cost money."
+    },
+    {
+      "id": "p15",
+      "sceneId": "s-worry",
+      "text": "Each night the father sat by the fire and worried. \"What will happen to my girls?\" he sighed. The girls sat close and held his hands."
+    },
+    {
+      "id": "p16",
+      "sceneId": "s-fill",
+      "text": "Nikolaus heard about the poor father. And he had an idea. He filled a little bag with gold coins and tied it tight. Clink, clink, clink."
+    },
+    {
+      "id": "p17",
+      "sceneId": "s-creep",
+      "text": "When the moon was up and the whole town was snoring, Nikolaus crept down the street. Tiptoe. Tiptoe. Past the sleeping cat. Past the sleeping dog."
+    },
+    {
+      "id": "p18",
+      "sceneId": "s-toss",
+      "text": "He came to the little house with the crooked roof. Up on the roof sat an owl. \"Hoo?\" said the owl. The window that wouldn't quite shut was open, just a crack."
+    },
+    {
+      "id": "p19",
+      "sceneId": "s-toss",
+      "text": "Nikolaus swung back his arm and tossed the bag. Whoosh! In through the window it flew. Thump! It landed on the floor."
+    },
+    {
+      "id": "p20",
+      "sceneId": "s-toss",
+      "text": "Then Nikolaus ran home as fast as his sandals would go. Slap, slap, slap."
+    },
+    {
+      "id": "p21",
+      "sceneId": "s-open",
+      "text": "In the morning, the oldest daughter found the bag. She opened it. Gold! Enough for a good start in life!"
+    },
+    {
+      "id": "p22",
+      "sceneId": "s-dance",
+      "text": "The whole family danced around the kitchen. \"Who left it?\" asked the father. Nobody knew. It was a mystery."
+    },
+    {
+      "id": "p23",
+      "sceneId": "s-owl",
+      "text": "Soon Nikolaus filled another bag. Clink, clink, clink. Off he crept in the moonlight. Tiptoe. Tiptoe. Past the cat. Past the dog. \"Hoo?\" said the owl. \"Shh,\" whispered Nikolaus."
+    },
+    {
+      "id": "p24",
+      "sceneId": "s-owl",
+      "text": "Whoosh! In through the window. Thump! In the morning, the middle daughter found it. More gold! More dancing in the kitchen!"
+    },
+    {
+      "id": "p25",
+      "sceneId": "s-watch",
+      "text": "\"Who keeps leaving it?\" asked the father. \"I must find out, so I can say thank you.\" So he made a plan. He would stay awake and watch."
+    },
+    {
+      "id": "p26",
+      "sceneId": "s-watch",
+      "text": "Now there was only the youngest daughter left. Nikolaus filled one last bag. Clink, clink, clink. Out into the night he crept. Tiptoe. Tiptoe. Past the cat. Past the dog. Even the owl was asleep. But the father was not."
+    },
+    {
+      "id": "p27",
+      "sceneId": "s-shoe",
+      "text": "It had rained all day, so that evening the family set their wet shoes by the fire. Whoosh! In through the window. And would you believe where it landed? Plop! Right inside one of their shoes drying by the fire!"
+    },
+    {
+      "id": "p28",
+      "sceneId": "s-chase",
+      "text": "The father heard the plop. He jumped up. He ran outside. Nikolaus ran. Slap, slap, slap. But the father ran faster."
+    },
+    {
+      "id": "p29",
+      "sceneId": "s-caught",
+      "text": "\"It was you!\" said the father. \"Thank you, thank you!\" He hugged Nikolaus so hard that Nikolaus squeaked."
+    },
+    {
+      "id": "p30",
+      "sceneId": "s-promise",
+      "text": "\"Please,\" whispered Nikolaus, \"don't tell anybody. Let it be a secret.\" And the father promised."
+    },
+    {
+      "id": "p31",
+      "sceneId": "s-bishop",
+      "text": "Later, the people of a nearby town called Myra asked Nikolaus to look after their church. He became a bishop. A bishop is a leader in the church."
+    },
+    {
+      "id": "p32",
+      "sceneId": "s-bishop",
+      "text": "But he didn't stop giving. He fed hungry people. He looked after sailors and children. He helped anyone who was in trouble, all his whole long life."
+    },
+    {
+      "id": "p33",
+      "sceneId": "s-bishop",
+      "text": "And people did find out, in the end, that the secret gift-giver was Nikolaus. Because kindness like that is hard to hide."
+    },
+    {
+      "id": "p34",
+      "sceneId": "s-saint",
+      "text": "After he died, people kept telling his stories. They said, \"He was so kind and so good, he must be a saint.\" So they called him Saint Nikolaus."
+    },
+    {
+      "id": "p35",
+      "sceneId": "s-longago",
+      "text": "And they made a special day to remember him: the sixth of December. On the night before, children began to leave out their shoes, hoping for a secret gift, just like the gold in the shoe by the fire."
+    },
+    {
+      "id": "p36",
+      "sceneId": "s-boots",
+      "text": "That is what our family does too. On the fifth of December, everybody puts their shoes by the door. Theo's shoes. Mommy's shoes. Daddy's big boots. And his baby sister's tiny, tiny shoes."
+    },
+    {
+      "id": "p37",
+      "sceneId": "s-full",
+      "text": "In the morning, the shoes are full. A clementine, round and golden, like Nikolaus's gifts. A chocolate coin, wrapped in gold, just like his coins. A little sweet."
+    },
+    {
+      "id": "p38",
+      "sceneId": "s-full",
+      "text": "Nobody sees who fills them. Many people say it is Saint Nikolaus himself, still giving in secret after all these years. Tiptoe, tiptoe, clink, clink, clink. Just the way he likes it."
+    },
+    {
+      "id": "p39",
+      "sceneId": "s-end",
+      "text": "Now. Did anybody hear a clink while we were sitting here? Did anybody hear a tiptoe? Hmm."
+    },
+    {
+      "id": "p40",
+      "sceneId": "s-end",
+      "text": "Let's go and look at our shoes. Quietly. Tiptoe, tiptoe, all the way to the door."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-theohome",
+      "alt": "At night, Theo sets his shoe in the row by his family's front door.",
+      "image": "images/af81053cf4e241bf6b17.webp"
+    },
+    {
+      "id": "s-town",
+      "alt": "Little Nikolaus runs along a sunny harbour with boats.",
+      "image": "images/cd322e20377b9d9c06b9.webp"
+    },
+    {
+      "id": "s-family",
+      "alt": "Little Nikolaus eats bread with his loving mother and father.",
+      "image": "images/90a41caccfaf6842cacc.webp"
+    },
+    {
+      "id": "s-sad",
+      "alt": "Nikolaus, a young man, sits alone and crying at his window.",
+      "image": "images/974243c8fc584cfea0bd.webp"
+    },
+    {
+      "id": "s-gold",
+      "alt": "Nikolaus, a young man, kneels among sacks of gold coins.",
+      "image": "images/9d95734bb6e30927b4f0.webp"
+    },
+    {
+      "id": "s-window",
+      "alt": "Nikolaus looks out of his window at poor people in the street.",
+      "image": "images/639d48bdae559064d99b.webp"
+    },
+    {
+      "id": "s-share",
+      "alt": "Nikolaus on tiptoe drops a gold coin into a sleeping grandpa's bowl.",
+      "image": "images/10b2341288d62c60b004.webp"
+    },
+    {
+      "id": "s-found",
+      "alt": "The grandpa holds up a gold coin in surprise while Nikolaus peeks from behind a wall.",
+      "image": "images/cf6ae7089f8d9b80ed5a.webp"
+    },
+    {
+      "id": "s-newshoes",
+      "alt": "Two children skip down the street in new sandals.",
+      "image": "images/766adc5ce7204da1edc8.webp"
+    },
+    {
+      "id": "s-worry",
+      "alt": "A poor father worries by the fire as his three daughters sit close and hold his hands.",
+      "image": "images/0c2307f30bf9b8b87f7a.webp"
+    },
+    {
+      "id": "s-fill",
+      "alt": "Nikolaus ties a little bag of gold by candlelight.",
+      "image": "images/6061d04ef71173de7e42.webp"
+    },
+    {
+      "id": "s-creep",
+      "alt": "Nikolaus tiptoes down a moonlit street past a sleeping cat and dog.",
+      "image": "images/5b46f736b1a030553f12.webp"
+    },
+    {
+      "id": "s-toss",
+      "alt": "Nikolaus tosses the bag of gold in at the window while an owl watches from the roof.",
+      "image": "images/a497052a8d2e2261760d.webp"
+    },
+    {
+      "id": "s-open",
+      "alt": "The oldest daughter kneels on the kitchen floor and opens a bag of gold.",
+      "image": "images/b9029bf3acdcc5705f9e.webp"
+    },
+    {
+      "id": "s-dance",
+      "alt": "The father and his three daughters dance for joy in the kitchen.",
+      "image": "images/950761f5b178d7451546.webp"
+    },
+    {
+      "id": "s-owl",
+      "alt": "Nikolaus tiptoes with a bag, a finger to his lips, looking up at an owl on a branch.",
+      "image": "images/33fdce80c80687ab1345.webp"
+    },
+    {
+      "id": "s-watch",
+      "alt": "The father sits up by the fire, propping his eyes open to stay awake.",
+      "image": "images/fadae4d56b87e934a7ca.webp"
+    },
+    {
+      "id": "s-shoe",
+      "alt": "A little bag of gold lands in a shoe drying by the fire.",
+      "image": "images/fb84def00559cbdbdb59.webp"
+    },
+    {
+      "id": "s-chase",
+      "alt": "Nikolaus runs down the moonlit street with the father close behind.",
+      "image": "images/8243d22b831341655911.webp"
+    },
+    {
+      "id": "s-caught",
+      "alt": "The father hugs Nikolaus tightly outside the little house.",
+      "image": "images/079e6e7a0e35a8968287.webp"
+    },
+    {
+      "id": "s-promise",
+      "alt": "Nikolaus holds a finger to his lips and the father puts a hand on his heart.",
+      "image": "images/d17a9de793dbafa2ecee.webp"
+    },
+    {
+      "id": "s-bishop",
+      "alt": "Nikolaus as an old bishop in a tall hat shares bread with hungry people.",
+      "image": "images/1e0eb8399c129b19d09a.webp"
+    },
+    {
+      "id": "s-saint",
+      "alt": "A grandmother tells stories to children under a picture of the old bishop.",
+      "image": "images/6b6858b14b07b455aad5.webp"
+    },
+    {
+      "id": "s-longago",
+      "alt": "A row of old-fashioned shoes and clogs waits inside a doorway in the moonlight.",
+      "image": "images/a24b92835b82668b831b.webp"
+    },
+    {
+      "id": "s-boots",
+      "alt": "Theo crouches by his family's four pairs of shoes at the front door.",
+      "image": "images/ea8d2012e8c0cd7e33e6.webp"
+    },
+    {
+      "id": "s-full",
+      "alt": "Theo kneels by his shoe, which holds a clementine, a chocolate coin and a sweet.",
+      "image": "images/1bdaa11aba8bcbeddfc8.webp"
+    },
+    {
+      "id": "s-end",
+      "alt": "Theo tiptoes toward the front door in his socks, a finger to his lips, looking back at us.",
+      "image": "images/2891ba3f38f8b133ce47.webp"
+    }
+  ]
+}
