@@ -1,0 +1,539 @@
+{
+ "plate_bishop": {
+  "mask": {
+   "file": "plate_bishop.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.7378,
+     0.612,
+     0.4859
+    ],
+    "mean_linear": [
+     0.6023,
+     0.4781,
+     0.3583
+    ],
+    "share_of_surface": 0.281
+   },
+   "second": {
+    "ref_linear": [
+     0.0563,
+     0.1232,
+     0.3172
+    ],
+    "mean_linear": [
+     0.0393,
+     0.0911,
+     0.2751
+    ],
+    "share_of_surface": 0.0366
+   }
+  },
+  "body": {
+   "torso_radius": 0.202,
+   "chest_radius": 0.155,
+   "head_radius": 0.303,
+   "upper_arm_radius": 0.221,
+   "forearm_radius": 0.147,
+   "thigh_radius": 0.212,
+   "shin_radius": 0.22,
+   "shoulder_joint_x": 0.204,
+   "back_at_shoulders": 0.142,
+   "top_of_head_or_crest": 1.946
+  }
+ },
+ "plate_dark-bishop": {
+  "mask": {
+   "file": "plate_dark-bishop.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.7498,
+     0.5903,
+     0.4302
+    ],
+    "mean_linear": [
+     0.5812,
+     0.4416,
+     0.3052
+    ],
+    "share_of_surface": 0.364
+   },
+   "second": {
+    "ref_linear": [
+     0.0572,
+     0.1061,
+     0.3173
+    ],
+    "mean_linear": [
+     0.0413,
+     0.0809,
+     0.2714
+    ],
+    "share_of_surface": 0.0275
+   }
+  },
+  "body": {
+   "torso_radius": 0.238,
+   "chest_radius": 0.193,
+   "head_radius": 0.319,
+   "upper_arm_radius": 0.218,
+   "forearm_radius": 0.265,
+   "thigh_radius": 0.255,
+   "shin_radius": 0.267,
+   "shoulder_joint_x": 0.217,
+   "back_at_shoulders": 0.158,
+   "top_of_head_or_crest": 1.972
+  }
+ },
+ "plate_dark-king": {
+  "mask": {
+   "file": "plate_dark-king.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.7039,
+     0.5592,
+     0.3893
+    ],
+    "mean_linear": [
+     0.565,
+     0.4249,
+     0.2717
+    ],
+    "share_of_surface": 0.3958
+   },
+   "second": {
+    "ref_linear": [
+     0.0245,
+     0.0505,
+     0.133
+    ],
+    "mean_linear": [
+     0.0151,
+     0.0342,
+     0.1016
+    ],
+    "share_of_surface": 0.0956
+   }
+  },
+  "body": {
+   "torso_radius": 0.177,
+   "chest_radius": 0.218,
+   "head_radius": 0.279,
+   "upper_arm_radius": 0.173,
+   "forearm_radius": 0.236,
+   "thigh_radius": 0.307,
+   "shin_radius": 0.285,
+   "shoulder_joint_x": 0.22,
+   "back_at_shoulders": 0.19,
+   "top_of_head_or_crest": 1.959
+  }
+ },
+ "plate_dark-pawn": {
+  "mask": {
+   "file": "plate_dark-pawn.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.6527,
+     0.5352,
+     0.4062
+    ],
+    "mean_linear": [
+     0.5335,
+     0.4242,
+     0.3073
+    ],
+    "share_of_surface": 0.4716
+   },
+   "second": {
+    "ref_linear": [
+     0.0307,
+     0.0786,
+     0.2468
+    ],
+    "mean_linear": [
+     0.0222,
+     0.0577,
+     0.1813
+    ],
+    "share_of_surface": 0.2093
+   },
+   "steel": {
+    "ref_linear": [
+     0.3666,
+     0.3428,
+     0.3315
+    ],
+    "mean_linear": [
+     0.276,
+     0.2537,
+     0.2443
+    ],
+    "share_of_surface": 0.0657
+   }
+  },
+  "body": {
+   "torso_radius": 0.218,
+   "chest_radius": 0.238,
+   "head_radius": 0.312,
+   "upper_arm_radius": 0.113,
+   "forearm_radius": 0.068,
+   "thigh_radius": 0.174,
+   "shin_radius": 0.092,
+   "shoulder_joint_x": 0.256,
+   "back_at_shoulders": 0.185,
+   "top_of_head_or_crest": 1.996
+  }
+ },
+ "plate_dark-queen": {
+  "mask": {
+   "file": "plate_dark-queen.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.5647,
+     0.4612,
+     0.3369
+    ],
+    "mean_linear": [
+     0.4064,
+     0.3189,
+     0.218
+    ],
+    "share_of_surface": 0.8374
+   },
+   "second": {
+    "ref_linear": [
+     0.0178,
+     0.0572,
+     0.1481
+    ],
+    "mean_linear": [
+     0.0122,
+     0.0397,
+     0.1074
+    ],
+    "share_of_surface": 0.0155
+   }
+  },
+  "body": {
+   "torso_radius": 0.174,
+   "chest_radius": 0.163,
+   "head_radius": 0.359,
+   "upper_arm_radius": 0.075,
+   "forearm_radius": 0.07,
+   "thigh_radius": 0.166,
+   "shin_radius": 0.196,
+   "shoulder_joint_x": 0.15,
+   "back_at_shoulders": 0.183,
+   "top_of_head_or_crest": 1.958
+  }
+ },
+ "plate_king": {
+  "mask": {
+   "file": "plate_king.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.6242,
+     0.4877,
+     0.3287
+    ],
+    "mean_linear": [
+     0.4873,
+     0.3629,
+     0.2262
+    ],
+    "share_of_surface": 0.4716
+   },
+   "second": {
+    "ref_linear": [
+     0.0167,
+     0.0375,
+     0.1887
+    ],
+    "mean_linear": [
+     0.0098,
+     0.0219,
+     0.1131
+    ],
+    "share_of_surface": 0.0503
+   }
+  },
+  "body": {
+   "torso_radius": 0.227,
+   "chest_radius": 0.225,
+   "head_radius": 0.3,
+   "upper_arm_radius": 0.213,
+   "forearm_radius": 0.242,
+   "thigh_radius": 0.238,
+   "shin_radius": 0.293,
+   "shoulder_joint_x": 0.22,
+   "back_at_shoulders": 0.213,
+   "top_of_head_or_crest": 1.985
+  }
+ },
+ "plate_knight": {
+  "mask": {
+   "file": "plate_knight.mask.ktx2",
+   "white_is_cloth": true,
+   "no_skin": true,
+   "main": {
+    "ref_linear": [
+     0.6065,
+     0.5017,
+     0.4244
+    ],
+    "mean_linear": [
+     0.5167,
+     0.4198,
+     0.3508
+    ],
+    "share_of_surface": 0.1948
+   },
+   "steel": {
+    "ref_linear": [
+     0.1876,
+     0.1556,
+     0.1424
+    ],
+    "mean_linear": [
+     0.1141,
+     0.0919,
+     0.0829
+    ],
+    "share_of_surface": 0.6522
+   }
+  },
+  "body": {
+   "torso_radius": 0.253,
+   "chest_radius": 0.277,
+   "head_radius": 0.445,
+   "upper_arm_radius": 0.143,
+   "forearm_radius": 0.103,
+   "thigh_radius": 0.16,
+   "shin_radius": 0.108,
+   "shoulder_joint_x": 0.27,
+   "back_at_shoulders": 0.244,
+   "top_of_head_or_crest": 2.144
+  }
+ },
+ "plate_night-king": {
+  "body": {
+   "torso_radius": 0.171,
+   "chest_radius": 0.196,
+   "head_radius": 0.263,
+   "upper_arm_radius": 0.191,
+   "forearm_radius": 0.131,
+   "thigh_radius": 0.182,
+   "shin_radius": 0.267,
+   "shoulder_joint_x": 0.22,
+   "back_at_shoulders": 0.186,
+   "top_of_head_or_crest": 1.946
+  }
+ },
+ "plate_night-queen": {
+  "body": {
+   "torso_radius": 0.153,
+   "chest_radius": 0.158,
+   "head_radius": 0.311,
+   "upper_arm_radius": 0.095,
+   "forearm_radius": 0.069,
+   "thigh_radius": 0.172,
+   "shin_radius": 0.241,
+   "shoulder_joint_x": 0.15,
+   "back_at_shoulders": 0.162,
+   "top_of_head_or_crest": 1.977
+  }
+ },
+ "plate_pawn": {
+  "mask": {
+   "file": "plate_pawn.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.7114,
+     0.5537,
+     0.4218
+    ],
+    "mean_linear": [
+     0.5966,
+     0.4493,
+     0.3285
+    ],
+    "share_of_surface": 0.1116
+   },
+   "second": {
+    "ref_linear": [
+     0.0495,
+     0.0799,
+     0.185
+    ],
+    "mean_linear": [
+     0.0389,
+     0.0632,
+     0.1479
+    ],
+    "share_of_surface": 0.175
+   },
+   "steel": {
+    "ref_linear": [
+     0.2676,
+     0.2249,
+     0.2235
+    ],
+    "mean_linear": [
+     0.1814,
+     0.1513,
+     0.1504
+    ],
+    "share_of_surface": 0.0641
+   }
+  },
+  "body": {
+   "torso_radius": 0.21,
+   "chest_radius": 0.212,
+   "head_radius": 0.336,
+   "upper_arm_radius": 0.115,
+   "forearm_radius": 0.066,
+   "thigh_radius": 0.162,
+   "shin_radius": 0.081,
+   "shoulder_joint_x": 0.227,
+   "back_at_shoulders": 0.161,
+   "top_of_head_or_crest": 1.977
+  }
+ },
+ "plate_queen": {
+  "mask": {
+   "file": "plate_queen.mask.ktx2",
+   "white_is_cloth": false,
+   "main": {
+    "ref_linear": [
+     0.5325,
+     0.4379,
+     0.3179
+    ],
+    "mean_linear": [
+     0.3825,
+     0.3066,
+     0.2146
+    ],
+    "share_of_surface": 0.7863
+   },
+   "second": {
+    "ref_linear": [
+     0.0314,
+     0.0489,
+     0.0996
+    ],
+    "mean_linear": [
+     0.0217,
+     0.0337,
+     0.0731
+    ],
+    "share_of_surface": 0.0129
+   }
+  },
+  "body": {
+   "torso_radius": 0.153,
+   "chest_radius": 0.15,
+   "head_radius": 0.32,
+   "upper_arm_radius": 0.082,
+   "forearm_radius": 0.07,
+   "thigh_radius": 0.18,
+   "shin_radius": 0.257,
+   "shoulder_joint_x": 0.15,
+   "back_at_shoulders": 0.186,
+   "top_of_head_or_crest": 1.911
+  }
+ },
+ "plate_sun-king": {
+  "body": {
+   "torso_radius": 0.21,
+   "chest_radius": 0.197,
+   "head_radius": 0.295,
+   "upper_arm_radius": 0.201,
+   "forearm_radius": 0.235,
+   "thigh_radius": 0.457,
+   "shin_radius": 0.267,
+   "shoulder_joint_x": 0.22,
+   "back_at_shoulders": 0.174,
+   "top_of_head_or_crest": 1.972
+  }
+ },
+ "plate_sun-queen": {
+  "body": {
+   "torso_radius": 0.153,
+   "chest_radius": 0.147,
+   "head_radius": 0.259,
+   "upper_arm_radius": 0.097,
+   "forearm_radius": 0.062,
+   "thigh_radius": 0.165,
+   "shin_radius": 0.227,
+   "shoulder_joint_x": 0.15,
+   "back_at_shoulders": 0.187,
+   "top_of_head_or_crest": 1.867
+  }
+ },
+ "plate_warden": {
+  "mask": {
+   "file": "plate_warden.mask.ktx2",
+   "white_is_cloth": false,
+   "no_skin": true,
+   "main": {
+    "ref_linear": [
+     0.5744,
+     0.4639,
+     0.3555
+    ],
+    "mean_linear": [
+     0.4255,
+     0.3354,
+     0.2494
+    ],
+    "share_of_surface": 0.2179
+   },
+   "second": {
+    "ref_linear": [
+     0.0245,
+     0.0597,
+     0.1821
+    ],
+    "mean_linear": [
+     0.0172,
+     0.0415,
+     0.1284
+    ],
+    "share_of_surface": 0.0258
+   },
+   "steel": {
+    "ref_linear": [
+     0.2648,
+     0.2248,
+     0.1992
+    ],
+    "mean_linear": [
+     0.1584,
+     0.1313,
+     0.1141
+    ],
+    "share_of_surface": 0.3943
+   }
+  },
+  "body": {
+   "torso_radius": 0.285,
+   "chest_radius": 0.325,
+   "head_radius": 0.406,
+   "upper_arm_radius": 0.162,
+   "forearm_radius": 0.099,
+   "thigh_radius": 0.22,
+   "shin_radius": 0.123,
+   "shoulder_joint_x": 0.27,
+   "back_at_shoulders": 0.236,
+   "top_of_head_or_crest": 2.089
+  }
+ }
+}
